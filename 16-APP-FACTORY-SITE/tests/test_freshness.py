@@ -45,13 +45,15 @@ class SiteFreshnessTests(unittest.TestCase):
     def test_refresh_button_reads_all_sources_and_discloses_freshness(self):
         content = self.html
         self.assertIn("function refreshAllSources(isManual=false)", content)
-        self.assertIn("Promise.all([syncGitHub(),loadDeployHub(),loadFleetStatus()])", content)
+        self.assertIn("Promise.all([syncGitHub(),loadDeployHub(),loadFleetStatus(),loadSyncHealth()])", content)
         self.assertIn("$('#syncTop').onclick=()=>refreshAllSources(true)", content)
         self.assertIn("render();refreshAllSources(false)", content)
         self.assertIn("db.lastRemoteSync?.catalogAsOf", content)
         self.assertIn("db.lastRemoteSync?.repoObservedAt", content)
         self.assertNotIn("Snapshot letto: ${changed} record aggiornati", content)
         self.assertIn("appfactory-control-center-v1", content)
+        self.assertIn("function syncHealthPanel()", content)
+        self.assertIn("function loadSyncHealth()", content)
 
 
 if __name__ == "__main__":
