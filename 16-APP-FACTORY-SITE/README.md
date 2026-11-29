@@ -53,3 +53,11 @@ La data dell'ultimo **controllo del browser** (`lastRemoteSync.fetchedAt`), la d
 La prima correzione è anche un problema di distribuzione: il dominio `app-factory-control-center.vercel.app` era associato a una vecchia release **production** di novembre, mentre la versione con Deploy Hub era stata pubblicata solo in **preview**. Il fix va rilasciato sul dominio production del progetto esistente e controllato con un deploy `target=production`, senza aprire un secondo sito.
 
 Test specifici: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
+
+## Sync Health — controllo automatico quotidiano e audit integrale
+
+Dal **29 novembre 2026** la stessa attività ChatGPT «App Factory — Control Center Auto Sync» (già «App Factory — Deploy Hub») resta abilitata alle **08:00 Europe/Rome**, senza task duplicati. Ogni esecuzione controlla HEAD/PR/CI/link Web/APK/Context Fleet. Alla prima esecuzione finché manca una ricevuta di audit completo, poi ogni domenica, avvia la riconciliazione di portfolio, CAP, roadmap, Golden, donor, idee e blocchi.
+
+L'output derivato [`data/dashboard_sync_status.json`](data/dashboard_sync_status.json) espone **date per sezione, provenienza e stato**. `PENDING` indica che un audit automatico completo **non è ancora dimostrato**; `HISTORICAL` significa che i dati non sono stati riletti integralmente dalle rispettive fonti, indipendentemente da quanto recente sia lo snapshot Web. Non convertire `OBSERVED` in certificazione di app/feature/QA. Eventuali verifiche parziali e checkpoint devono essere pubblicati senza proclamare FULL_AUDIT_COMPLETE. Nella Panoramica del sito una tabella rende visibili questi stati.
+
+La dashboard è client-side e rilegge i JSON GitHub, ma **il browser non esegue audit né scrive i repository**: lo fa l'automazione nelle esecuzioni effettive secondo PR/CI/gate, segnalando blocchi. Il file di stato pubblico non contiene repository privati, token o dati sensibili. Non sovrascrive i dati manuali in `localStorage`.
