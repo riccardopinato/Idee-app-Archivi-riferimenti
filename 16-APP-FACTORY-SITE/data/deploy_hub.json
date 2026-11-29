@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-29",
+  "sourceRepository": "riccardopinato/Idee-app-Archivi-riferimenti",
+  "factoryBaselineSha": "0d4e260924b6529be0f4fd87f1fa619c64c52049",
+  "sourceMainSha": "559a13508558948ce57e91fe14df492328bdeb0d",
+  "scope": "Only public repository metadata. No private repository names, credentials or sensitive content.",
+  "evidenceLegend": {
+    "VERCEL_READY": "Vercel reports deployment READY; browser access not certified",
+    "DOCUMENTED_CANONICAL": "Canonical GitHub Pages URL documented in repository",
+    "DOCUMENTED_TARGET": "Documented target; current live reachability not proven",
+    "GITHUB_RELEASE_ASSET": "APK asset enumerated through GitHub Releases API",
+    "ARTIFACT_EXISTS": "GitHub Actions artifact exists; link opens workflow and may require login",
+    "HISTORICAL_LINK_UNVERIFIED": "Historical direct link recorded in chat, no live asset confirmation"
+  },
+  "apps": [
+    {
+      "id": "180FlipCharge",
+      "name": "180FlipCharge",
+      "repo": "180FlipCharge",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/180FlipCharge",
+      "actionsUrl": "https://github.com/riccardopinato/180FlipCharge/actions",
+      "releasesUrl": "https://github.com/riccardopinato/180FlipCharge/releases",
+      "web": [
+        {
+          "label": "Anteprima Retro Pixel",
+          "url": "https://rotate180-retro-pixel-preview.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        },
+        {
+          "label": "Privacy policy",
+          "url": "https://rotate180-privacy.vercel.app",
+          "kind": "DOCUMENT",
+          "evidence": "VERCEL_READY"
+        }
+      ],
+      "packages": [
+        {
+          "label": "APK firmato internal",
+          "url": "https://github.com/riccardopinato/180FlipCharge/actions/runs/43255813788",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "Android-Omni-Cleaner",
+      "name": "Android Omni Cleaner",
+      "repo": "Android-Omni-Cleaner",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Android-Omni-Cleaner",
+      "actionsUrl": "https://github.com/riccardopinato/Android-Omni-Cleaner/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Android-Omni-Cleaner/releases",
+      "web": [
+        {
+          "label": "Anteprima UI",
+          "url": "https://android-omni-cleaner-ui-preview.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        }
+      ],
+      "packages": [
+        {
+          "label": "Color Bento debug 478281f",
+          "url": "https://github.com/riccardopinato/Android-Omni-Cleaner/releases/download/fast-apk-478281f08e31/Android-Omni-Cleaner-478281f08e31-debug.apk",
+          "kind": "APK_DIRECT",
+          "evidence": "HISTORICAL_LINK_UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "Agenda-per-Anna",
+      "name": "Anna's Diary",
+      "repo": "Agenda-per-Anna",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Agenda-per-Anna",
+      "actionsUrl": "https://github.com/riccardopinato/Agenda-per-Anna/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Agenda-per-Anna/releases",
+      "web": [
+        {
+          "label": "PWA",
+          "url": "https://riccardopinato.github.io/Agenda-per-Anna/",
+          "kind": "PWA",
+          "evidence": "DOCUMENTED_CANONICAL"
+        }
+      ],
+      "packages": [
+        {
+          "label": "ARM64 firmato +134",
+          "url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/43777799161",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "App-corpo-umano",
+      "name": "App-corpo-umano",
+      "repo": "App-corpo-umano",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/App-corpo-umano",
+      "actionsUrl": "https://github.com/riccardopinato/App-corpo-umano/actions",
+      "releasesUrl": "https://github.com/riccardopinato/App-corpo-umano/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "app-fotografia",
+      "name": "app-fotografia",
+      "repo": "app-fotografia",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/app-fotografia",
+      "actionsUrl": "https://github.com/riccardopinato/app-fotografia/actions",
+      "releasesUrl": "https://github.com/riccardopinato/app-fotografia/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "ArtDrift-Infinite-Art-Gallery",
+      "name": "Art Drift",
+      "repo": "ArtDrift-Infinite-Art-Gallery",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "actionsUrl": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions",
+      "releasesUrl": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/releases",
+      "web": [
+        {
+          "label": "Joyful Review",
+          "url": "https://artdrift-joyful-review.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        },
+        {
+          "label": "Preview",
+          "url": "https://artdrift-preview.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        },
+        {
+          "label": "Web Preview",
+          "url": "https://artdrift-web-preview-riccardo121296-2789s-projects.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "Battery_Guard",
+      "name": "Battery Guard",
+      "repo": "Battery_Guard",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Battery_Guard",
+      "actionsUrl": "https://github.com/riccardopinato/Battery_Guard/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Battery_Guard/releases",
+      "web": [],
+      "packages": [
+        {
+          "label": "v0.5.0 ARM64",
+          "url": "https://github.com/riccardopinato/Battery_Guard/releases/download/v0.5.0/Battery-Guard-v0.5.0-arm64-v8a.apk",
+          "kind": "APK_DIRECT",
+          "evidence": "GITHUB_RELEASE_ASSET"
+        },
+        {
+          "label": "v0.5.0 ARM32",
+          "url": "https://github.com/riccardopinato/Battery_Guard/releases/download/v0.5.0/Battery-Guard-v0.5.0-armeabi-v7a.apk",
+          "kind": "APK_DIRECT",
+          "evidence": "GITHUB_RELEASE_ASSET"
+        },
+        {
+          "label": "v0.5.0 Universal",
+          "url": "https://github.com/riccardopinato/Battery_Guard/releases/download/v0.5.0/Battery-Guard-v0.5.0-universal.apk",
+          "kind": "APK_DIRECT",
+          "evidence": "GITHUB_RELEASE_ASSET"
+        },
+        {
+          "label": "v0.5.0 x86-64",
+          "url": "https://github.com/riccardopinato/Battery_Guard/releases/download/v0.5.0/Battery-Guard-v0.5.0-x86_64.apk",
+          "kind": "APK_DIRECT",
+          "evidence": "GITHUB_RELEASE_ASSET"
+        }
+      ]
+    },
+    {
+      "id": "btrader",
+      "name": "btrader",
+      "repo": "btrader",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/btrader",
+      "actionsUrl": "https://github.com/riccardopinato/btrader/actions",
+      "releasesUrl": "https://github.com/riccardopinato/btrader/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "CamperBoss",
+      "name": "CamperBoss",
+      "repo": "CamperBoss",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/CamperBoss",
+      "actionsUrl": "https://github.com/riccardopinato/CamperBoss/actions",
+      "releasesUrl": "https://github.com/riccardopinato/CamperBoss/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "CashMateAI",
+      "name": "CashMate AI",
+      "repo": "CashMateAI",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/CashMateAI",
+      "actionsUrl": "https://github.com/riccardopinato/CashMateAI/actions",
+      "releasesUrl": "https://github.com/riccardopinato/CashMateAI/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "CookingAnime",
+      "name": "Cooking Anime",
+      "repo": "CookingAnime",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/CookingAnime",
+      "actionsUrl": "https://github.com/riccardopinato/CookingAnime/actions",
+      "releasesUrl": "https://github.com/riccardopinato/CookingAnime/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Adaptive-Landscape-Android",
+      "name": "Deskland / Adaptive Landscape",
+      "repo": "Adaptive-Landscape-Android",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Adaptive-Landscape-Android",
+      "actionsUrl": "https://github.com/riccardopinato/Adaptive-Landscape-Android/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Adaptive-Landscape-Android/releases",
+      "web": [
+        {
+          "label": "Editor Web",
+          "url": "https://riccardopinato.github.io/Adaptive-Landscape-Android/",
+          "kind": "WEB",
+          "evidence": "DOCUMENTED_TARGET"
+        }
+      ],
+      "packages": [
+        {
+          "label": "APK ARM64 internal",
+          "url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/actions/runs/42935125711",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "Finance-Intelligence-Agent",
+      "name": "Finance Intelligence Agent",
+      "repo": "Finance-Intelligence-Agent",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Finance-Intelligence-Agent",
+      "actionsUrl": "https://github.com/riccardopinato/Finance-Intelligence-Agent/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Finance-Intelligence-Agent/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "FocuSense",
+      "name": "FocuSense",
+      "repo": "FocuSense",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/FocuSense",
+      "actionsUrl": "https://github.com/riccardopinato/FocuSense/actions",
+      "releasesUrl": "https://github.com/riccardopinato/FocuSense/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "GalleryDrift",
+      "name": "GalleryDrift",
+      "repo": "GalleryDrift",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/GalleryDrift",
+      "actionsUrl": "https://github.com/riccardopinato/GalleryDrift/actions",
+      "releasesUrl": "https://github.com/riccardopinato/GalleryDrift/releases",
+      "web": [],
+      "packages": [
+        {
+          "label": "Build firmata 22/11",
+          "url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/44973034958",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2027-02-20"
+        }
+      ]
+    },
+    {
+      "id": "gitiasei",
+      "name": "gitiasei",
+      "repo": "gitiasei",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/gitiasei",
+      "actionsUrl": "https://github.com/riccardopinato/gitiasei/actions",
+      "releasesUrl": "https://github.com/riccardopinato/gitiasei/releases",
+      "web": [
+        {
+          "label": "Web Preview",
+          "url": "https://gitiasei-preview.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "Neon-arcade-runner",
+      "name": "Neon Arcade Runner",
+      "repo": "Neon-arcade-runner",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Neon-arcade-runner",
+      "actionsUrl": "https://github.com/riccardopinato/Neon-arcade-runner/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Neon-arcade-runner/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Notes-Ecosistema",
+      "name": "Notes-Ecosistema",
+      "repo": "Notes-Ecosistema",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Notes-Ecosistema",
+      "actionsUrl": "https://github.com/riccardopinato/Notes-Ecosistema/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Notes-Ecosistema/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Notification-Control",
+      "name": "Notification Control",
+      "repo": "Notification-Control",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Notification-Control",
+      "actionsUrl": "https://github.com/riccardopinato/Notification-Control/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Notification-Control/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "PDF-Unifier",
+      "name": "PDF Unifier",
+      "repo": "PDF-Unifier",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/PDF-Unifier",
+      "actionsUrl": "https://github.com/riccardopinato/PDF-Unifier/actions",
+      "releasesUrl": "https://github.com/riccardopinato/PDF-Unifier/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Phone-Guard",
+      "name": "Phone Guard",
+      "repo": "Phone-Guard",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Phone-Guard",
+      "actionsUrl": "https://github.com/riccardopinato/Phone-Guard/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Phone-Guard/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Pocket-Guard",
+      "name": "Pocket Guard",
+      "repo": "Pocket-Guard",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Pocket-Guard",
+      "actionsUrl": "https://github.com/riccardopinato/Pocket-Guard/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Pocket-Guard/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Send-to-pc",
+      "name": "Send to PC",
+      "repo": "Send-to-pc",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Send-to-pc",
+      "actionsUrl": "https://github.com/riccardopinato/Send-to-pc/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Send-to-pc/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Tabletop-Motion-Alarm",
+      "name": "Tabletop Motion Alarm",
+      "repo": "Tabletop-Motion-Alarm",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Tabletop-Motion-Alarm",
+      "actionsUrl": "https://github.com/riccardopinato/Tabletop-Motion-Alarm/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Tabletop-Motion-Alarm/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "TasteAI",
+      "name": "TasteAI",
+      "repo": "TasteAI",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/TasteAI",
+      "actionsUrl": "https://github.com/riccardopinato/TasteAI/actions",
+      "releasesUrl": "https://github.com/riccardopinato/TasteAI/releases",
+      "web": [
+        {
+          "label": "GitHub Pages",
+          "url": "https://riccardopinato.github.io/TasteAI/",
+          "kind": "WEB",
+          "evidence": "DOCUMENTED_TARGET"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "TrailPath",
+      "name": "TrailPath",
+      "repo": "TrailPath",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/TrailPath",
+      "actionsUrl": "https://github.com/riccardopinato/TrailPath/actions",
+      "releasesUrl": "https://github.com/riccardopinato/TrailPath/releases",
+      "web": [],
+      "packages": [
+        {
+          "label": "v1.5.6 ARM64",
+          "url": "https://github.com/riccardopinato/TrailPath/actions/runs/36479476709",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "Wonderlog",
+      "name": "Wonderlog",
+      "repo": "Wonderlog",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/Wonderlog",
+      "actionsUrl": "https://github.com/riccardopinato/Wonderlog/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Wonderlog/releases",
+      "web": [
+        {
+          "label": "Web Preview",
+          "url": "https://riccardopinato.github.io/Wonderlog/",
+          "kind": "WEB",
+          "evidence": "DOCUMENTED_TARGET"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "World-Days",
+      "name": "World Days",
+      "repo": "World-Days",
+      "category": "app",
+      "repoUrl": "https://github.com/riccardopinato/World-Days",
+      "actionsUrl": "https://github.com/riccardopinato/World-Days/actions",
+      "releasesUrl": "https://github.com/riccardopinato/World-Days/releases",
+      "web": [
+        {
+          "label": "GitHub Pages",
+          "url": "https://riccardopinato.github.io/World-Days/",
+          "kind": "WEB",
+          "evidence": "DOCUMENTED_TARGET"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "1000-AI-collection-tools",
+      "name": "1000-AI-collection-tools",
+      "repo": "1000-AI-collection-tools",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/1000-AI-collection-tools",
+      "actionsUrl": "https://github.com/riccardopinato/1000-AI-collection-tools/actions",
+      "releasesUrl": "https://github.com/riccardopinato/1000-AI-collection-tools/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Analisi-delle-mie-stelle-github",
+      "name": "Analisi-delle-mie-stelle-github",
+      "repo": "Analisi-delle-mie-stelle-github",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/Analisi-delle-mie-stelle-github",
+      "actionsUrl": "https://github.com/riccardopinato/Analisi-delle-mie-stelle-github/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Analisi-delle-mie-stelle-github/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "App-Factory-Agent-Core",
+      "name": "App Factory Agent Core",
+      "repo": "App-Factory-Agent-Core",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/App-Factory-Agent-Core",
+      "actionsUrl": "https://github.com/riccardopinato/App-Factory-Agent-Core/actions",
+      "releasesUrl": "https://github.com/riccardopinato/App-Factory-Agent-Core/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Idee-app-Archivi-riferimenti",
+      "name": "App Factory Control Center / Archivio",
+      "repo": "Idee-app-Archivi-riferimenti",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti",
+      "actionsUrl": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/releases",
+      "web": [
+        {
+          "label": "Control Center",
+          "url": "https://app-factory-control-center.vercel.app",
+          "kind": "DASHBOARD",
+          "evidence": "VERCEL_READY"
+        }
+      ],
+      "packages": []
+    },
+    {
+      "id": "App-Factory-Core",
+      "name": "App Factory Core",
+      "repo": "App-Factory-Core",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/App-Factory-Core",
+      "actionsUrl": "https://github.com/riccardopinato/App-Factory-Core/actions",
+      "releasesUrl": "https://github.com/riccardopinato/App-Factory-Core/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "AppLab",
+      "name": "AppLab",
+      "repo": "AppLab",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/AppLab",
+      "actionsUrl": "https://github.com/riccardopinato/AppLab/actions",
+      "releasesUrl": "https://github.com/riccardopinato/AppLab/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Design-App",
+      "name": "Design App",
+      "repo": "Design-App",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/Design-App",
+      "actionsUrl": "https://github.com/riccardopinato/Design-App/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Design-App/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Interactive-Scene-Core",
+      "name": "Interactive-Scene-Core",
+      "repo": "Interactive-Scene-Core",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/Interactive-Scene-Core",
+      "actionsUrl": "https://github.com/riccardopinato/Interactive-Scene-Core/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Interactive-Scene-Core/releases",
+      "web": [],
+      "packages": []
+    },
+    {
+      "id": "Siti-belli-e-interessanti-per-idee",
+      "name": "Siti-belli-e-interessanti-per-idee",
+      "repo": "Siti-belli-e-interessanti-per-idee",
+      "category": "infrastruttura",
+      "repoUrl": "https://github.com/riccardopinato/Siti-belli-e-interessanti-per-idee",
+      "actionsUrl": "https://github.com/riccardopinato/Siti-belli-e-interessanti-per-idee/actions",
+      "releasesUrl": "https://github.com/riccardopinato/Siti-belli-e-interessanti-per-idee/releases",
+      "web": [],
+      "packages": []
+    }
+  ]
+}
