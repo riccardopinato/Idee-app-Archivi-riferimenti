@@ -20,7 +20,8 @@ class SyncHealthTests(unittest.TestCase):
         self.assertEqual(s["schemaVersion"], 1)
         self.assertEqual(s["automation"]["timezone"], "Europe/Rome")
         self.assertEqual(s["automation"]["daily_hour"], "08:00")
-        self.assertEqual(s["last_full_audit"]["status"], "PENDING")
+        self.assertEqual(s["last_full_audit"]["status"], "PARTIAL")
+        self.assertIn("SOURCE_RECONCILIATION", s["last_full_audit"]["checkpoint"])
         self.assertIsNone(s["last_full_audit"]["completed_at"])
         self.assertIsNone(s["last_automated_run"])
 
