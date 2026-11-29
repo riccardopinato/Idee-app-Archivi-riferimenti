@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-08T22:55:54.064Z",
+  "generatedAt": "2026-11-29T16:34:33.131Z",
   "sourceRepository": "riccardopinato/Idee-app-Archivi-riferimenti",
   "catalog_source_sha": "d13bd58666ddc6e5ebdd761b2c7052dffb2af347",
   "factoryBaseline": {
-    "sha": "a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1",
+    "sha": "faefbd1df4408835d687340f24cce49dedb252a8",
     "master": "27",
-    "goldenIndex": "29",
-    "current_url": "https://github.com/riccardopinato/App-Factory-Core/blob/a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1/CURRENT.yaml"
+    "goldenIndex": "31",
+    "current_url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/CURRENT.yaml"
   },
-  "completeness": "COMPLETO rispetto ai registri: 61 Golden (2 E5 scoped), 20 Reuse Passport da 17 donor: 15 E3 con prove exact-head, 4 E3 storici non normalizzati e 1 E2. 199 capability e 441 associazioni su 48 app/idee.",
-  "evidenceRules": "Sorgente dichiarata != codice confermato != CI exact-head != dispositivo != release; non promuovere tramite inferenza.",
+  "completeness": "UPDATED 2026-11-29: 37 public GitHub repository default-branch HEADs observed and reconciled; CAP/Golden/Passport editorial catalog content remains sourced from 2026-11-08 (199 CAP / 441 associations, 61 historical Golden scope), NOT re-certified as 2026-11-29. Per-record source timestamps prevail. No private repository names in refreshed repoObservations.",
+  "evidenceRules": "Sorgente dichiarata != codice confermato != CI exact-head != dispositivo != release; non promuovere tramite inferenza. The snapshot generation date is not a CAP/Golden review date. 2026-11-29 repo SHA observations prove only GitHub default HEAD, not CI, feature, device or Play.",
   "data": {
     "projects": [
       {
@@ -8492,159 +8492,226 @@
     ],
     "repoObservations": {
       "Agenda-per-Anna": {
-        "sha": "e5b956caf7976b70afe8269fe55697f2af21c568",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Notes-Ecosistema": {
-        "sha": "f11ca0bee1594ccf95ca2876a1df0c658459aeb4",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "World-Days": {
-        "sha": "bb662cb21506b6157658f43070c2059c960637b5",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "TrailPath": {
-        "sha": "3f44ab37c0881e4315033797c451cec723e23cd2",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Battery_Guard": {
-        "sha": "d8cf237ab2df2daf427b87ca057871e3143bccc7",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Wonderlog": {
-        "sha": "b4840e845336fb6df6f823986b8cf0a731e66a35",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "AppLab": {
-        "sha": "58cb25070b80673f1e9d12593bceb496b83bc6f0",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "CamperBoss": {
-        "sha": "ae30d08f23aa7e8c835927bc98127f25662d2f6a",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "PDF-Unifier": {
-        "sha": "3aacb3e2ac4822db4601fe5c217c016cecc6cbf4",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Phone-Guard": {
-        "sha": "ba377aa0fadbe2d7e5ec603f5abd4b69d411ed3c",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "FocuSense": {
-        "sha": "bdc8becfff1b1a5f629456deb34170f0d905d8b7",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "App-Factory-Core": {
-        "sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Idee-app-Archivi-riferimenti": {
-        "sha": "d13bd58666ddc6e5ebdd761b2c7052dffb2af347",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "In-Cucina-con-gli-Anime": {
-        "sha": "478f6db6d6cdcfe9adcbddacfe834cb7fbc345e7",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "1000-AI-collection-tools": {
-        "sha": "3fec0fc008894f364cdef0f18419b5b575c24d55",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "180FlipCharge": {
-        "sha": "1d4a9f3492afab2c4486738c466ce2acc38719c0",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Analisi-delle-mie-stelle-github": {
-        "sha": "493db7d438f530957ddae03a4fe1777548c5f4f6",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+        "sha": "8838391fca9e8592a8c7e51c884a8be389936502",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Agenda-per-Anna/commit/8838391fca9e8592a8c7e51c884a8be389936502"
       },
       "Android-Omni-Cleaner": {
-        "sha": "a753baa8ad0b647be747050ac7e2f6d1fde85465",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+        "sha": "b3302045fabc4e475768500db4874df645a637f0",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Android-Omni-Cleaner/commit/b3302045fabc4e475768500db4874df645a637f0"
       },
-      "App-corpo-umano": {
-        "sha": "0a0cdbd2564e2e6db20f6aab9f6c07eba6722556",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "World-Days": {
+        "sha": "547b31d60ece953a3dd9bf32703cb21ba32f1ed3",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/World-Days/commit/547b31d60ece953a3dd9bf32703cb21ba32f1ed3"
       },
-      "app-fotografia": {
-        "sha": "e7538d7dfc484f81f37a8e4363cd56a5b742e804",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "CookingAnime": {
+        "sha": "2ca7a04ddb6f3081d5de61b235a4ba0ccdb08971",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/CookingAnime/commit/2ca7a04ddb6f3081d5de61b235a4ba0ccdb08971"
       },
-      "btrader": {
-        "sha": "59721c9ca1601f29bfa382e0a3131b9dfc02cc2d",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "ArtDrift-Infinite-Art-Gallery": {
+        "sha": "5c514e867d03f8b2a3b96bc622eb0893b4b9a08b",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/commit/5c514e867d03f8b2a3b96bc622eb0893b4b9a08b"
       },
-      "Cozy-game-nome-da-scegliere-": {
-        "sha": "433ffe98cd2f658a2e15b2b6029336b5487e881d",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "GalleryDrift": {
+        "sha": "469cdb3463734dcecc8f72d16947a2240a7a4667",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/GalleryDrift/commit/469cdb3463734dcecc8f72d16947a2240a7a4667"
       },
-      "Design-App": {
-        "sha": "546a1c187824a416b5caf3b841c8f143b373aae1",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "Adaptive-Landscape-Android": {
+        "sha": "ae76dea3af9e23dfd078107ad9ee40af2e7041ed",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/commit/ae76dea3af9e23dfd078107ad9ee40af2e7041ed"
       },
-      "desktop-tutorial": {
-        "sha": "ce1383559996b0e0d447a4208b78431da23ff49b",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "CashMateAI": {
+        "sha": "14035dbfd630d860da83adad08ba216cbcb31b7c",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/CashMateAI/commit/14035dbfd630d860da83adad08ba216cbcb31b7c"
       },
-      "FrameLab-Google-AI-Studio": {
-        "sha": "239995759e2b56f5315a061a169404c591d77f39",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "Battery_Guard": {
+        "sha": "1343f09d21ace8adf3976b3fd347183f38e5ab68",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Battery_Guard/commit/1343f09d21ace8adf3976b3fd347183f38e5ab68"
       },
-      "Neon-arcade-runner": {
-        "sha": "ecb79f6fc2ed24513cc04dab5a44ca4606b5ab59",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "TrailPath": {
+        "sha": "74a5cf87d0be55900d9be318af53972643eebd32",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/TrailPath/commit/74a5cf87d0be55900d9be318af53972643eebd32"
       },
-      "Notification-Control": {
-        "sha": "664cf8c7eaaa8843711ddc99b62b547a1997fcb9",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+      "Notes-Ecosistema": {
+        "sha": "22892b336e4587dc2daa1e8df970b873e72e41d7",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Notes-Ecosistema/commit/22892b336e4587dc2daa1e8df970b873e72e41d7"
+      },
+      "Wonderlog": {
+        "sha": "85a6fbcc914224b6753d9e405cc8fbc2e4d40cc6",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Wonderlog/commit/85a6fbcc914224b6753d9e405cc8fbc2e4d40cc6"
+      },
+      "CamperBoss": {
+        "sha": "fe3b10d435e120cc952a90cd6bc06c66b6b2521a",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/CamperBoss/commit/fe3b10d435e120cc952a90cd6bc06c66b6b2521a"
+      },
+      "180FlipCharge": {
+        "sha": "7de05b83e3465225f9732da489c08e6140026c46",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/180FlipCharge/commit/7de05b83e3465225f9732da489c08e6140026c46"
+      },
+      "Phone-Guard": {
+        "sha": "0586b41ef439b4ac20a834ac74c9c3d8186fa82a",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Phone-Guard/commit/0586b41ef439b4ac20a834ac74c9c3d8186fa82a"
+      },
+      "PDF-Unifier": {
+        "sha": "03acc73ad8122a8aac4ee1c728f9875791bb4c49",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/PDF-Unifier/commit/03acc73ad8122a8aac4ee1c728f9875791bb4c49"
       },
       "Pocket-Guard": {
-        "sha": "dcec7d82e374e955f1e06c2c8d0a9143c418b6d7",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
-      },
-      "Send-to-pc": {
-        "sha": "bd271cb96b565e4b937f0e7cfe14058759f830b3",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+        "sha": "fbe2dbdabe4f6b7c90c12c906b8a48d41dbef6fd",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Pocket-Guard/commit/fbe2dbdabe4f6b7c90c12c906b8a48d41dbef6fd"
       },
       "Tabletop-Motion-Alarm": {
-        "sha": "9e67bcbd84e8add7d183349644d3f6f6bbe9ffe0",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+        "sha": "04bb247a736289eb85de7506ae7abdd315a72a7b",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Tabletop-Motion-Alarm/commit/04bb247a736289eb85de7506ae7abdd315a72a7b"
+      },
+      "FocuSense": {
+        "sha": "99cce9e78963238854e3bbf4fb9c3f6e5e79d6ed",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/FocuSense/commit/99cce9e78963238854e3bbf4fb9c3f6e5e79d6ed"
+      },
+      "Neon-arcade-runner": {
+        "sha": "53cfae4b6cca45ce0e3b9d5c74a483a16329f374",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Neon-arcade-runner/commit/53cfae4b6cca45ce0e3b9d5c74a483a16329f374"
       },
       "TasteAI": {
-        "sha": "fc2f80e43f91b441863f8e3a77ae7196251979cf",
-        "at": "2026-11-08T12:17:00Z",
-        "source": "GitHub HEAD (code observation only; not CI/device)"
+        "sha": "2e6cb127a081365efe565d5f0b8ad1435c2fe4ba",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/TasteAI/commit/2e6cb127a081365efe565d5f0b8ad1435c2fe4ba"
+      },
+      "Send-to-pc": {
+        "sha": "bbcf89102cebbcfc2c7d0f235349f4ab21ac70be",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Send-to-pc/commit/bbcf89102cebbcfc2c7d0f235349f4ab21ac70be"
+      },
+      "Notification-Control": {
+        "sha": "3a38648f730fff591a85e48b5f4757073adc4663",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Notification-Control/commit/3a38648f730fff591a85e48b5f4757073adc4663"
+      },
+      "AppLab": {
+        "sha": "7d5ab8e6b026c7a06002a084e4d46452b3f004ef",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/AppLab/commit/7d5ab8e6b026c7a06002a084e4d46452b3f004ef"
+      },
+      "btrader": {
+        "sha": "efcd884d1b58475fc01e3a9ffa53a22489399eaf",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/btrader/commit/efcd884d1b58475fc01e3a9ffa53a22489399eaf"
+      },
+      "1000-AI-collection-tools": {
+        "sha": "e78e1dce82f2d5b9e3a9c692942900684be94666",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/1000-AI-collection-tools/commit/e78e1dce82f2d5b9e3a9c692942900684be94666"
+      },
+      "app-fotografia": {
+        "sha": "d310ab4e549f4c9cdb6f081e902cba3e469635e9",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/app-fotografia/commit/d310ab4e549f4c9cdb6f081e902cba3e469635e9"
+      },
+      "App-corpo-umano": {
+        "sha": "65c79df53209e727918d316bb2fa6b625a15c6fa",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/App-corpo-umano/commit/65c79df53209e727918d316bb2fa6b625a15c6fa"
+      },
+      "App-Factory-Core": {
+        "sha": "faefbd1df4408835d687340f24cce49dedb252a8",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/commit/faefbd1df4408835d687340f24cce49dedb252a8"
+      },
+      "Analisi-delle-mie-stelle-github": {
+        "sha": "dc3d3e6cdf5bdfb6ca8d2984b430adde1aff7d1e",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Analisi-delle-mie-stelle-github/commit/dc3d3e6cdf5bdfb6ca8d2984b430adde1aff7d1e"
+      },
+      "Design-App": {
+        "sha": "898096fc952cfaa5cfa450f9c844ef9fe48ed864",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Design-App/commit/898096fc952cfaa5cfa450f9c844ef9fe48ed864"
+      },
+      "Idee-app-Archivi-riferimenti": {
+        "sha": "dc4a999e9b69360d77869ac2afd160fc37db7a92",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/dc4a999e9b69360d77869ac2afd160fc37db7a92"
+      },
+      "App-Factory-Agent-Core": {
+        "sha": "7e9aba73c0b4dbbac325cb64b808bf957d9103d9",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/App-Factory-Agent-Core/commit/7e9aba73c0b4dbbac325cb64b808bf957d9103d9"
+      },
+      "Finance-Intelligence-Agent": {
+        "sha": "44a947f043c720bd95ddb1014428f0c08148c6a6",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Finance-Intelligence-Agent/commit/44a947f043c720bd95ddb1014428f0c08148c6a6"
+      },
+      "Interactive-Scene-Core": {
+        "sha": "1ab3a7a22ff7d8f9da0bef59ae1e6e20b2d66012",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Interactive-Scene-Core/commit/1ab3a7a22ff7d8f9da0bef59ae1e6e20b2d66012"
+      },
+      "Siti-belli-e-interessanti-per-idee": {
+        "sha": "598c88a93b88c6a76df1239a8b6fefe9893c0475",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/Siti-belli-e-interessanti-per-idee/commit/598c88a93b88c6a76df1239a8b6fefe9893c0475"
+      },
+      "gitiasei": {
+        "sha": "1042529990aba6476e7e3cd6c871522cc26fbe94",
+        "at": "2026-11-29T16:34:33.131Z",
+        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "url": "https://github.com/riccardopinato/gitiasei/commit/1042529990aba6476e7e3cd6c871522cc26fbe94"
       }
     },
     "capabilityCounts": {
@@ -9804,5 +9871,10 @@
       "donor_manifest_source_commit": "a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1"
     }
   },
-  "snapshot_sha": "factory_a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1_caps_199_441"
+  "snapshot_sha": "factory_faefbd1d_catalog_d13bd586_heads37_20261129",
+  "catalogAsOf": "2026-11-08",
+  "catalogSourceStatus": "HISTORICAL_UNCHANGED",
+  "repoObservedAt": "2026-11-29T16:34:33.131Z",
+  "repoPublicCount": 37,
+  "sourceObservationMainSha": "dc4a999e9b69360d77869ac2afd160fc37db7a92"
 }
