@@ -2,7 +2,7 @@
 
 La dashboard HTML locale usa il JSON in `data/snapshot.json` come input pubblico **read-only**. Non è il catalogo canonico e non contiene credenziali. L'archivio autorevole resta nei repository App-Factory-Core e Idee-app-Archivi-riferimenti; le decisioni per-app rimangono nelle rispettive Product Bible e roadmap.
 
-**Aggiornamento:** l'attività ChatGPT esistente «App Factory v27 — Tempo reale» alle 09:30 Europe/Rome è configurata per proporre aggiornamenti incrementali del JSON tramite PR, senza altre automazioni. Se non può scrivere o validare, deve dichiarare esplicitamente il blocco: non esiste una sincronizzazione implicita della pagina né del browser.
+**Aggiornamento 29/11/2026:** il pulsante «Aggiorna» e il caricamento iniziale rileggono **tre dataset** GitHub (`snapshot.json`, `deploy_hub.json`, `context_fleet.json`) senza crearne nuovi. Il dataset generale contiene HEAD verificati il 29 novembre per 37 repository pubblici; i CAP/Golden, Passport e metriche editoriali derivano ancora dal catalogo dell'**8 novembre**. Le due date sono esposte separatamente nel sito: generare un nuovo snapshot non certifica retroattivamente i record storici. Il task autonomo «App Factory — Deploy Hub» controlla il registro ogni giorno; il vecchio task trasversale 10x rimane disattivato. Per aggiornare effettivamente i dati remoti serve una riconciliazione verificata tramite PR e CI, non basta F5.
 
 ## Workflow Context Sync (11/11/2026)
 
@@ -45,3 +45,11 @@ Il file distingue esplicitamente `VERCEL_READY` (stato del provider, non prova d
 Il sito recupera il JSON pubblico da GitHub a ogni apertura e col pulsante «Rileggi registro»; **non altera il localStorage** esistente `appfactory-control-center-v1` né promuove automaticamente gli stati del catalogo. Il refresh del JSON richiede dati verificabili, PR/CI e le regole del Master corrente. Repository privati, token e dati sensibili sono esclusi.
 
 Test: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
+
+## Correzione freshness e produzione — 29 novembre 2026
+
+La data dell'ultimo **controllo del browser** (`lastRemoteSync.fetchedAt`), la data **generazione snapshot** (`generatedAt`), la data degli **HEAD GitHub** (`repoObservedAt`) e la data del **catalogo CAP/Golden** (`catalogAsOf`) sono entità distinte e non intercambiabili. Il pulsante di aggiornamento consulta tutti i tre JSON, visualizza il risultato e non promette un nuovo audit. Preservare per-record provenance e localStorage.
+
+La prima correzione è anche un problema di distribuzione: il dominio `app-factory-control-center.vercel.app` era associato a una vecchia release **production** di novembre, mentre la versione con Deploy Hub era stata pubblicata solo in **preview**. Il fix va rilasciato sul dominio production del progetto esistente e controllato con un deploy `target=production`, senza aprire un secondo sito.
+
+Test specifici: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
