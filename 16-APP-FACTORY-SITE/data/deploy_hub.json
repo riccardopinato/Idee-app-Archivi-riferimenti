@@ -522,6 +522,12 @@
           "url": "https://app-factory-control-center.vercel.app",
           "kind": "DASHBOARD",
           "evidence": "VERCEL_READY"
+        },
+        {
+          "label": "Deploy Hub 29/11 (preview)",
+          "url": "https://app-factory-control-center-454nqc9i5.vercel.app",
+          "kind": "PREVIEW",
+          "evidence": "VERCEL_READY"
         }
       ],
       "packages": []
