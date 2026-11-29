@@ -20,13 +20,13 @@ class SiteSnapshotTests(unittest.TestCase):
 
     def test_canonical_counts(self):
         d = self.rows
-        self.assertEqual(len(d["goldens"]), 61)
+        self.assertEqual(len(d["goldens"]), 63)
         self.assertEqual(len(d["passports"]), 20)
         self.assertEqual(len(d["capabilities"]), 441)
         self.assertEqual(len({x["id"] for x in d["capabilities"]}), 199)
         self.assertEqual(len({(x["id"], x["project"]) for x in d["capabilities"]}), 441)
         self.assertEqual(len(d["consumerMatrix"]), 48)
-        self.assertEqual(len({x["registry_id"] for x in d["goldens"]}), 61)
+        self.assertEqual(len({x["registry_id"] for x in d["goldens"]}), 63)
         self.assertEqual(len({x["id"] for x in d["passports"]}), 20)
         self.assertEqual(len(d["reusable"]), 20)
 
