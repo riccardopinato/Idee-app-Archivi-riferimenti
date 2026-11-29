@@ -19,14 +19,14 @@
     "checkpoint": "2026-11-29_SOURCE_RECONCILIATION_10_SECTIONS",
     "source_commit": null,
     "sections_reviewed": 10,
-    "sections_reconciled": 7,
+    "sections_reconciled": 6,
     "sections_partial": 3,
     "sections_historical": 1,
     "scope": "Canonical source reconciliation of all Site sections (not 20/20 per-product functional audits, real-device QA or automatic workflow proof).",
     "remaining": [
-      "Per-product QA/roadmap review across all 20 products",
-      "Context Fleet revalidation across workflow slots",
-      "Check dynamic live web/APK reachability and Play device tests"
+      "Product-level full QA/roadmap and physical releases across 29 monitored items",
+      "Context Fleet revalidation across 35 workflow slots",
+      "Live web/APK reachability tests independent from link/provider evidence"
     ],
     "evidence": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/tree/feat/full-dashboard-audit-font-20261129/16-APP-FACTORY-SITE"
   },
@@ -37,7 +37,7 @@
       "state": "OBSERVED",
       "source_as_of": "2026-11-29",
       "last_verified_at": "2026-11-29T16:59:14.130Z",
-      "source_sha": "1068586b1f7d8d8309b74c9d33ca58777ab7a1f1",
+      "source_sha": "b5e046ba50c742bd33b68c95709707880d3cc4dc",
       "record_counts": {
         "public_repos": 37
       },
@@ -63,13 +63,14 @@
       "state": "PARTIAL",
       "source_as_of": "2026-11-29",
       "last_verified_at": "2026-11-29T16:59:14.130Z",
-      "source_sha": "1068586b1f7d8d8309b74c9d33ca58777ab7a1f1",
+      "source_sha": "b5e046ba50c742bd33b68c95709707880d3cc4dc",
       "record_counts": {
-        "portfolio_projects": 20,
-        "source_readmes_reviewed": 12
+        "portfolio_projects": 29,
+        "added_this_audit": 9,
+        "product_readmes_reviewed": 16
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "20 projects linked to current observed repo heads; 12 READMEs reviewed; per-product physical QA and product roadmaps not fully reconciled. The display status is not a new certification."
+      "note": "29 public product/infra portfolio rows; nine omitted repos added with explicit UNVERIFIED status. 16 source READMEs reviewed, per-app QA/roadmap gate remains open."
     },
     "capabilities": {
       "label": "Capability e associazioni",
