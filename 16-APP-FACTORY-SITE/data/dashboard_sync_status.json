@@ -10,13 +10,25 @@
     "daily_hour": "08:00",
     "weekly_deep_audit_day": "Sunday",
     "first_deep_audit_due": "2026-11-30",
-    "note": "Scheduled execution must be verified independently; job may be blocked by CI/provider/permissions."
+    "note": "Automated runs independent; this manual source audit does not count as a scheduled task execution."
   },
   "last_full_audit": {
-    "status": "PENDING",
+    "status": "PARTIAL",
+    "started_at": "2026-11-29T16:59:14.130Z",
     "completed_at": null,
-    "checkpoint": null,
-    "source_commit": null
+    "checkpoint": "2026-11-29_SOURCE_RECONCILIATION_10_SECTIONS",
+    "source_commit": null,
+    "sections_reviewed": 10,
+    "sections_reconciled": 6,
+    "sections_partial": 3,
+    "sections_historical": 1,
+    "scope": "Canonical source reconciliation of all Site sections (not 20/20 per-product functional audits, real-device QA or automatic workflow proof).",
+    "remaining": [
+      "Product-level full QA/roadmap and physical releases across 29 monitored items",
+      "Context Fleet revalidation across 35 workflow slots",
+      "Live web/APK reachability tests independent from link/provider evidence"
+    ],
+    "evidence": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/tree/feat/full-dashboard-audit-font-20261129/16-APP-FACTORY-SITE"
   },
   "last_automated_run": null,
   "sections": {
@@ -24,19 +36,19 @@
       "label": "Repository GitHub",
       "state": "OBSERVED",
       "source_as_of": "2026-11-29",
-      "last_verified_at": "2026-11-29T16:34:33.131Z",
-      "source_sha": "63c8c0cd44930690a493bec399063a3fb1cd690f",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "b5e046ba50c742bd33b68c95709707880d3cc4dc",
       "record_counts": {
         "public_repos": 37
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "37 default branch SHA observations; does not certify CI, features, device or Play."
+      "note": "Reconciled 37 authenticated default branch heads (public only); no CI/device inference."
     },
     "deploy": {
       "label": "Deploy Web e APK",
       "state": "OBSERVED",
       "source_as_of": "2026-11-29",
-      "last_verified_at": null,
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
       "source_sha": "0a28815f88dc886e885fbce2b7f855f8c259ba7a",
       "record_counts": {
         "public_repos": 37,
@@ -44,83 +56,102 @@
         "package_links": 10
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/deploy_hub.json",
-      "note": "Observed links/READY provider metadata; not all URLs or APK installs browser-verified."
+      "note": "Deploy registry re-read; Vercel READY/Pages/GitHub assets reflect separate evidence, not proof of HTTP/browser reachability or APK installation."
     },
     "portfolio": {
       "label": "Progetti e stato app",
-      "state": "HISTORICAL",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "dafe9dc2a471ab63dedc857322a76488fc19a12e",
+      "state": "PARTIAL",
+      "source_as_of": "2026-11-29",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "b5e046ba50c742bd33b68c95709707880d3cc4dc",
       "record_counts": {
-        "projects": 20
+        "portfolio_projects": 29,
+        "added_this_audit": 9,
+        "product_readmes_reviewed": 16
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "Portfolio records not individually reconciled against 29 Nov product repositories."
+      "note": "29 public product/infra portfolio rows; nine omitted repos added with explicit UNVERIFIED status. 16 source READMEs reviewed, per-app QA/roadmap gate remains open."
     },
     "capabilities": {
       "label": "Capability e associazioni",
-      "state": "HISTORICAL",
+      "state": "OBSERVED",
       "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "d13bd58666ddc6e5ebdd761b2c7052dffb2af347",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "53054c9246e163f41d0d8b9d2f4dc015dea8b01b",
       "record_counts": {
         "capabilities": 199,
-        "associations": 441
+        "associations": 441,
+        "differences": 0
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY.json",
-      "note": "Source catalog historical; no automated promotion of evidence states."
+      "note": "All 441 associations compared to unchanged canonical REGISTRO_CAPABILITY at 29 Nov. Original source state/evidence dates remain 8 Nov; no source-specific feature tests."
     },
     "goldens": {
       "label": "Golden Factory",
-      "state": "HISTORICAL",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1",
+      "state": "OBSERVED",
+      "source_as_of": "2026-11-27",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "079147d492b07b575a69113792077776af81a160",
       "record_counts": {
-        "historical_golden_records": 61
+        "goldens": 63,
+        "new_from_previous": 2
       },
       "source_url": "https://github.com/riccardopinato/App-Factory-Core/blob/main/golden/GOLDEN_REGISTRY.yaml",
-      "note": "UI snapshot references older Golden Index; Core CURRENT now points to v31. Full reconciliation pending."
+      "note": "All 63 Golden Registry entries reconciled at 29 Nov; added REA CLI process and Product-Owned Design System (Draft). Registry v31; no promotion."
     },
     "donor": {
       "label": "Donor e riuso",
-      "state": "HISTORICAL",
+      "state": "OBSERVED",
       "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "dafe9dc2a471ab63dedc857322a76488fc19a12e",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "7b1b429cb2e503ae164466d1e25386d38cf1becc",
       "record_counts": {
-        "historical_passports": 20
+        "passports": 20,
+        "reusable": 20
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "Passport and reuse evidence remains dated; not re-certified."
+      "note": "20 PASSPORTS source records compared by inventory, pinned E3 evidence remains from historic runs; not newly re-certified or tested on consumers."
     },
     "ideas": {
       "label": "Idee e backlog",
-      "state": "HISTORICAL",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "dafe9dc2a471ab63dedc857322a76488fc19a12e",
+      "state": "OBSERVED",
+      "source_as_of": "2026-11-26",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/tree/main/11-NUOVE-IDEE",
-      "note": "Backlog not reconciled against current inbox/catalog."
+      "note": "Reconciled 26 Nov Inbox and historic catalog; 32 visible entries. 10 MAIL proposals remain deferred, 8 AUDMAIL and 3 utilities are candidates; not approved as new projects.",
+      "record_counts": {
+        "visible_ideas": 32,
+        "new_ideas": 25
+      }
     },
     "roadmap": {
       "label": "Roadmap",
-      "state": "HISTORICAL",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "dafe9dc2a471ab63dedc857322a76488fc19a12e",
+      "state": "PARTIAL",
+      "source_as_of": "2026-11-29",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "7e991a0fae2e47160c9a967087ac3c7567e78ff4",
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "Project roadmaps/steps require source-by-source review."
+      "note": "Canonical 10x queue imported read-only with 35 VERIFIED per source and one BLOCKED. Local five-step roadmap is separate and not automatically promoted to complete.",
+      "record_counts": {
+        "canonical_tasks": 57,
+        "verified_source_scope": 35,
+        "planned": 21,
+        "blocked": 1,
+        "local_maxi_steps": 5
+      }
     },
     "blockers": {
       "label": "Dipendenze e blocchi",
-      "state": "HISTORICAL",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": null,
-      "source_sha": "dafe9dc2a471ab63dedc857322a76488fc19a12e",
+      "state": "PARTIAL",
+      "source_as_of": "2026-11-29",
+      "last_verified_at": "2026-11-29T16:59:14.130Z",
+      "source_sha": "7e991a0fae2e47160c9a967087ac3c7567e78ff4",
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/snapshot.json",
-      "note": "Source-readiness and blockers must be reconciled with product-level evidence."
+      "note": "X10-008 requires human gate for private canonical code/provenance; remaining product-specific blocker resolution needs independent verification.",
+      "record_counts": {
+        "canonical_blocked": 1
+      }
     },
     "fleet": {
       "label": "Context Fleet",
@@ -134,7 +165,8 @@
         "private_anonymized": 3
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/context_fleet.json",
-      "note": "Workflow snapshots from Nov 11; cron execution not established from date alone."
+      "note": "Context Fleet source unchanged since 11 Nov; no new workflow-schedule runs or branch permissions audited here. Historical, not real-time."
     }
-  }
+  },
+  "last_manual_audit_at": "2026-11-29T16:59:14.130Z"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T16:34:33.131Z",
+  "generatedAt": "2026-11-29T16:57:10.971Z",
   "sourceRepository": "riccardopinato/Idee-app-Archivi-riferimenti",
   "catalog_source_sha": "d13bd58666ddc6e5ebdd761b2c7052dffb2af347",
   "factoryBaseline": {
@@ -9,7 +9,7 @@
     "goldenIndex": "31",
     "current_url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/CURRENT.yaml"
   },
-  "completeness": "UPDATED 2026-11-29: 37 public GitHub repository default-branch HEADs observed and reconciled; CAP/Golden/Passport editorial catalog content remains sourced from 2026-11-08 (199 CAP / 441 associations, 61 historical Golden scope), NOT re-certified as 2026-11-29. Per-record source timestamps prevail. No private repository names in refreshed repoObservations.",
+  "completeness": "PARTIAL SOURCE AUDIT 2026-11-29: 37 public repo HEADs; 199 CAP/441 associations reconciled to unchanged 2026-11-08 catalog; 63 Golden entries from registry updated 2026-11-27; 20 historical Passport; 32 idea entries including new 26 Nov inbox; 57 Factory 10x tasks (35 VERIFIED source-scoped, 21 PLANNED, 1 BLOCKED). 29 public product/infrastructure portfolio rows aligned to Deploy Hub; per-app device/Store states and Context Fleet remain independently unverified.",
   "evidenceRules": "Sorgente dichiarata != codice confermato != CI exact-head != dispositivo != release; non promuovere tramite inferenza. The snapshot generation date is not a CAP/Golden review date. 2026-11-29 repo SHA observations prove only GitHub default HEAD, not CI, feature, device or Play.",
   "data": {
     "projects": [
@@ -26,7 +26,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "8838391fca9e8592a8c7e51c884a8be389936502",
+        "reported_source_milestone": "rc.6+140 (README 19/11; verificare commit successivi)",
+        "readme_url": "https://github.com/riccardopinato/Agenda-per-Anna/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "notes",
@@ -41,7 +47,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "22892b336e4587dc2daa1e8df970b873e72e41d7",
+        "reported_source_milestone": "Flutter v0.56.3 (README)",
+        "readme_url": "https://github.com/riccardopinato/Notes-Ecosistema/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "world",
@@ -56,7 +68,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "547b31d60ece953a3dd9bf32703cb21ba32f1ed3",
+        "reported_source_milestone": "schede editoriali e Fast Track (README 27/11, PR candidata)",
+        "readme_url": "https://github.com/riccardopinato/World-Days/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "trail",
@@ -71,7 +89,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "74a5cf87d0be55900d9be318af53972643eebd32",
+        "reported_source_milestone": "v0.9.15 RC build 27 (README, device QA separata)",
+        "readme_url": "https://github.com/riccardopinato/TrailPath/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "battery",
@@ -86,7 +110,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "1343f09d21ace8adf3976b3fd347183f38e5ab68",
+        "reported_source_milestone": "sorgente v1.8.1+27 (README, non release certificata)",
+        "readme_url": "https://github.com/riccardopinato/Battery_Guard/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "wonder",
@@ -101,7 +131,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "85a6fbcc914224b6753d9e405cc8fbc2e4d40cc6",
+        "reported_source_milestone": "migrazione Flutter; cutover non ancora attestato (README)",
+        "readme_url": "https://github.com/riccardopinato/Wonderlog/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "applab",
@@ -116,7 +152,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "7d5ab8e6b026c7a06002a084e4d46452b3f004ef",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "camper",
@@ -131,7 +170,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "fe3b10d435e120cc952a90cd6bc06c66b6b2521a",
+        "reported_source_milestone": "Step 16 release candidate Android/Web (README)",
+        "readme_url": "https://github.com/riccardopinato/CamperBoss/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "pdf",
@@ -146,7 +191,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "03acc73ad8122a8aac4ee1c728f9875791bb4c49",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "phone",
@@ -161,7 +209,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "0586b41ef439b4ac20a834ac74c9c3d8186fa82a",
+        "reported_source_milestone": "v0.9.7 / code 9 (README)",
+        "readme_url": "https://github.com/riccardopinato/Phone-Guard/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "focus",
@@ -176,12 +230,15 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "99cce9e78963238854e3bbf4fb9c3f6e5e79d6ed",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "cooking",
         "name": "Cooking Anime",
-        "repo": "In-Cucina-con-gli-Anime",
+        "repo": "CookingAnime",
         "priority": "P2",
         "status": "Da verificare",
         "stack": "Da verificare",
@@ -191,7 +248,14 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "observed_repo_alias": "In-Cucina-con-gli-Anime",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "2ca7a04ddb6f3081d5de61b235a4ba0ccdb08971",
+        "reported_source_milestone": "F3F 20 ricette (README, non equivale a Store)",
+        "readme_url": "https://github.com/riccardopinato/CookingAnime/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "frame",
@@ -206,7 +270,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "d310ab4e549f4c9cdb6f081e902cba3e469635e9",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "send",
@@ -221,7 +288,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "bbcf89102cebbcfc2c7d0f235349f4ab21ac70be",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "flip",
@@ -236,7 +306,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "7de05b83e3465225f9732da489c08e6140026c46",
+        "reported_source_milestone": "v0.8.3 / versionCode 13 (README)",
+        "readme_url": "https://github.com/riccardopinato/180FlipCharge/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "pocket",
@@ -251,7 +327,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "fbe2dbdabe4f6b7c90c12c906b8a48d41dbef6fd",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "tabletop",
@@ -266,7 +345,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "04bb247a736289eb85de7506ae7abdd315a72a7b",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "taste",
@@ -281,7 +363,10 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "2e6cb127a081365efe565d5f0b8ad1435c2fe4ba",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "omni",
@@ -296,7 +381,13 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "b3302045fabc4e475768500db4874df645a637f0",
+        "reported_source_milestone": "Maxi step 9.7 (README, QA fisica in parte documentata)",
+        "readme_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/main/README.md",
+        "readme_audit_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
       },
       {
         "id": "notification",
@@ -311,7 +402,171 @@
         "source": "Catalogo portafoglio, non certificazione corrente",
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
-        "last_checked_at": "2026-11-08T10:51:38.555Z"
+        "last_checked_at": "2026-11-08T10:51:38.555Z",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "repository_head": "3a38648f730fff591a85e48b5f4757073adc4663",
+        "source_status_note": "README/source observation only; product/device/store state requires direct evidence. Original portfolio status is historical."
+      },
+      {
+        "id": "repo-app-corpo-umano",
+        "name": "App-corpo-umano",
+        "repo": "App-corpo-umano",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/App-corpo-umano",
+        "source_sha": "65c79df53209e727918d316bb2fa6b625a15c6fa",
+        "repository_head": "65c79df53209e727918d316bb2fa6b625a15c6fa",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store."
+      },
+      {
+        "id": "repo-artdrift-infinite-art-gallery",
+        "name": "Art Drift",
+        "repo": "ArtDrift-Infinite-Art-Gallery",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery",
+        "source_sha": "5c514e867d03f8b2a3b96bc622eb0893b4b9a08b",
+        "repository_head": "5c514e867d03f8b2a3b96bc622eb0893b4b9a08b",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store.",
+        "reported_source_milestone": "Canvas infinito Flutter e catalogo arte (README); release/device QA separati",
+        "readme_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/main/README.md"
+      },
+      {
+        "id": "repo-btrader",
+        "name": "btrader",
+        "repo": "btrader",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/btrader",
+        "source_sha": "efcd884d1b58475fc01e3a9ffa53a22489399eaf",
+        "repository_head": "efcd884d1b58475fc01e3a9ffa53a22489399eaf",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store."
+      },
+      {
+        "id": "repo-cashmateai",
+        "name": "CashMate AI",
+        "repo": "CashMateAI",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/CashMateAI",
+        "source_sha": "14035dbfd630d860da83adad08ba216cbcb31b7c",
+        "repository_head": "14035dbfd630d860da83adad08ba216cbcb31b7c",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store.",
+        "reported_source_milestone": "Sorgenti Android Kotlin recuperati, PR #3 e CI fonte documentata nel README del 26/11",
+        "readme_url": "https://github.com/riccardopinato/CashMateAI/blob/main/README.md"
+      },
+      {
+        "id": "repo-adaptive-landscape-android",
+        "name": "Deskland / Adaptive Landscape",
+        "repo": "Adaptive-Landscape-Android",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/Adaptive-Landscape-Android",
+        "source_sha": "ae76dea3af9e23dfd078107ad9ee40af2e7041ed",
+        "repository_head": "ae76dea3af9e23dfd078107ad9ee40af2e7041ed",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store.",
+        "reported_source_milestone": "Flutter Live Wallpaper + editor Web; README statico, Device QA separata",
+        "readme_url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/blob/main/README.md"
+      },
+      {
+        "id": "repo-finance-intelligence-agent",
+        "name": "Finance Intelligence Agent",
+        "repo": "Finance-Intelligence-Agent",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/Finance-Intelligence-Agent",
+        "source_sha": "44a947f043c720bd95ddb1014428f0c08148c6a6",
+        "repository_head": "44a947f043c720bd95ddb1014428f0c08148c6a6",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store."
+      },
+      {
+        "id": "repo-gallerydrift",
+        "name": "GalleryDrift",
+        "repo": "GalleryDrift",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/GalleryDrift",
+        "source_sha": "469cdb3463734dcecc8f72d16947a2240a7a4667",
+        "repository_head": "469cdb3463734dcecc8f72d16947a2240a7a4667",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store.",
+        "reported_source_milestone": "README indica bootstrap; verificare PR/CI più recenti prima di classificare la build",
+        "readme_url": "https://github.com/riccardopinato/GalleryDrift/blob/main/README.md"
+      },
+      {
+        "id": "repo-gitiasei",
+        "name": "gitiasei",
+        "repo": "gitiasei",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/gitiasei",
+        "source_sha": "1042529990aba6476e7e3cd6c871522cc26fbe94",
+        "repository_head": "1042529990aba6476e7e3cd6c871522cc26fbe94",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store."
+      },
+      {
+        "id": "repo-neon-arcade-runner",
+        "name": "Neon Arcade Runner",
+        "repo": "Neon-arcade-runner",
+        "priority": "Da definire",
+        "status": "Da verificare",
+        "summary": "Repository pubblico nel portafoglio; lo stato funzionale e la release sono da riconciliare con Product Bible e prove dell'app.",
+        "blocker": "QA prodotto/dispositivo e fase di sviluppo da verificare",
+        "stack": "Da verificare",
+        "evidence": "SOURCE_REPORTED",
+        "source": "GitHub pubblico / Deploy Hub",
+        "source_url": "https://github.com/riccardopinato/Neon-arcade-runner",
+        "source_sha": "53cfae4b6cca45ce0e3b9d5c74a483a16329f374",
+        "repository_head": "53cfae4b6cca45ce0e3b9d5c74a483a16329f374",
+        "repository_observed_at": "2026-11-29T16:57:10.971Z",
+        "source_status_note": "Presenza repo e SHA non certifica feature, build, o Store."
       }
     ],
     "capabilities": [
@@ -7449,6 +7704,327 @@
         "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/72c5a8cad4f280bb81d434674bade7578a12b291/01-PORTAFOGLIO/CATALOGO_APP.md",
         "source_sha": "72c5a8cad4f280bb81d434674bade7578a12b291",
         "last_checked_at": "2026-11-08T10:51:38.555Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-01",
+        "name": "LifeCanvas",
+        "priority": "P1",
+        "state": "Da valutare",
+        "summary": "evoluzione · GalleryDrift, futuro ponte Wonderlog/Anna · P1",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-02",
+        "name": "Procedure Engine",
+        "priority": "P1",
+        "state": "Da valutare",
+        "summary": "evoluzione · Notes-Ecosistema · P1",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-03",
+        "name": "Service Passport",
+        "priority": "P1",
+        "state": "Da valutare",
+        "summary": "NUOVA APP B2B candidata · tecnici sul campo, non esiste ancora repo · P1",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-04",
+        "name": "Failure Intelligence",
+        "priority": "P1",
+        "state": "Da valutare",
+        "summary": "evoluzione interna · AppLab / App Factory · P1 interna",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-05",
+        "name": "Decision Studio",
+        "priority": "P2",
+        "state": "Da valutare",
+        "summary": "evoluzione proposta · [CashMateAI #1] (repo vuoto) / [Finance Intelligence #6] · P2",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-06",
+        "name": "Kitchen Conductor",
+        "priority": "P2",
+        "state": "Da valutare",
+        "summary": "evoluzione proposta · [CookingAnime #79] / [TasteAI #10] · P2",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-07",
+        "name": "Art-to-Shot",
+        "priority": "P2",
+        "state": "Da valutare",
+        "summary": "evoluzione · ArtDrift / FrameLab · P2",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "AUDMAIL-20261126-08",
+        "name": "Origin Passport",
+        "priority": "P2",
+        "state": "Da valutare",
+        "summary": "capability editoriale · ArtDrift / World Days / FrameLab, CAP-0043 da verificare · P2 interna",
+        "linked": "",
+        "origin_category": "AUDMAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "UTIL-20261126-01",
+        "name": "L'ultima volta che…",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Registro interventi e «Fatto oggi», prossima scadenza · Candidata nuova utility, verificare overlap HomeFix/reminder · IDEA / DA_VALUTARE",
+        "linked": "",
+        "origin_category": "UTIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "UTIL-20261126-02",
+        "name": "File pronto da inviare",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Condividi file, converti/comprimi al limite richiesto, restituisci copia pronta · Estensione candidata PDF-Unifier / Omni Cleaner / FileFlow Kit · IDEA FUNZIONE / DA_VALUTARE",
+        "linked": "",
+        "origin_category": "UTIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "UTIL-20261126-03",
+        "name": "Dov'è finito?",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Foto/etichette oggetto e ricerca della scatola o del cassetto · Riuso/variante di BoxFinder e Home Assets Passport, non clone · IDEA VARIANTE / DA_VALUTARE",
+        "linked": "",
+        "origin_category": "UTIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-001",
+        "name": "Deadline Radar",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "Notes/task o nuova app, da validare · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-002",
+        "name": "RefundGuard",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "possibile CashMate · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-003",
+        "name": "DevPulse",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "preferire App Factory/AppLab · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-004",
+        "name": "GameShelf",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "solo ipotesi standalone · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-005",
+        "name": "SellerDeadline",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "possibile micro-B2B · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-006",
+        "name": "Backup Guardian",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "possibile Notes/Omni Cleaner · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-007",
+        "name": "Subscription Map",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "possibile CashMate · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-008",
+        "name": "TripChange",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "possibile Wonderlog · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-009",
+        "name": "Access Watch",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "utility di sicurezza da verificare · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "MAIL-2026-010",
+        "name": "Coupon Vault",
+        "priority": "P3",
+        "state": "Rinviata",
+        "summary": "micro-utility secondaria · RINVIATA",
+        "linked": "",
+        "origin_category": "MAIL",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/dff762ca26ad1888b335269b3ed8cc6928a6df2e/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-26",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "ART-2026-001",
+        "name": "Atelier del Giorno / arte quotidiana Android",
+        "priority": "Da valutare",
+        "state": "Approvata",
+        "summary": "Record nell'Inbox; lo stato indica la decisione documentata, non release o QA.",
+        "linked": "",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-21",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "GAME-2026-001",
+        "name": "Zombie Pixel Survival / precision shooter",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Record nell'Inbox; lo stato indica la decisione documentata, non release o QA.",
+        "linked": "",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-21",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "DOCK-2026-001",
+        "name": "Dock desktop modulare e widget contestuali",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Record nell'Inbox; lo stato indica la decisione documentata, non release o QA.",
+        "linked": "",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-16",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "TPL-STORE-2026-01",
+        "name": "Store interno di template originali",
+        "priority": "Da valutare",
+        "state": "Da valutare",
+        "summary": "Record nell'Inbox; lo stato indica la decisione documentata, non release o QA.",
+        "linked": "",
+        "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/INBOX_IDEE.md",
+        "source_sha": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+        "source_as_of": "2026-11-16",
+        "last_checked_at": "2026-11-29T16:57:10.971Z"
       }
     ],
     "goldens": [
@@ -7465,9 +8041,14 @@
         "provider_sensitive": true,
         "source_path": "golden/identity/GOLDEN_GOOGLE_AUTH_SUPABASE_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/identity/GOLDEN_GOOGLE_AUTH_SUPABASE_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/identity/GOLDEN_GOOGLE_AUTH_SUPABASE_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-01",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-002",
@@ -7482,9 +8063,14 @@
         "provider_sensitive": true,
         "source_path": "golden/ui/GOLDEN_LOCALIZATION_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_LOCALIZATION_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_LOCALIZATION_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-01",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-003",
@@ -7499,9 +8085,14 @@
         "provider_sensitive": true,
         "source_path": "golden/release/GOLDEN_CI_RELEASE_WEB_DEPLOY_FLUTTER_v2.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_CI_RELEASE_WEB_DEPLOY_FLUTTER_v2.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_CI_RELEASE_WEB_DEPLOY_FLUTTER_v2.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-10",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:profile_standard",
@@ -7516,9 +8107,14 @@
         "provider_sensitive": false,
         "source_path": "golden/identity/GOLDEN_PROFILE_STANDARD_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/identity/GOLDEN_PROFILE_STANDARD_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/identity/GOLDEN_PROFILE_STANDARD_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-01",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-004",
@@ -7533,9 +8129,14 @@
         "provider_sensitive": true,
         "source_path": "golden/ui/GOLDEN_THEME_M3_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_THEME_M3_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_THEME_M3_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-19",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:secure_storage_android_keystore",
@@ -7550,9 +8151,14 @@
         "provider_sensitive": true,
         "source_path": "golden/security/GOLDEN_SECURE_STORAGE_ANDROID_KEYSTORE_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/security/GOLDEN_SECURE_STORAGE_ANDROID_KEYSTORE_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/security/GOLDEN_SECURE_STORAGE_ANDROID_KEYSTORE_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-01",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:notification_reliability",
@@ -7567,9 +8173,14 @@
         "provider_sensitive": true,
         "source_path": "golden/notifications/GOLDEN_NOTIFICATION_RELIABILITY_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/notifications/GOLDEN_NOTIFICATION_RELIABILITY_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/notifications/GOLDEN_NOTIFICATION_RELIABILITY_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-01",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:backup_recovery",
@@ -7584,9 +8195,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_BACKUP_RECOVERY_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_BACKUP_RECOVERY_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_BACKUP_RECOVERY_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:entity_lifecycle_trash",
@@ -7601,9 +8217,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_ENTITY_LIFECYCLE_TRASH_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_ENTITY_LIFECYCLE_TRASH_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_ENTITY_LIFECYCLE_TRASH_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:media_asset_store",
@@ -7618,9 +8239,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_MEDIA_ASSET_STORE_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_MEDIA_ASSET_STORE_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_MEDIA_ASSET_STORE_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:oss_reuse_reconnaissance",
@@ -7635,9 +8261,14 @@
         "provider_sensitive": true,
         "source_path": "golden/governance/GOLDEN_OSS_REUSE_RECONNAISSANCE_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_OSS_REUSE_RECONNAISSANCE_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_OSS_REUSE_RECONNAISSANCE_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:coderabbit_pr_review",
@@ -7652,9 +8283,14 @@
         "provider_sensitive": true,
         "source_path": "golden/governance/GOLDEN_CODERABBIT_PR_REVIEW_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_CODERABBIT_PR_REVIEW_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_CODERABBIT_PR_REVIEW_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:fastlane_android_delivery",
@@ -7669,9 +8305,14 @@
         "provider_sensitive": true,
         "source_path": "golden/release/GOLDEN_FASTLANE_ANDROID_DELIVERY_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_FASTLANE_ANDROID_DELIVERY_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_FASTLANE_ANDROID_DELIVERY_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:release_reality_physical_validation",
@@ -7686,9 +8327,14 @@
         "provider_sensitive": false,
         "source_path": "golden/release/GOLDEN_RELEASE_REALITY_PHYSICAL_VALIDATION_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_RELEASE_REALITY_PHYSICAL_VALIDATION_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_RELEASE_REALITY_PHYSICAL_VALIDATION_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-007",
@@ -7703,9 +8349,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_PROVENANCE_REUSE_LEDGER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_PROVENANCE_REUSE_LEDGER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_PROVENANCE_REUSE_LEDGER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:ecosystem_bridge",
@@ -7720,9 +8371,14 @@
         "provider_sensitive": false,
         "source_path": "golden/ecosystem/GOLDEN_ECOSYSTEM_BRIDGE_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ecosystem/GOLDEN_ECOSYSTEM_BRIDGE_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ecosystem/GOLDEN_ECOSYSTEM_BRIDGE_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:applab_qa_certification",
@@ -7737,9 +8393,14 @@
         "provider_sensitive": false,
         "source_path": "golden/release/GOLDEN_APPLAB_QA_CERTIFICATION_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_APPLAB_QA_CERTIFICATION_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_APPLAB_QA_CERTIFICATION_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CERTIFIED_PROCESS",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-30",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:admob_safe_adaptive",
@@ -7754,9 +8415,14 @@
         "provider_sensitive": true,
         "source_path": "golden/monetization/GOLDEN_ADMOB_SAFE_ADAPTIVE_MONETIZATION_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/monetization/GOLDEN_ADMOB_SAFE_ADAPTIVE_MONETIZATION_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/monetization/GOLDEN_ADMOB_SAFE_ADAPTIVE_MONETIZATION_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:app_icon_branding",
@@ -7771,9 +8437,14 @@
         "provider_sensitive": true,
         "source_path": "golden/ui/GOLDEN_APP_ICON_BRANDING_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_APP_ICON_BRANDING_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_APP_ICON_BRANDING_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-07",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:app_bootstrap",
@@ -7788,9 +8459,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_APP_BOOTSTRAP_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_APP_BOOTSTRAP_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_APP_BOOTSTRAP_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-13",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:capability_permission_health",
@@ -7805,9 +8481,14 @@
         "provider_sensitive": true,
         "source_path": "golden/native/GOLDEN_CAPABILITY_PERMISSION_HEALTH_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/native/GOLDEN_CAPABILITY_PERMISSION_HEALTH_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/native/GOLDEN_CAPABILITY_PERMISSION_HEALTH_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-07",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:android_native_reliability",
@@ -7822,9 +8503,14 @@
         "provider_sensitive": true,
         "source_path": "golden/native/GOLDEN_ANDROID_NATIVE_RELIABILITY_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/native/GOLDEN_ANDROID_NATIVE_RELIABILITY_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/native/GOLDEN_ANDROID_NATIVE_RELIABILITY_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-07",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:android_signing_release_identity",
@@ -7839,9 +8525,14 @@
         "provider_sensitive": true,
         "source_path": "golden/release/GOLDEN_ANDROID_SIGNING_RELEASE_IDENTITY_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_ANDROID_SIGNING_RELEASE_IDENTITY_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_ANDROID_SIGNING_RELEASE_IDENTITY_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:import_export_portability",
@@ -7856,9 +8547,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_IMPORT_EXPORT_PORTABILITY_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_IMPORT_EXPORT_PORTABILITY_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_IMPORT_EXPORT_PORTABILITY_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-22",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:entitlement_contract",
@@ -7873,9 +8569,14 @@
         "provider_sensitive": false,
         "source_path": "golden/monetization/GOLDEN_ENTITLEMENT_CONTRACT_FLUTTER_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/monetization/GOLDEN_ENTITLEMENT_CONTRACT_FLUTTER_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/monetization/GOLDEN_ENTITLEMENT_CONTRACT_FLUTTER_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:onboarding_first_run",
@@ -7890,9 +8591,14 @@
         "provider_sensitive": false,
         "source_path": "golden/ui/GOLDEN_ONBOARDING_FIRST_RUN_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_ONBOARDING_FIRST_RUN_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_ONBOARDING_FIRST_RUN_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:app_shell_responsive_visual_qa",
@@ -7907,9 +8613,14 @@
         "provider_sensitive": false,
         "source_path": "golden/ui/GOLDEN_APP_SHELL_RESPONSIVE_VISUAL_QA_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_APP_SHELL_RESPONSIVE_VISUAL_QA_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_APP_SHELL_RESPONSIVE_VISUAL_QA_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:offline_content_packs",
@@ -7924,9 +8635,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_OFFLINE_CONTENT_PACKS_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_OFFLINE_CONTENT_PACKS_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_OFFLINE_CONTENT_PACKS_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-07",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:agent_governance",
@@ -7941,9 +8657,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_AGENT_GOVERNANCE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_AGENT_GOVERNANCE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_AGENT_GOVERNANCE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CERTIFIED_PROCESS",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-14",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:code_hygiene",
@@ -7958,9 +8679,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_CODE_HYGIENE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_CODE_HYGIENE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_CODE_HYGIENE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CERTIFIED_PROCESS",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-24",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:incremental_persistent_indexing",
@@ -7975,9 +8701,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_INCREMENTAL_PERSISTENT_INDEXING_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_INCREMENTAL_PERSISTENT_INDEXING_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_INCREMENTAL_PERSISTENT_INDEXING_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:bounded_parallel_hashing",
@@ -7992,9 +8723,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_BOUNDED_PARALLEL_HASHING_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_BOUNDED_PARALLEL_HASHING_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_BOUNDED_PARALLEL_HASHING_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:progressive_disclosure_module_visibility",
@@ -8009,9 +8745,14 @@
         "provider_sensitive": false,
         "source_path": "golden/ui/GOLDEN_PROGRESSIVE_DISCLOSURE_MODULE_VISIBILITY_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_PROGRESSIVE_DISCLOSURE_MODULE_VISIBILITY_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_PROGRESSIVE_DISCLOSURE_MODULE_VISIBILITY_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:play_billing_lifetime_entitlement",
@@ -8026,9 +8767,14 @@
         "provider_sensitive": true,
         "source_path": "golden/monetization/GOLDEN_PLAY_BILLING_LIFETIME_ENTITLEMENT_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/monetization/GOLDEN_PLAY_BILLING_LIFETIME_ENTITLEMENT_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/monetization/GOLDEN_PLAY_BILLING_LIFETIME_ENTITLEMENT_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:monetization_backend",
@@ -8043,9 +8789,14 @@
         "provider_sensitive": true,
         "source_path": "golden/monetization/GOLDEN_MONETIZATION_BACKEND_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/monetization/GOLDEN_MONETIZATION_BACKEND_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/monetization/GOLDEN_MONETIZATION_BACKEND_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-25",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:resumable_local_transfer",
@@ -8060,9 +8811,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_RESUMABLE_LOCAL_TRANSFER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_RESUMABLE_LOCAL_TRANSFER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_RESUMABLE_LOCAL_TRANSFER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:versioned_editorial_catalog",
@@ -8077,9 +8833,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_VERSIONED_EDITORIAL_CATALOG_FLUTTER_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_VERSIONED_EDITORIAL_CATALOG_FLUTTER_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_VERSIONED_EDITORIAL_CATALOG_FLUTTER_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-22",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:cross_app_verification",
@@ -8094,9 +8855,14 @@
         "provider_sensitive": false,
         "source_path": "golden/release/GOLDEN_CROSS_APP_VERIFICATION_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_CROSS_APP_VERIFICATION_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_CROSS_APP_VERIFICATION_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-15",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:duplicate_similarity_review_gate",
@@ -8111,9 +8877,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_DUPLICATE_SIMILARITY_REVIEW_GATE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_DUPLICATE_SIMILARITY_REVIEW_GATE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_DUPLICATE_SIMILARITY_REVIEW_GATE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:roadmap_fast_continuous_maintenance",
@@ -8128,9 +8899,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_ROADMAP_FAST_CONTINUOUS_MAINTENANCE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_ROADMAP_FAST_CONTINUOUS_MAINTENANCE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_ROADMAP_FAST_CONTINUOUS_MAINTENANCE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-26",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:event_driven_reconciliation",
@@ -8145,9 +8921,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_EVENT_DRIVEN_RECONCILIATION_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_EVENT_DRIVEN_RECONCILIATION_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_EVENT_DRIVEN_RECONCILIATION_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-26",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:immutable_build_test_artifact",
@@ -8162,9 +8943,14 @@
         "provider_sensitive": false,
         "source_path": "golden/release/GOLDEN_IMMUTABLE_BUILD_TEST_ARTIFACT_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/release/GOLDEN_IMMUTABLE_BUILD_TEST_ARTIFACT_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/release/GOLDEN_IMMUTABLE_BUILD_TEST_ARTIFACT_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-26",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-006",
@@ -8179,9 +8965,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_CAPABILITY_HARVEST_ASSEMBLY_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_CAPABILITY_HARVEST_ASSEMBLY_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_CAPABILITY_HARVEST_ASSEMBLY_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-27",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:sensor_fusion_android",
@@ -8196,9 +8987,14 @@
         "provider_sensitive": true,
         "source_path": "golden/native/GOLDEN_SENSOR_FUSION_ANDROID_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/native/GOLDEN_SENSOR_FUSION_ANDROID_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/native/GOLDEN_SENSOR_FUSION_ANDROID_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:android_alarm_escalation",
@@ -8213,9 +9009,14 @@
         "provider_sensitive": true,
         "source_path": "golden/native/GOLDEN_ANDROID_ALARM_ESCALATION_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/native/GOLDEN_ANDROID_ALARM_ESCALATION_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/native/GOLDEN_ANDROID_ALARM_ESCALATION_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-27",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:android_local_pin_verifier_keystore",
@@ -8230,9 +9031,14 @@
         "provider_sensitive": true,
         "source_path": "golden/security/GOLDEN_ANDROID_LOCAL_PIN_VERIFIER_KEYSTORE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/security/GOLDEN_ANDROID_LOCAL_PIN_VERIFIER_KEYSTORE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/security/GOLDEN_ANDROID_LOCAL_PIN_VERIFIER_KEYSTORE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-10-27",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:single_donor_capability_admission",
@@ -8247,9 +9053,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_SINGLE_DONOR_CAPABILITY_ADMISSION_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_SINGLE_DONOR_CAPABILITY_ADMISSION_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_SINGLE_DONOR_CAPABILITY_ADMISSION_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-02",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:scoped_donor_capability_catalog",
@@ -8264,9 +9075,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_SCOPED_DONOR_CAPABILITY_CATALOG_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_SCOPED_DONOR_CAPABILITY_CATALOG_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_SCOPED_DONOR_CAPABILITY_CATALOG_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "DONOR_SCOPED"
+        "evidence_level": "DONOR_SCOPED",
+        "admission_level": "CERTIFIED_DONOR",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-02",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:wave2_verified_donors",
@@ -8281,9 +9097,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_WAVE2_VERIFIED_DONORS_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_WAVE2_VERIFIED_DONORS_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_WAVE2_VERIFIED_DONORS_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "DONOR_SCOPED"
+        "evidence_level": "DONOR_SCOPED",
+        "admission_level": "CERTIFIED_DONOR",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-02",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:wave2_source_candidates",
@@ -8298,9 +9119,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_WAVE2_SOURCE_CANDIDATES_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_WAVE2_SOURCE_CANDIDATES_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_WAVE2_SOURCE_CANDIDATES_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "DEPRECATED",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-02",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:trailpath_framelab_pinned_source_donors",
@@ -8315,9 +9141,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_TRAILPATH_FRAMELAB_SCOPED_DONORS_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_TRAILPATH_FRAMELAB_SCOPED_DONORS_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_TRAILPATH_FRAMELAB_SCOPED_DONORS_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "DONOR_SCOPED"
+        "evidence_level": "DONOR_SCOPED",
+        "admission_level": "CERTIFIED_DONOR",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-02",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:gpx_interoperability_engine",
@@ -8332,9 +9163,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_GPX_INTEROPERABILITY_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_GPX_INTEROPERABILITY_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_GPX_INTEROPERABILITY_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:hybrid_local_search_engine",
@@ -8349,9 +9185,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:civil_date_recurrence_engine",
@@ -8366,9 +9207,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_CIVIL_DATE_RECURRENCE_ENGINE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_CIVIL_DATE_RECURRENCE_ENGINE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_CIVIL_DATE_RECURRENCE_ENGINE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "COPY_READY"
+        "evidence_level": "COPY_READY",
+        "admission_level": "COPY_READY",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:local_rules_automation_engine",
@@ -8383,9 +9229,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_LOCAL_RULES_AUTOMATION_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_LOCAL_RULES_AUTOMATION_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_LOCAL_RULES_AUTOMATION_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "G-005",
@@ -8400,9 +9251,14 @@
         "provider_sensitive": false,
         "source_path": "golden/ui/GOLDEN_INFINITE_CANVAS_INK_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/ui/GOLDEN_INFINITE_CANVAS_INK_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_INFINITE_CANVAS_INK_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:spatial_clustering_engine",
@@ -8417,9 +9273,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_SPATIAL_CLUSTERING_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_SPATIAL_CLUSTERING_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_SPATIAL_CLUSTERING_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:explainable_recommendation_engine",
@@ -8434,9 +9295,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_EXPLAINABLE_RECOMMENDATION_ENGINE_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_EXPLAINABLE_RECOMMENDATION_ENGINE_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_EXPLAINABLE_RECOMMENDATION_ENGINE_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-04",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:performance_regression_fixtures",
@@ -8451,9 +9317,14 @@
         "provider_sensitive": false,
         "source_path": "golden/governance/GOLDEN_PERFORMANCE_REGRESSION_FIXTURES_v1_DRAFT.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/governance/GOLDEN_PERFORMANCE_REGRESSION_FIXTURES_v1_DRAFT.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_PERFORMANCE_REGRESSION_FIXTURES_v1_DRAFT.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "OFFICIAL_STATUS_ONLY"
+        "evidence_level": "OFFICIAL_STATUS_ONLY",
+        "admission_level": "CANDIDATE",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-03",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:hybrid_local_search_ephemeral_scoped",
@@ -8468,9 +9339,14 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_EPHEMERAL_CORE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_EPHEMERAL_CORE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_HYBRID_LOCAL_SEARCH_EPHEMERAL_CORE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "E5_SCOPED"
+        "evidence_level": "E5_SCOPED",
+        "admission_level": "CERTIFIED_GOLDEN",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-08",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
       },
       {
         "id": "GOLDEN:gpx_read_only_preview_scoped",
@@ -8485,232 +9361,275 @@
         "provider_sensitive": false,
         "source_path": "golden/data/GOLDEN_GPX_READ_ONLY_PREVIEW_CORE_v1.txt",
         "source_sha": "5a34d12f826d0de8cef223036cc074b9dbdaff4d",
-        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/5a34d12f826d0de8cef223036cc074b9dbdaff4d/golden/data/GOLDEN_GPX_READ_ONLY_PREVIEW_CORE_v1.txt",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/data/GOLDEN_GPX_READ_ONLY_PREVIEW_CORE_v1.txt",
         "last_checked_at": "2026-11-08T12:17:00Z",
-        "evidence_level": "E5_SCOPED"
+        "evidence_level": "E5_SCOPED",
+        "admission_level": "CERTIFIED_GOLDEN",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-08",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
+      },
+      {
+        "id": "G-062",
+        "registry_id": "rea_cli_reverse_intelligence",
+        "name": "REA CLI / Reverse Engineering & Software Intelligence",
+        "status": "CERTIFIED PROCESS",
+        "version": "1",
+        "category": "governance",
+        "admission_level": "CERTIFIED_PROCESS",
+        "owner": "App-Factory-Core",
+        "freshness": "CURRENT",
+        "provider_sensitive": false,
+        "source_path": "golden/governance/GOLDEN_REA_CLI_REVERSE_INTELLIGENCE_v1.txt",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-19",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_REA_CLI_REVERSE_INTELLIGENCE_v1.txt",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z",
+        "source_sha": "faefbd1df4408835d687340f24cce49dedb252a8"
+      },
+      {
+        "id": "G-063",
+        "registry_id": "product_owned_design_system",
+        "name": "Product-Owned Design System — Visual Identity First",
+        "status": "DRAFT / CANDIDATE — NON COPY-READY",
+        "version": "1",
+        "category": "ui",
+        "admission_level": "CANDIDATE",
+        "owner": "App-Factory-Core",
+        "freshness": "CURRENT",
+        "provider_sensitive": false,
+        "source_path": "golden/ui/GOLDEN_PRODUCT_OWNED_DESIGN_SYSTEM_v1_DRAFT.txt",
+        "registry_blob_sha": "079147d492b07b575a69113792077776af81a160",
+        "registry_last_updated_on": "2026-11-27",
+        "last_content_reviewed_at": "2026-11-27",
+        "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_PRODUCT_OWNED_DESIGN_SYSTEM_v1_DRAFT.txt",
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z",
+        "source_sha": "faefbd1df4408835d687340f24cce49dedb252a8"
       }
     ],
     "repoObservations": {
       "Agenda-per-Anna": {
         "sha": "8838391fca9e8592a8c7e51c884a8be389936502",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Agenda-per-Anna/commit/8838391fca9e8592a8c7e51c884a8be389936502"
       },
       "Android-Omni-Cleaner": {
         "sha": "b3302045fabc4e475768500db4874df645a637f0",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Android-Omni-Cleaner/commit/b3302045fabc4e475768500db4874df645a637f0"
       },
       "World-Days": {
         "sha": "547b31d60ece953a3dd9bf32703cb21ba32f1ed3",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/World-Days/commit/547b31d60ece953a3dd9bf32703cb21ba32f1ed3"
       },
       "CookingAnime": {
         "sha": "2ca7a04ddb6f3081d5de61b235a4ba0ccdb08971",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/CookingAnime/commit/2ca7a04ddb6f3081d5de61b235a4ba0ccdb08971"
       },
       "ArtDrift-Infinite-Art-Gallery": {
         "sha": "5c514e867d03f8b2a3b96bc622eb0893b4b9a08b",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/commit/5c514e867d03f8b2a3b96bc622eb0893b4b9a08b"
       },
       "GalleryDrift": {
         "sha": "469cdb3463734dcecc8f72d16947a2240a7a4667",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/GalleryDrift/commit/469cdb3463734dcecc8f72d16947a2240a7a4667"
       },
       "Adaptive-Landscape-Android": {
         "sha": "ae76dea3af9e23dfd078107ad9ee40af2e7041ed",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/commit/ae76dea3af9e23dfd078107ad9ee40af2e7041ed"
       },
       "CashMateAI": {
         "sha": "14035dbfd630d860da83adad08ba216cbcb31b7c",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/CashMateAI/commit/14035dbfd630d860da83adad08ba216cbcb31b7c"
       },
       "Battery_Guard": {
         "sha": "1343f09d21ace8adf3976b3fd347183f38e5ab68",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Battery_Guard/commit/1343f09d21ace8adf3976b3fd347183f38e5ab68"
       },
       "TrailPath": {
         "sha": "74a5cf87d0be55900d9be318af53972643eebd32",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/TrailPath/commit/74a5cf87d0be55900d9be318af53972643eebd32"
       },
       "Notes-Ecosistema": {
         "sha": "22892b336e4587dc2daa1e8df970b873e72e41d7",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Notes-Ecosistema/commit/22892b336e4587dc2daa1e8df970b873e72e41d7"
       },
       "Wonderlog": {
         "sha": "85a6fbcc914224b6753d9e405cc8fbc2e4d40cc6",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Wonderlog/commit/85a6fbcc914224b6753d9e405cc8fbc2e4d40cc6"
       },
       "CamperBoss": {
         "sha": "fe3b10d435e120cc952a90cd6bc06c66b6b2521a",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/CamperBoss/commit/fe3b10d435e120cc952a90cd6bc06c66b6b2521a"
       },
       "180FlipCharge": {
         "sha": "7de05b83e3465225f9732da489c08e6140026c46",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/180FlipCharge/commit/7de05b83e3465225f9732da489c08e6140026c46"
       },
       "Phone-Guard": {
         "sha": "0586b41ef439b4ac20a834ac74c9c3d8186fa82a",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Phone-Guard/commit/0586b41ef439b4ac20a834ac74c9c3d8186fa82a"
       },
       "PDF-Unifier": {
         "sha": "03acc73ad8122a8aac4ee1c728f9875791bb4c49",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/PDF-Unifier/commit/03acc73ad8122a8aac4ee1c728f9875791bb4c49"
       },
       "Pocket-Guard": {
         "sha": "fbe2dbdabe4f6b7c90c12c906b8a48d41dbef6fd",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Pocket-Guard/commit/fbe2dbdabe4f6b7c90c12c906b8a48d41dbef6fd"
       },
       "Tabletop-Motion-Alarm": {
         "sha": "04bb247a736289eb85de7506ae7abdd315a72a7b",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Tabletop-Motion-Alarm/commit/04bb247a736289eb85de7506ae7abdd315a72a7b"
       },
       "FocuSense": {
         "sha": "99cce9e78963238854e3bbf4fb9c3f6e5e79d6ed",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/FocuSense/commit/99cce9e78963238854e3bbf4fb9c3f6e5e79d6ed"
       },
       "Neon-arcade-runner": {
         "sha": "53cfae4b6cca45ce0e3b9d5c74a483a16329f374",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Neon-arcade-runner/commit/53cfae4b6cca45ce0e3b9d5c74a483a16329f374"
       },
       "TasteAI": {
         "sha": "2e6cb127a081365efe565d5f0b8ad1435c2fe4ba",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/TasteAI/commit/2e6cb127a081365efe565d5f0b8ad1435c2fe4ba"
       },
       "Send-to-pc": {
         "sha": "bbcf89102cebbcfc2c7d0f235349f4ab21ac70be",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Send-to-pc/commit/bbcf89102cebbcfc2c7d0f235349f4ab21ac70be"
       },
       "Notification-Control": {
         "sha": "3a38648f730fff591a85e48b5f4757073adc4663",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Notification-Control/commit/3a38648f730fff591a85e48b5f4757073adc4663"
       },
       "AppLab": {
         "sha": "7d5ab8e6b026c7a06002a084e4d46452b3f004ef",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/AppLab/commit/7d5ab8e6b026c7a06002a084e4d46452b3f004ef"
       },
       "btrader": {
         "sha": "efcd884d1b58475fc01e3a9ffa53a22489399eaf",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/btrader/commit/efcd884d1b58475fc01e3a9ffa53a22489399eaf"
       },
       "1000-AI-collection-tools": {
         "sha": "e78e1dce82f2d5b9e3a9c692942900684be94666",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/1000-AI-collection-tools/commit/e78e1dce82f2d5b9e3a9c692942900684be94666"
       },
       "app-fotografia": {
         "sha": "d310ab4e549f4c9cdb6f081e902cba3e469635e9",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/app-fotografia/commit/d310ab4e549f4c9cdb6f081e902cba3e469635e9"
       },
       "App-corpo-umano": {
         "sha": "65c79df53209e727918d316bb2fa6b625a15c6fa",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/App-corpo-umano/commit/65c79df53209e727918d316bb2fa6b625a15c6fa"
       },
       "App-Factory-Core": {
         "sha": "faefbd1df4408835d687340f24cce49dedb252a8",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/App-Factory-Core/commit/faefbd1df4408835d687340f24cce49dedb252a8"
       },
       "Analisi-delle-mie-stelle-github": {
         "sha": "dc3d3e6cdf5bdfb6ca8d2984b430adde1aff7d1e",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Analisi-delle-mie-stelle-github/commit/dc3d3e6cdf5bdfb6ca8d2984b430adde1aff7d1e"
       },
       "Design-App": {
         "sha": "898096fc952cfaa5cfa450f9c844ef9fe48ed864",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Design-App/commit/898096fc952cfaa5cfa450f9c844ef9fe48ed864"
       },
       "Idee-app-Archivi-riferimenti": {
-        "sha": "dc4a999e9b69360d77869ac2afd160fc37db7a92",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
-        "url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/dc4a999e9b69360d77869ac2afd160fc37db7a92"
+        "sha": "dff762ca26ad1888b335269b3ed8cc6928a6df2e",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
+        "url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/dff762ca26ad1888b335269b3ed8cc6928a6df2e"
       },
       "App-Factory-Agent-Core": {
         "sha": "7e9aba73c0b4dbbac325cb64b808bf957d9103d9",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/App-Factory-Agent-Core/commit/7e9aba73c0b4dbbac325cb64b808bf957d9103d9"
       },
       "Finance-Intelligence-Agent": {
         "sha": "44a947f043c720bd95ddb1014428f0c08148c6a6",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Finance-Intelligence-Agent/commit/44a947f043c720bd95ddb1014428f0c08148c6a6"
       },
       "Interactive-Scene-Core": {
         "sha": "1ab3a7a22ff7d8f9da0bef59ae1e6e20b2d66012",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Interactive-Scene-Core/commit/1ab3a7a22ff7d8f9da0bef59ae1e6e20b2d66012"
       },
       "Siti-belli-e-interessanti-per-idee": {
         "sha": "598c88a93b88c6a76df1239a8b6fefe9893c0475",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/Siti-belli-e-interessanti-per-idee/commit/598c88a93b88c6a76df1239a8b6fefe9893c0475"
       },
       "gitiasei": {
         "sha": "1042529990aba6476e7e3cd6c871522cc26fbe94",
-        "at": "2026-11-29T16:34:33.131Z",
-        "source": "GitHub default-branch HEAD via authenticated REST; source observation only, not CI/device/Store",
+        "at": "2026-11-29T16:57:10.971Z",
+        "source": "GitHub default-branch SHA observed 2026-11-29 (repository state only, not product certification)",
         "url": "https://github.com/riccardopinato/gitiasei/commit/1042529990aba6476e7e3cd6c871522cc26fbe94"
       }
     },
@@ -9869,12 +10788,1013 @@
       "e2_candidates": 1,
       "exact_head_e3_upgrade_batch": 6,
       "donor_manifest_source_commit": "a6d7ff36db7f70b03ccfdf02fa265049d31ae2f1"
+    },
+    "programQueue": {
+      "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/19-APP-FACTORY-10X/PROGRAM_QUEUE.json",
+      "source_blob_sha": "7e991a0fae2e47160c9a967087ac3c7567e78ff4",
+      "source_original_version": "c5adc147046beb7024629466d10eeb799c3c2619",
+      "observed_at": "2026-11-29T16:57:10.971Z",
+      "source_status": "CANONICAL_QUEUE_AS_READ; does not imply product delivery, device or revenue",
+      "tasks": [
+        {
+          "id": "X10-001",
+          "title": "Baseline multi-repo fonte verità e gap analysis",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [],
+          "wave": "W0",
+          "stream": "GOV",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/100"
+          ],
+          "completed_on": "2026-11-12",
+          "blocker": null
+        },
+        {
+          "id": "X10-002",
+          "title": "Selezione shortlist 2–3 app commerciali",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [],
+          "wave": "W0",
+          "stream": "BUSINESS",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/108"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-003",
+          "title": "Inventario Golden/donor e consumatori",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [],
+          "wave": "W0",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/103"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-004",
+          "title": "Audit capability AppLab riusabili",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [],
+          "wave": "W0",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/100"
+          ],
+          "completed_on": "2026-11-12",
+          "blocker": null
+        },
+        {
+          "id": "X10-005",
+          "title": "North Star KPI e ledger tempi/costi/ricavi",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-001"
+          ],
+          "wave": "W0",
+          "stream": "BUSINESS",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/104"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-006",
+          "title": "Coda esecuzione con evidence gates",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-001"
+          ],
+          "wave": "W0",
+          "stream": "GOV",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/102"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-007",
+          "title": "Inventario agente Windows locale richiesto",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-001"
+          ],
+          "wave": "W0",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/14"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-008",
+          "title": "Acquisizione codice Windows verificato",
+          "priority": "P0",
+          "status": "BLOCKED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-007"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/14"
+          ],
+          "completed_on": null,
+          "blocker": "Human gate (private canonical repo, secret/license/provenance review) pending; see source task"
+        },
+        {
+          "id": "X10-009",
+          "title": "Selezione adapter AppLab esistente",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-004"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/216"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-010",
+          "title": "Contract API job e permission gateway",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-009"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/15"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-011",
+          "title": "Coda durevole / retry/idempotency",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-010"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/16"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-012",
+          "title": "Workspace isolato con source SHA",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-010"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/17"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-013",
+          "title": "Orchestrazione bounded con adapter",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-011",
+            "X10-012"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/20"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-014",
+          "title": "PR agent con CI exact-head",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-013"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/21"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-015",
+          "title": "Test end-to-end agente locale",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-008",
+            "X10-013"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-016",
+          "title": "Adapter agenti ricerca/QA",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-014"
+          ],
+          "wave": "W1",
+          "stream": "AGENT",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/22"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-017",
+          "title": "Contratto package Golden e versioning",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-003"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/106"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-018",
+          "title": "Harness compatibility per Golden",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-004",
+            "X10-017"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/223"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-019",
+          "title": "Flutter starter kit minimale",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-017"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/112"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-020",
+          "title": "Kit identity/login opt-in",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-019"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/121"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-021",
+          "title": "Kit profilo/impostazioni",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-019"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/119"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-022",
+          "title": "Kit backup/recovery",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-019"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/124",
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/125"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-023",
+          "title": "Kit notifiche/health",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-019"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions/runs/43336767350"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-024",
+          "title": "Kit monetizzazione modulare",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-019"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions/runs/43338039970"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-025",
+          "title": "Kit composizione e dependency chooser",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-020",
+            "X10-021",
+            "X10-022"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/131"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-026",
+          "title": "Due consumer Flutter certificati per kit",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-018",
+            "X10-025"
+          ],
+          "wave": "W2",
+          "stream": "REUSE",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/actions/runs/43331970619",
+            "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/43328842284",
+            "https://github.com/riccardopinato/TasteAI/actions/runs/43330930127",
+            "https://github.com/riccardopinato/AppLab/actions/runs/43332484371",
+            "https://github.com/riccardopinato/AppLab/actions/runs/43337856699",
+            "https://github.com/riccardopinato/Agenda-per-Anna/pull/310",
+            "https://github.com/riccardopinato/TasteAI/pull/9",
+            "https://github.com/riccardopinato/AppLab/pull/232",
+            "https://github.com/riccardopinato/AppLab/actions/runs/43339326040",
+            "https://github.com/riccardopinato/AppLab/actions/runs/43339325915",
+            "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/43339334709",
+            "https://github.com/riccardopinato/TasteAI/actions/runs/43339342657",
+            "https://github.com/riccardopinato/TasteAI/actions/runs/43339342658"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-027",
+          "title": "Matrice QA esistente e gap release",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-004"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/217"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-028",
+          "title": "QA test router condiviso",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-027"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/224"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-029",
+          "title": "Visual regression automation",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-028"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/226"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-030",
+          "title": "Performance e accessibilità gate",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-028"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/227"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-031",
+          "title": "Signed release provenance pipeline",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-028"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/225"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-032",
+          "title": "Physical QA e Play internal testing",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-031"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/actions/runs/43343304828"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-033",
+          "title": "Gate CI->QA->release decision",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-029",
+            "X10-030",
+            "X10-031"
+          ],
+          "wave": "W3",
+          "stream": "QA",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/228"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-034",
+          "title": "Validazione ricerca domanda/competitor",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-002"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/114"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-035",
+          "title": "Decisione 2–3 prodotti e budget",
+          "priority": "P0",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-002",
+            "X10-034"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-036",
+          "title": "Sistema privacy-first product analytics",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-005",
+            "X10-035"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-037",
+          "title": "Pricing e monetization experiment plan",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-035"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-038",
+          "title": "Pilot acquisition e release approval",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-036",
+            "X10-037"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-039",
+          "title": "Decisioni basate su coorti reali",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-038"
+          ],
+          "wave": "W4",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-040",
+          "title": "Architettura knowledge/reuse centrale",
+          "priority": "P0",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-003",
+            "X10-006"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/110"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-041",
+          "title": "Diff-aware monitor repository",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-040"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/App-Factory-Agent-Core/pull/19"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-042",
+          "title": "Dedup capability/donor hypotheses",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-041"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/117"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-043",
+          "title": "Semantic review workflow supervisionato",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-042"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/122"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-044",
+          "title": "Riuso recommendation cockpit",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-043"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/129",
+            "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/133"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-045",
+          "title": "Feedback loop failure→donor",
+          "priority": "P1",
+          "status": "VERIFIED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-043",
+            "X10-028"
+          ],
+          "wave": "W5",
+          "stream": "INTEL",
+          "evidence_urls": [
+            "https://github.com/riccardopinato/AppLab/pull/229"
+          ],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-046",
+          "title": "Pilota sviluppo feature A",
+          "priority": "P0",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-014",
+            "X10-031",
+            "X10-015"
+          ],
+          "wave": "W6",
+          "stream": "AGENT",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-047",
+          "title": "Pilota feature B su repo diverso",
+          "priority": "P0",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/App-Factory-Agent-Core",
+          "dependencies": [
+            "X10-046"
+          ],
+          "wave": "W6",
+          "stream": "AGENT",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-048",
+          "title": "Compatibilità kit nel secondo consumer",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-026",
+            "X10-047"
+          ],
+          "wave": "W6",
+          "stream": "REUSE",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-049",
+          "title": "Campaign regressioni cross-app",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-033",
+            "X10-047"
+          ],
+          "wave": "W6",
+          "stream": "QA",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-050",
+          "title": "Knowledge feedback su due consumer",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-044",
+            "X10-047"
+          ],
+          "wave": "W6",
+          "stream": "INTEL",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-051",
+          "title": "Portfolio queue continua con recovery",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-006",
+            "X10-047"
+          ],
+          "wave": "W7",
+          "stream": "GOV",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-052",
+          "title": "Cost/performance benchmark rispetto al baseline",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-051"
+          ],
+          "wave": "W7",
+          "stream": "GOV",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-053",
+          "title": "Scoped donor/process admission",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/App-Factory-Core",
+          "dependencies": [
+            "X10-048"
+          ],
+          "wave": "W7",
+          "stream": "REUSE",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-054",
+          "title": "Release train per 2–3 app",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/AppLab",
+          "dependencies": [
+            "X10-049"
+          ],
+          "wave": "W7",
+          "stream": "QA",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-055",
+          "title": "Conferma scaling prodotti",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-039",
+            "X10-052"
+          ],
+          "wave": "W7",
+          "stream": "BUSINESS",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-056",
+          "title": "Reprioritizzazione cross-app basata su dati",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-050",
+            "X10-052"
+          ],
+          "wave": "W7",
+          "stream": "INTEL",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        },
+        {
+          "id": "X10-057",
+          "title": "Nuova ondata mantenendo storico",
+          "priority": "P1",
+          "status": "PLANNED",
+          "owner_repo": "riccardopinato/Idee-app-Archivi-riferimenti",
+          "dependencies": [
+            "X10-052",
+            "X10-056"
+          ],
+          "wave": "W7",
+          "stream": "GOV",
+          "evidence_urls": [],
+          "completed_on": null,
+          "blocker": null
+        }
+      ]
     }
   },
-  "snapshot_sha": "factory_faefbd1d_catalog_d13bd586_heads37_20261129",
+  "snapshot_sha": "factory_faefbd1d_cap_53054c92_golden_079147d4_ideas_fe7373de_queue_7e991a0f",
   "catalogAsOf": "2026-11-08",
-  "catalogSourceStatus": "HISTORICAL_UNCHANGED",
-  "repoObservedAt": "2026-11-29T16:34:33.131Z",
+  "catalogSourceStatus": "CANONICAL_MATCH_RECHECKED; HISTORICAL_CATALOG_EVIDENCE_UNCHANGED",
+  "repoObservedAt": "2026-11-29T16:57:10.971Z",
   "repoPublicCount": 37,
-  "sourceObservationMainSha": "dc4a999e9b69360d77869ac2afd160fc37db7a92"
+  "sourceObservationMainSha": "dc4a999e9b69360d77869ac2afd160fc37db7a92",
+  "goldenRegistryAsOf": "2026-11-27",
+  "ideasInboxAsOf": "2026-11-26",
+  "programQueueObservedAt": "2026-11-29T16:57:10.971Z",
+  "auditProvenance": {
+    "asOf": "2026-11-29T16:57:10.971Z",
+    "scope": "Derived read-only reconciliation; no claim of product/device certification",
+    "canonicalCapBlob": "53054c9246e163f41d0d8b9d2f4dc015dea8b01b",
+    "capRows": 199,
+    "capAssociations": 441,
+    "capDifferences": 0,
+    "goldenRegistryBlob": "079147d492b07b575a69113792077776af81a160",
+    "goldenRecords": 63,
+    "goldenAdded": 2,
+    "goldenChanged": 0,
+    "passportsSourceBlob": "7b1b429cb2e503ae164466d1e25386d38cf1becc",
+    "passportCount": 20,
+    "ideasInboxBlob": "fe7373de7988375a4b89f7b6dd784cc7120875e7",
+    "ideasAdded": 25,
+    "ideasTotal": 32,
+    "programQueueBlob": "7e991a0fae2e47160c9a967087ac3c7567e78ff4",
+    "queueCount": 57,
+    "queueStatuses": {
+      "VERIFIED": 35,
+      "BLOCKED": 1,
+      "PLANNED": 21
+    },
+    "productReadmesReviewed": 16,
+    "fleetRevalidation": "PENDING",
+    "portfolioProjects": 29,
+    "portfolioAdded": 9
+  }
 }
