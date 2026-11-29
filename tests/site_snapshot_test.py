@@ -20,19 +20,20 @@ class SiteSnapshotTests(unittest.TestCase):
 
     def test_canonical_counts(self):
         d = self.rows
-        self.assertEqual(len(d["goldens"]), 61)
+        self.assertEqual(len(d["goldens"]), 63)
         self.assertEqual(len(d["passports"]), 20)
         self.assertEqual(len(d["capabilities"]), 441)
         self.assertEqual(len({x["id"] for x in d["capabilities"]}), 199)
         self.assertEqual(len({(x["id"], x["project"]) for x in d["capabilities"]}), 441)
         self.assertEqual(len(d["consumerMatrix"]), 48)
-        self.assertEqual(len({x["registry_id"] for x in d["goldens"]}), 61)
+        self.assertEqual(len({x["registry_id"] for x in d["goldens"]}), 63)
         self.assertEqual(len({x["id"] for x in d["passports"]}), 20)
         self.assertEqual(len(d["reusable"]), 20)
 
     def test_evidence_and_unpromoted_parent(self):
         d = self.rows
-        self.assertEqual(self.raw["factoryBaseline"]["goldenIndex"], "29")
+        self.assertEqual(self.raw["factoryBaseline"]["goldenIndex"], "31")
+        self.assertEqual(self.raw["catalogAsOf"], "2026-11-08")
         self.assertTrue(SHA40.fullmatch(self.raw["factoryBaseline"]["sha"]))
         by_id = {x["registry_id"]: x for x in d["goldens"]}
         for name in ("hybrid_local_search_ephemeral_scoped", "gpx_read_only_preview_scoped"):
@@ -58,7 +59,7 @@ class SiteSnapshotTests(unittest.TestCase):
         self.assertIn("function applyGoldenFilters()", source)
         self.assertIn("db.passports=remote.data.passports", source)
         self.assertIn("appfactory-control-center-v1", source) # do not erase existing localStorage
-        self.assertIn("Golden Index v29", source)
+        self.assertIn("Golden Index centrale v31", source)
         self.assertNotIn("ghp_", source)
         self.assertNotIn("sk-proj-", source)
         self.assertIn("<script>", source)

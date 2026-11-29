@@ -2,7 +2,7 @@
 
 La dashboard HTML locale usa il JSON in `data/snapshot.json` come input pubblico **read-only**. Non è il catalogo canonico e non contiene credenziali. L'archivio autorevole resta nei repository App-Factory-Core e Idee-app-Archivi-riferimenti; le decisioni per-app rimangono nelle rispettive Product Bible e roadmap.
 
-**Aggiornamento:** l'attività ChatGPT esistente «App Factory v27 — Tempo reale» alle 09:30 Europe/Rome è configurata per proporre aggiornamenti incrementali del JSON tramite PR, senza altre automazioni. Se non può scrivere o validare, deve dichiarare esplicitamente il blocco: non esiste una sincronizzazione implicita della pagina né del browser.
+**Aggiornamento 29/11/2026:** il pulsante «Aggiorna» e il caricamento iniziale rileggono **tre dataset** GitHub (`snapshot.json`, `deploy_hub.json`, `context_fleet.json`) senza crearne nuovi. Il dataset generale contiene HEAD verificati il 29 novembre per 37 repository pubblici; i CAP/Golden, Passport e metriche editoriali derivano ancora dal catalogo dell'**8 novembre**. Le due date sono esposte separatamente nel sito: generare un nuovo snapshot non certifica retroattivamente i record storici. Il task autonomo «App Factory — Deploy Hub» controlla il registro ogni giorno; il vecchio task trasversale 10x rimane disattivato. Per aggiornare effettivamente i dati remoti serve una riconciliazione verificata tramite PR e CI, non basta F5.
 
 ## Workflow Context Sync (11/11/2026)
 
@@ -35,3 +35,37 @@ La sezione Donor & Golden presenta **61 Golden ufficiali (inclusi draft/processi
 ## Certificazioni E3 incrementali (08/11/2026)
 
 [Sei donor storici verificati](SYNC_DONOR_E3_2026-11-08.md) da App-Factory-Core PR #87; la snapshot ora contiene 15 E3 puntuali. È sufficiente la sincronizzazione dati GitHub, senza nuovo deploy HTML né reset dello storico manuale.
+
+## Deploy Hub — registro distribuzioni del 29 novembre 2026
+
+Il menu **Deploy Hub** usa `data/deploy_hub.json`, proiezione pubblica separata dal catalogo CAP/Golden e dal grande `data/snapshot.json`. Include i **37 repository pubblici** accessibili, **13 link Web** documentati o READY da Vercel e **10 risorse Android** (APK GitHub Release e artifact Actions): non sono dati di device QA o Play Store.
+
+Il file distingue esplicitamente `VERCEL_READY` (stato del provider, non prova dell'accesso pubblico), `DOCUMENTED_TARGET` (URL documentato, non ricollaudato), `GITHUB_RELEASE_ASSET` (asset APK recuperato dalla API GitHub), `ARTIFACT_EXISTS` (ZIP Actions soggetto a scadenza) e `HISTORICAL_LINK_UNVERIFIED`. Gli artifact non vengono presentati come link APK diretti; la loro data di scadenza è riportata. Le pagine `Releases` e `Actions` sono link navigazionali, non prove di download.
+
+Il sito recupera il JSON pubblico da GitHub a ogni apertura e col pulsante «Rileggi registro»; **non altera il localStorage** esistente `appfactory-control-center-v1` né promuove automaticamente gli stati del catalogo. Il refresh del JSON richiede dati verificabili, PR/CI e le regole del Master corrente. Repository privati, token e dati sensibili sono esclusi.
+
+Test: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
+
+## Correzione freshness e produzione — 29 novembre 2026
+
+La data dell'ultimo **controllo del browser** (`lastRemoteSync.fetchedAt`), la data **generazione snapshot** (`generatedAt`), la data degli **HEAD GitHub** (`repoObservedAt`) e la data del **catalogo CAP/Golden** (`catalogAsOf`) sono entità distinte e non intercambiabili. Il pulsante di aggiornamento consulta tutti i tre JSON, visualizza il risultato e non promette un nuovo audit. Preservare per-record provenance e localStorage.
+
+La prima correzione è anche un problema di distribuzione: il dominio `app-factory-control-center.vercel.app` era associato a una vecchia release **production** di novembre, mentre la versione con Deploy Hub era stata pubblicata solo in **preview**. Il fix va rilasciato sul dominio production del progetto esistente e controllato con un deploy `target=production`, senza aprire un secondo sito.
+
+Test specifici: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
+
+## Sync Health — controllo automatico quotidiano e audit integrale
+
+Dal **29 novembre 2026** la stessa attività ChatGPT «App Factory — Control Center Auto Sync» (già «App Factory — Deploy Hub») resta abilitata alle **08:00 Europe/Rome**, senza task duplicati. Ogni esecuzione controlla HEAD/PR/CI/link Web/APK/Context Fleet. Alla prima esecuzione finché manca una ricevuta di audit completo, poi ogni domenica, avvia la riconciliazione di portfolio, CAP, roadmap, Golden, donor, idee e blocchi.
+
+L'output derivato [`data/dashboard_sync_status.json`](data/dashboard_sync_status.json) espone **date per sezione, provenienza e stato**. `PENDING` indica che un audit automatico completo **non è ancora dimostrato**; `HISTORICAL` significa che i dati non sono stati riletti integralmente dalle rispettive fonti, indipendentemente da quanto recente sia lo snapshot Web. Non convertire `OBSERVED` in certificazione di app/feature/QA. Eventuali verifiche parziali e checkpoint devono essere pubblicati senza proclamare FULL_AUDIT_COMPLETE. Nella Panoramica del sito una tabella rende visibili questi stati.
+
+La dashboard è client-side e rilegge i JSON GitHub, ma **il browser non esegue audit né scrive i repository**: lo fa l'automazione nelle esecuzioni effettive secondo PR/CI/gate, segnalando blocchi. Il file di stato pubblico non contiene repository privati, token o dati sensibili. Non sovrascrive i dati manuali in `localStorage`.
+
+## Audit integrale delle schede e selettore tipografico — 29 novembre 2026
+
+[Rapporto completo e verificabile](AUDIT_CONTROL_CENTER_2026-11-29.md). La dashboard legge il JSON aggiornato e ora mostra **29 progetti** (compresi 9 repository prima assenti), **37 repository pubblici** con HEAD osservati, **199 capability / 441 associazioni** confrontate con registro canonico, **63 Golden** dal Registry v31 del 27 novembre, **20 Passport donor**, **32 idee** (di cui 25 aggiunte da Inbox), e la **coda 10x da 57 task** (35 VERIFIED nel perimetro di fonte, 21 PLANNED, 1 BLOCKED) letta senza sovrascrivere la roadmap locale.
+
+Il **font globale** ha un selettore in alto e in Impostazioni: 100%, 115% predefinito, 130%, 145%, applicato con custom property CSS e preferenza persistente nella vecchia chiave di `localStorage`. Il cambio è reversibile, non reinizializza il database e non sposta automaticamente gli stati delle attività.
+
+Il registro `data/dashboard_sync_status.json` marca l'operazione **PARTIAL**: tutte le sezioni sono state ispezionate e riconciliate con le relative fonti pubbliche, ma il catalogo CAP conserva le prove dell'08/11, i Passport le prove originali, e Context Fleet non ha nuovi run attestati oltre l'11/11. Lo snapshot di oggi non certifica test di dispositivo, Store Ready o l'esecuzione di una schedulazione automatica. Il deploy Vercel sul dominio di produzione richiede un passaggio separato e verifica finale.

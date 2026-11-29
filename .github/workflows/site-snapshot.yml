@@ -60,3 +60,21 @@ jobs:
           assert d.get("completeness"),"state whether snapshot is partial/full"
           print(f"PASS: {len(data['projects'])} projects, {len(keys)} capability associations, {len(data['repoObservations'])} repository SHAs")
           PY
+
+      - name: Validate public Deploy Hub registry and dashboard integration
+        run: python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v
+
+      - name: Validate dashboard inline JavaScript syntax
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          from pathlib import Path
+          html = Path("16-APP-FACTORY-SITE/src/index.html").read_text(encoding="utf-8")
+          assert html.count("<script>") == 1 and html.count("</script>") == 1
+          javascript = html.split("<script>", 1)[1].split("</script>", 1)[0]
+          check = subprocess.run(["node", "--check", "-"], input=javascript, text=True, capture_output=True)
+          print(check.stdout, check.stderr)
+          assert check.returncode == 0, "Invalid JavaScript"
+          print("PASS: Control Center inline JS syntax")
+          PY
