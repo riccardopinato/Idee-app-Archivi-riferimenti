@@ -60,3 +60,6 @@ jobs:
           assert d.get("completeness"),"state whether snapshot is partial/full"
           print(f"PASS: {len(data['projects'])} projects, {len(keys)} capability associations, {len(data['repoObservations'])} repository SHAs")
           PY
+
+      - name: Validate public Deploy Hub registry and dashboard integration
+        run: python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v
