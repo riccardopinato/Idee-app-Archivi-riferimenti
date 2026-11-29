@@ -35,3 +35,13 @@ La sezione Donor & Golden presenta **61 Golden ufficiali (inclusi draft/processi
 ## Certificazioni E3 incrementali (08/11/2026)
 
 [Sei donor storici verificati](SYNC_DONOR_E3_2026-11-08.md) da App-Factory-Core PR #87; la snapshot ora contiene 15 E3 puntuali. È sufficiente la sincronizzazione dati GitHub, senza nuovo deploy HTML né reset dello storico manuale.
+
+## Deploy Hub — registro distribuzioni del 29 novembre 2026
+
+Il menu **Deploy Hub** usa `data/deploy_hub.json`, proiezione pubblica separata dal catalogo CAP/Golden e dal grande `data/snapshot.json`. Include i **37 repository pubblici** accessibili, **13 link Web** documentati o READY da Vercel e **10 risorse Android** (APK GitHub Release e artifact Actions): non sono dati di device QA o Play Store.
+
+Il file distingue esplicitamente `VERCEL_READY` (stato del provider, non prova dell'accesso pubblico), `DOCUMENTED_TARGET` (URL documentato, non ricollaudato), `GITHUB_RELEASE_ASSET` (asset APK recuperato dalla API GitHub), `ARTIFACT_EXISTS` (ZIP Actions soggetto a scadenza) e `HISTORICAL_LINK_UNVERIFIED`. Gli artifact non vengono presentati come link APK diretti; la loro data di scadenza è riportata. Le pagine `Releases` e `Actions` sono link navigazionali, non prove di download.
+
+Il sito recupera il JSON pubblico da GitHub a ogni apertura e col pulsante «Rileggi registro»; **non altera il localStorage** esistente `appfactory-control-center-v1` né promuove automaticamente gli stati del catalogo. Il refresh del JSON richiede dati verificabili, PR/CI e le regole del Master corrente. Repository privati, token e dati sensibili sono esclusi.
+
+Test: `python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v`.
