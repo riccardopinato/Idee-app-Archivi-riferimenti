@@ -9386,7 +9386,8 @@
         "registry_last_updated_on": "2026-11-27",
         "last_content_reviewed_at": "2026-11-19",
         "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/governance/GOLDEN_REA_CLI_REVERSE_INTELLIGENCE_v1.txt",
-        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z",
+        "source_sha": "faefbd1df4408835d687340f24cce49dedb252a8"
       },
       {
         "id": "G-063",
@@ -9404,7 +9405,8 @@
         "registry_last_updated_on": "2026-11-27",
         "last_content_reviewed_at": "2026-11-27",
         "url": "https://github.com/riccardopinato/App-Factory-Core/blob/faefbd1df4408835d687340f24cce49dedb252a8/golden/ui/GOLDEN_PRODUCT_OWNED_DESIGN_SYSTEM_v1_DRAFT.txt",
-        "last_registry_checked_at": "2026-11-29T16:57:10.971Z"
+        "last_registry_checked_at": "2026-11-29T16:57:10.971Z",
+        "source_sha": "faefbd1df4408835d687340f24cce49dedb252a8"
       }
     ],
     "repoObservations": {
