@@ -25,7 +25,7 @@ class DeployHubTests(unittest.TestCase):
         d = self.data
         self.assertEqual(d["schemaVersion"], 1)
         self.assertEqual(d["sourceRepository"], "riccardopinato/Idee-app-Archivi-riferimenti")
-        self.assertRegex(d["asOf"], r"^\\d{4}-\\d{2}-\\d{2}$")
+        self.assertRegex(d["asOf"], r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
         self.assertRegex(d["factoryBaselineSha"], r"^[0-9a-f]{40}$")
         self.assertTrue(d["scope"].startswith("Only public"))
         self.assertGreaterEqual(len(d["apps"]), 30)
@@ -47,7 +47,7 @@ class DeployHubTests(unittest.TestCase):
                                     uri.hostname.endswith(".vercel.app"))
                     self.assertIn(item["evidence"], ALLOWED_EVIDENCE)
                     if item.get("expiresOn"):
-                        self.assertRegex(item["expiresOn"], r"^\\d{4}-\\d{2}-\\d{2}$")
+                        self.assertRegex(item["expiresOn"], r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
                         self.assertEqual(item["kind"], "ACTIONS_ARTIFACT")
                     if item["evidence"] == "ARTIFACT_EXISTS":
                         self.assertEqual(item["kind"], "ACTIONS_ARTIFACT")
