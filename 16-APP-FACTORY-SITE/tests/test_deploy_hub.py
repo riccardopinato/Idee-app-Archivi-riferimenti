@@ -56,7 +56,7 @@ class DeployHubTests(unittest.TestCase):
         self.assertIn("['deploy','↗','Deploy Hub']", self.html)
         self.assertIn("deploy:deployPage", self.html)
         self.assertIn("function bindDeployHubControls()", self.html)
-        self.assertIn("Promise.all([syncGitHub(),loadDeployHub(),loadFleetStatus()])", self.html)
+        self.assertIn("Promise.all([syncGitHub(),loadDeployHub(),loadFleetStatus(),loadSyncHealth()])", self.html)
         self.assertIn("appfactory-control-center-v1", self.html)
         self.assertIn("REMOTE_SNAPSHOT", self.html)
         self.assertNotIn("PRIVATE_GITHUB_TOKEN", self.html)
