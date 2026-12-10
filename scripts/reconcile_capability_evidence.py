@@ -68,8 +68,8 @@ def reconcile(registry, inventory):
             # CAP app keys are historical product names, not guaranteed GitHub repo names.
             observed = heads.get(app)
             observed_sha = (observed or {}).get("head_sha")
-            accessible = bool(observed and observed.get("access_status") ==
-                              "ACCESSIBLE_2026-12-10")
+            accessible = bool(observed and str(observed.get("access_status", "")).startswith(
+                "ACCESSIBLE_"))
             direct_proof = bool(
                 source_sha and SHA.fullmatch(source_sha)
                 and evidence.get("source_path") and evidence.get("test_path")
