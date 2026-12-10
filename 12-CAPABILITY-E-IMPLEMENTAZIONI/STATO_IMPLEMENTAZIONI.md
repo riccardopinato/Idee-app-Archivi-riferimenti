@@ -1,4 +1,4 @@
-# Stato delle implementazioni — audit 2026-11-08
+# Stato delle implementazioni — audit 2026-12-10
 
 Gli stati sono **per app**, non globali. `SOURCE_REPORTED` indica fonte repo/audit consultata, non esecuzione del codice ne CI/DEVICE PASS verificati in questa sessione.
 
