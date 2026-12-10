@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 10/12/2026 — Wave A1: inventario GitHub 44 HEAD verificati (non certificazione CAP)
+
+[**Riconciliazione A1 e gate A2/A3**](CAPABILITY_SYNC_WAVE1_2026-12-10.md): 44 repository accessibili con HEAD verificato, 15 nuovi nell'inventario e 29 HEAD cambiati rispetto alla fotografia dell'08/11; 2 vecchie voci conservate come non accessibili. `SOURCE_INVENTORY.json` contiene 46 voci storiche/correnti. **199 CAP, 441 associazioni e stati tecnici invariati**; HEAD non prova implementazione/CI/device. [PR #198](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/198).
+
 ## 27/11/2026 — Spec Kit: admission E1 e dedup trasversale (solo ricerca)
 
 [**Audit di ammissione GitHub Spec Kit con matrice 20 componenti**](OSS_GITHUB_SPEC_KIT_ADMISSION_2026-11-27.md) · [JSON strutturato](OSS_GITHUB_SPEC_KIT_ADMISSION_2026-11-27.json). Release stabile v1.4.5 MIT, SHAs pin, decisioni REUSE/NEW/DUPLICATE vs Core/Golden/AppLab/Agent Core. **Nessun CAP-NNNN nuovo, nessuna Golden promossa e nessuna app modificata.**
