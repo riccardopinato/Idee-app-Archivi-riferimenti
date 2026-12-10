@@ -50,11 +50,14 @@ def reconcile(registry, inventory):
                 raise ValueError("Unknown evidence stage " + status)
             explicit_decision = decisions.get(app)
             explicit_completion = completions.get(app)
-            if explicit_decision is not None and (
-                    not isinstance(explicit_decision, dict)
-                    or explicit_decision.get("decision") not in PRODUCT
-                    or not explicit_decision.get("evidence_ref")):
-                raise ValueError("Product decision requires explicit evidence")
+            if explicit_decision is not None:
+                if not isinstance(explicit_decision, dict):
+                    raise ValueError("Product decision must be an object")
+                decision = explicit_decision.get("decision")
+                if decision not in PRODUCT or (
+                        decision != "DA_VALUTARE"
+                        and not explicit_decision.get("evidence_ref")):
+                    raise ValueError("Product decision requires explicit evidence")
             if explicit_completion is not None and (
                     not isinstance(explicit_completion, dict)
                     or explicit_completion.get("state") not in COMPLETION
@@ -130,7 +133,7 @@ def reconcile(registry, inventory):
                    "associations": len(rows),
                    "with_structured_historical_ci": sum(x["historical_structured_ci"] for x in rows),
                    "ci_on_observed_source_head": sum(x["structured_ci_on_observed_head"] for x in rows),
-                   "explicit_product_decisions": sum(x["product_decision"] != "NOT_DOCUMENTED" for x in rows),
+                   "explicit_product_decisions": sum(x["product_decision"] not in {"NOT_DOCUMENTED", "DA_VALUTARE"} for x in rows),
                    "by_evidence_state": dict(sorted(statuses.items())),
                    "by_completion": dict(sorted(comp.items()))},
         "associations": rows,
