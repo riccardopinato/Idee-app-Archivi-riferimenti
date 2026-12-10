@@ -4,7 +4,7 @@ Factory: `24971bfc4913d4d9be399c138185fb089e30c970`
 
 ## Cosa è stato implementato
 
-Lo script deterministico [`scripts/reconcile_capability_evidence.py`](../../scripts/reconcile_capability_evidence.py) percorre le **199 CAP e tutte le 441 associazioni app–CAP** del registro canonico, senza modificarle. Produce un JSON derivato, opzionale, per la verifica da CI:
+Lo script deterministico [`scripts/reconcile_capability_evidence.py`](../scripts/reconcile_capability_evidence.py) percorre le **199 CAP e tutte le 441 associazioni app–CAP** del registro canonico, senza modificarle. Produce un JSON derivato, opzionale, per la verifica da CI:
 
 ```bash
 python3 scripts/reconcile_capability_evidence.py --json /tmp/capability-a2.json
