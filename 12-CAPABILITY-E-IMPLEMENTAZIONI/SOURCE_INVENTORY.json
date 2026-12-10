@@ -1,155 +1,363 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-08",
-  "scope": "31 authenticated GitHub owner repositories: 31 HEAD checked on 2026-11-08; 28 unchanged from inventory and 3 changed (Notes UI5 source, App-Factory-Core and catalog infrastructure). Notes 1-commit source diff and exact-head CI checked; infrastructure changes excluded from app capability promotions. No device/Store proof or hidden repository assumptions.",
+  "updated_at": "2026-12-10",
+  "scope": "44 accessible owner repositories: 44 authenticated default-branch HEAD SHA checked on 2026-12-10; preserves 2 historical aliases/repositories not accessible in owner listing (app-fotografia, In-Cucina-con-gli-Anime), with stale HEAD explicitly marked; 46 total records. HEAD-only inventory is not source feature audit, CI/device/release evidence, canonical product decision or donor certification. App Factory Core main pinned @24971bfc4913d4d9be399c138185fb089e30c970. Archive self HEAD recorded pre-PR.",
   "repositories": [
     {
       "name": "1000-AI-collection-tools",
       "default_branch": "main",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "3fec0fc008894f364cdef0f18419b5b575c24d55",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "e78e1dce82f2d5b9e3a9c692942900684be94666",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "3fec0fc008894f364cdef0f18419b5b575c24d55",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "180FlipCharge",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "1d4a9f3492afab2c4486738c466ce2acc38719c0",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "5e16ca86e725633a2724d378a1d2616cf91363ea",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "1d4a9f3492afab2c4486738c466ce2acc38719c0",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "Adaptive-Landscape-Android",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "3ac3cf5d6f90e0af37686519c12eb6839b199c40",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Agenda-per-Anna",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "e5b956caf7976b70afe8269fe55697f2af21c568",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "e5b956caf7976b70afe8269fe55697f2af21c568",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Analisi-delle-mie-stelle-github",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "493db7d438f530957ddae03a4fe1777548c5f4f6",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "dc3d3e6cdf5bdfb6ca8d2984b430adde1aff7d1e",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "493db7d438f530957ddae03a4fe1777548c5f4f6",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Android-Omni-Cleaner",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "a753baa8ad0b647be747050ac7e2f6d1fde85465",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "a753baa8ad0b647be747050ac7e2f6d1fde85465",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "App-corpo-umano",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "0a0cdbd2564e2e6db20f6aab9f6c07eba6722556",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "890b3345eef503bef360043c7442d537dd3c917e",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "0a0cdbd2564e2e6db20f6aab9f6c07eba6722556",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "App-Factory-Agent-Core",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "7e9aba73c0b4dbbac325cb64b808bf957d9103d9",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+    },
+    {
+      "name": "App-Factory-AI-Models",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "9c0f41a4df24a8bd593cbedf4c6fe60c00498c1f",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "App-Factory-Core",
       "default_branch": "main",
       "audit_scope": "INFRASTRUCTURE_INVENTORY_ONLY_NON_CONSUMER",
-      "head_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "24971bfc4913d4d9be399c138185fb089e30c970",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "App-Factory-Engines",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "a6dc01a38e8532cc088ad38d7985ca9d1085e6bc",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "app-fotografia",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
       "head_sha": "e7538d7dfc484f81f37a8e4363cd56a5b742e804",
-      "head_observed_at": "2026-11-08"
+      "head_observed_at": "2026-11-08",
+      "access_status": "NOT_IN_ACCESSIBLE_OWNER_LIST_2026-12-10",
+      "current_check_level": "HISTORICAL_ONLY_NO_2026-12-10_HEAD",
+      "source_diff_status": "NOT_CHECKED_DO_NOT_ASSUME_DELETED"
     },
     {
       "name": "AppLab",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "58cb25070b80673f1e9d12593bceb496b83bc6f0",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "d6a8a80bb6c3fd32400c298de7b9488e57414dcf",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "58cb25070b80673f1e9d12593bceb496b83bc6f0",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "ArtDrift-Infinite-Art-Gallery",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+    },
+    {
+      "name": "Audit-progetto",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "4035cd135efbdb59e0131d5f54ab800e3370a508",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Battery_Guard",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "d8cf237ab2df2daf427b87ca057871e3143bccc7",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "9a1ca62cd27d9f5567bb9da7b1821a54f1383d50",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "d8cf237ab2df2daf427b87ca057871e3143bccc7",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "btrader",
       "default_branch": "master",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "59721c9ca1601f29bfa382e0a3131b9dfc02cc2d",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "efcd884d1b58475fc01e3a9ffa53a22489399eaf",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "59721c9ca1601f29bfa382e0a3131b9dfc02cc2d",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "CamperBoss",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "ae30d08f23aa7e8c835927bc98127f25662d2f6a",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "fe3b10d435e120cc952a90cd6bc06c66b6b2521a",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "ae30d08f23aa7e8c835927bc98127f25662d2f6a",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "CashMateAI",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "a0c9ee1740d32e80f9a7d895cfaa5bf259aa4019",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+    },
+    {
+      "name": "CookingAnime",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "e6877b6057b1aaba7096c570e1865601433c1a4d",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Cozy-game-nome-da-scegliere-",
       "default_branch": "main",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "433ffe98cd2f658a2e15b2b6029336b5487e881d",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "b606a36ea689aa65538b5379388d895f747be766",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "433ffe98cd2f658a2e15b2b6029336b5487e881d",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Design-App",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "546a1c187824a416b5caf3b841c8f143b373aae1",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "898096fc952cfaa5cfa450f9c844ef9fe48ed864",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "546a1c187824a416b5caf3b841c8f143b373aae1",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "desktop-tutorial",
       "default_branch": "main",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "ce1383559996b0e0d447a4208b78431da23ff49b",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "55a048559c8e12395b521e38eda69f1ee1db91ed",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "ce1383559996b0e0d447a4208b78431da23ff49b",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "Finance-Intelligence-Agent",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "44a947f043c720bd95ddb1014428f0c08148c6a6",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "FocuSense",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "bdc8becfff1b1a5f629456deb34170f0d905d8b7",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "8ac0b00f480572eea05e2b217b56990697513f6c",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "bdc8becfff1b1a5f629456deb34170f0d905d8b7",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "FrameLab-Google-AI-Studio",
       "default_branch": "main",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "239995759e2b56f5315a061a169404c591d77f39",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "440a643def7858e609a9b20747bada10908f00ba",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "239995759e2b56f5315a061a169404c591d77f39",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "GalleryDrift",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+    },
+    {
+      "name": "gitiasei",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "0faf04e9e1c27f023a3a9a02bd00518e19e2c6a6",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Idee-app-Archivi-riferimenti",
       "default_branch": "main",
       "audit_scope": "INFRASTRUCTURE_INVENTORY_ONLY_NON_CONSUMER",
-      "head_sha": "b57b6bee09528457e7e920216b8bc907b596e508",
-      "head_observed_at": "2026-11-08",
-      "self_reference_note": "Head observed before this Capability PR; archive own main will move on merge; this entry must not be used as a consumer/recurring change trigger."
+      "head_sha": "11f15cc7cf3c2997dda6dcfd53ae038e4703cf6c",
+      "head_observed_at": "2026-12-10",
+      "self_reference_note": "Head observed before inventory PR; do not treat archive self-reference as consumer drift.",
+      "previous_head_sha": "b57b6bee09528457e7e920216b8bc907b596e508",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "In-Cucina-con-gli-Anime",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
       "head_sha": "478f6db6d6cdcfe9adcbddacfe834cb7fbc345e7",
-      "head_observed_at": "2026-11-08"
+      "head_observed_at": "2026-11-08",
+      "access_status": "NOT_IN_ACCESSIBLE_OWNER_LIST_2026-12-10",
+      "current_check_level": "HISTORICAL_ONLY_NO_2026-12-10_HEAD",
+      "source_diff_status": "NOT_CHECKED_DO_NOT_ASSUME_DELETED"
+    },
+    {
+      "name": "Interactive-Scene-Core",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "1ab3a7a22ff7d8f9da0bef59ae1e6e20b2d66012",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+    },
+    {
+      "name": "Magnetometro",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "ceef6121ad98897c162f8a3a8c61db6b541e7f33",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Neon-arcade-runner",
       "default_branch": "main",
       "audit_scope": "INVENTORY_ONLY",
-      "head_sha": "ecb79f6fc2ed24513cc04dab5a44ca4606b5ab59",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "083d3990d93e9f68b83545667fe5fa98d288307d",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "ecb79f6fc2ed24513cc04dab5a44ca4606b5ab59",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Notes-Ecosistema",
       "default_branch": "main",
       "audit_scope": "SCOPED_ONE_COMMIT_SOURCE_DIFF_EXACT_HEAD_CI",
-      "head_sha": "f11ca0bee1594ccf95ca2876a1df0c658459aeb4",
-      "head_observed_at": "2026-11-08",
+      "head_sha": "ed5cada6bc0f04e68c3ababd0c1be84b9e271920",
+      "head_observed_at": "2026-12-10",
       "last_scoped_diff": {
         "compared_from": "d99a30633134e6e800e93e2a04741554d38c839b",
         "compared_to": "f11ca0bee1594ccf95ca2876a1df0c658459aeb4",
@@ -169,77 +377,141 @@
         ],
         "device_test": "NOT_VERIFIED",
         "source_flag_default_on": false
-      }
+      },
+      "previous_head_sha": "f11ca0bee1594ccf95ca2876a1df0c658459aeb4",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Notification-Control",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "664cf8c7eaaa8843711ddc99b62b547a1997fcb9",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "ce9dd3e25d8d2cc63132b0dac1f27b41eae966cb",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "664cf8c7eaaa8843711ddc99b62b547a1997fcb9",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "ParentsAI",
+      "default_branch": "main",
+      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "head_sha": "ac01f55ceee050481abcd8d9db740157814e081d",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "PDF-Unifier",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "3aacb3e2ac4822db4601fe5c217c016cecc6cbf4",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "270b023b7a5e98b60d2bab0518891ea4f5653ea9",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "3aacb3e2ac4822db4601fe5c217c016cecc6cbf4",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Phone-Guard",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "ba377aa0fadbe2d7e5ec603f5abd4b69d411ed3c",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "1045b5e5bb40b9a66860a4598aeff214193d52ca",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "ba377aa0fadbe2d7e5ec603f5abd4b69d411ed3c",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Pocket-Guard",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "dcec7d82e374e955f1e06c2c8d0a9143c418b6d7",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "c0a773116295f98846a84d6da10ef570d19a969d",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "dcec7d82e374e955f1e06c2c8d0a9143c418b6d7",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Send-to-pc",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "bd271cb96b565e4b937f0e7cfe14058759f830b3",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "0b9f9d5fb03328edb2d06be56d49694d7fb2054f",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "bd271cb96b565e4b937f0e7cfe14058759f830b3",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
+    },
+    {
+      "name": "Siti-belli-e-interessanti-per-idee",
+      "default_branch": "main",
+      "audit_scope": "INFRASTRUCTURE_HEAD_ONLY_NON_CONSUMER",
+      "head_sha": "598c88a93b88c6a76df1239a8b6fefe9893c0475",
+      "head_observed_at": "2026-12-10",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
     },
     {
       "name": "Tabletop-Motion-Alarm",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "9e67bcbd84e8add7d183349644d3f6f6bbe9ffe0",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "425af4a2da8e9475b38f1c7935a4d4f7311ba6f6",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "9e67bcbd84e8add7d183349644d3f6f6bbe9ffe0",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "TasteAI",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "fc2f80e43f91b441863f8e3a77ae7196251979cf",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "ec13b57690da53fb6d2b192a14b90af2dd5de021",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "fc2f80e43f91b441863f8e3a77ae7196251979cf",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "TrailPath",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "3f44ab37c0881e4315033797c451cec723e23cd2",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "cda2af9a7c583e4adeac7c5d522fbb447e91fa1f",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "3f44ab37c0881e4315033797c451cec723e23cd2",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "Wonderlog",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "b4840e845336fb6df6f823986b8cf0a731e66a35",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "e34a262ed6b39dd54206a2a74601f09ff69b5549",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "b4840e845336fb6df6f823986b8cf0a731e66a35",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     },
     {
       "name": "World-Days",
       "default_branch": "main",
       "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
-      "head_sha": "bb662cb21506b6157658f43070c2059c960637b5",
-      "head_observed_at": "2026-11-08"
+      "head_sha": "c96cc963f1e1e339bc1fb6012bc16ee10d9919e0",
+      "head_observed_at": "2026-12-10",
+      "previous_head_sha": "bb662cb21506b6157658f43070c2059c960637b5",
+      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
+      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "access_status": "ACCESSIBLE_2026-12-10"
     }
   ]
 }
