@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 10/12/2026 — Wave A2: riconciliazione a tre assi e gate CI
+
+[**Audit funzionale CAP/app e casi CAP-0102/0014**](CAPABILITY_RECONCILIATION_A2_2026-12-10.md). Nuovo generatore solo report deriva evidence tecnica, decisione prodotto e completamento reale dalle 199 CAP / 441 associazioni senza inventare promozioni. Il catalogo canonico rimane unico; [PR A2](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/199) include test CI sullo scope.
+
 ## 10/12/2026 — Wave A1: inventario GitHub 44 HEAD verificati (non certificazione CAP)
 
 [**Riconciliazione A1 e gate A2/A3**](CAPABILITY_SYNC_WAVE1_2026-12-10.md): 44 repository accessibili con HEAD verificato, 15 nuovi nell'inventario e 29 HEAD cambiati rispetto alla fotografia dell'08/11; 2 vecchie voci conservate come non accessibili. `SOURCE_INVENTORY.json` contiene 46 voci storiche/correnti. **199 CAP, 441 associazioni e stati tecnici invariati**; HEAD non prova implementazione/CI/device. [PR #198](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/198).
