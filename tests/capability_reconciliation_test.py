@@ -66,6 +66,21 @@ class CapabilityEvidenceTriageTests(unittest.TestCase):
         self.registry["records"].append(copy.deepcopy(self.registry["records"][0]))
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             reconcile.reconcile(self.registry, self.inventory)
+    def test_partial_scope_admissions_have_pinned_evidence_and_no_completion(self):
+        base = ROOT / "12-CAPABILITY-E-IMPLEMENTAZIONI"
+        reg = json.loads((base / "REGISTRO_CAPABILITY.json").read_text())
+        scoped = [(c["id"], app, d) for c in reg["records"]
+                  for app, d in c.get("app_scope_completion", {}).items()]
+        self.assertEqual(len(scoped), 12)
+        for cid, app, record in scoped:
+            with self.subTest(cap_id=cid, app=app):
+                self.assertEqual(record["state"], "PARZIALE")
+                self.assertEqual(len(record["evidence_source_sha"]), 40)
+                self.assertIn(record["evidence_source_sha"], record["evidence_ref"])
+                self.assertFalse(record["contract_completion_confirmed"])
+                self.assertFalse(record["current_head_device_pass"])
+                self.assertTrue(record["remaining_gate"])
+
     def test_live_canonical_associations_are_not_lost(self):
         base = ROOT / "12-CAPABILITY-E-IMPLEMENTAZIONI"
         reg = json.loads((base / "REGISTRO_CAPABILITY.json").read_text())
