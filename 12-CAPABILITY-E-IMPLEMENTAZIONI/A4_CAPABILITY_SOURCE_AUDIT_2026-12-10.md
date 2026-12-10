@@ -1,7 +1,7 @@
 # A4 — Audit puntuale delle capability già presenti in cinque app
 
 **Data:** 10 dicembre 2026 · **Factory Core:** `0e05783c15be1537b01661ffe9474075190777fc` (Master v27, Golden Index v32).  
-**Source of truth:** [evidence ledger JSON](A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json) e `SOURCE_INVENTORY.json`. [Validatore read-only](../../scripts/a4_scoped_audit.py).
+**Source of truth:** [evidence ledger JSON](A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json) e `SOURCE_INVENTORY.json`. [Validatore read-only](../scripts/a4_scoped_audit.py).
 
 ## Perimetro e significato degli esiti
 
