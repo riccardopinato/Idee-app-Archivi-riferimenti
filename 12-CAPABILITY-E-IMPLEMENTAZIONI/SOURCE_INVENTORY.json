@@ -38,13 +38,22 @@
     {
       "name": "Agenda-per-Anna",
       "default_branch": "main",
-      "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
+      "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
       "head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
       "head_observed_at": "2026-12-10",
       "previous_head_sha": "e5b956caf7976b70afe8269fe55697f2af21c568",
-      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
-      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
-      "access_status": "ACCESSIBLE_2026-12-10"
+      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "a4_review": {
+        "audit_date": "2026-12-10",
+        "scoped_findings": 12,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      }
     },
     {
       "name": "Analisi-delle-mie-stelle-github",
@@ -60,13 +69,22 @@
     {
       "name": "Android-Omni-Cleaner",
       "default_branch": "main",
-      "audit_scope": "TREE_AND_ROADMAP_SAMPLE",
+      "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
       "head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
       "head_observed_at": "2026-12-10",
       "previous_head_sha": "a753baa8ad0b647be747050ac7e2f6d1fde85465",
-      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
-      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
-      "access_status": "ACCESSIBLE_2026-12-10"
+      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "a4_review": {
+        "audit_date": "2026-12-10",
+        "scoped_findings": 4,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      }
     },
     {
       "name": "App-corpo-umano",
@@ -144,12 +162,21 @@
     {
       "name": "ArtDrift-Infinite-Art-Gallery",
       "default_branch": "main",
-      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
       "head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
       "head_observed_at": "2026-12-10",
-      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
       "access_status": "ACCESSIBLE_2026-12-10",
-      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "a4_review": {
+        "audit_date": "2026-12-10",
+        "scoped_findings": 5,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      }
     },
     {
       "name": "Audit-progetto",
@@ -282,12 +309,21 @@
     {
       "name": "GalleryDrift",
       "default_branch": "main",
-      "audit_scope": "NEW_REPOSITORY_HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
       "head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
       "head_observed_at": "2026-12-10",
-      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
+      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
       "access_status": "ACCESSIBLE_2026-12-10",
-      "source_diff_status": "FIRST_OBSERVATION_NO_PRIOR_SOURCE_SNAPSHOT"
+      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "a4_review": {
+        "audit_date": "2026-12-10",
+        "scoped_findings": 5,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      }
     },
     {
       "name": "gitiasei",
@@ -355,8 +391,8 @@
     {
       "name": "Notes-Ecosistema",
       "default_branch": "main",
-      "audit_scope": "SCOPED_ONE_COMMIT_SOURCE_DIFF_EXACT_HEAD_CI",
-      "head_sha": "ed5cada6bc0f04e68c3ababd0c1be84b9e271920",
+      "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
+      "head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
       "head_observed_at": "2026-12-10",
       "last_scoped_diff": {
         "compared_from": "d99a30633134e6e800e93e2a04741554d38c839b",
@@ -378,10 +414,19 @@
         "device_test": "NOT_VERIFIED",
         "source_flag_default_on": false
       },
-      "previous_head_sha": "f11ca0bee1594ccf95ca2876a1df0c658459aeb4",
-      "source_diff_status": "NOT_REVIEWED_AT_NEW_HEAD",
-      "current_check_level": "HEAD_ONLY_NO_FEATURE_CERTIFICATION",
-      "access_status": "ACCESSIBLE_2026-12-10"
+      "previous_head_sha": "ed5cada6bc0f04e68c3ababd0c1be84b9e271920",
+      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "current_check_level": "SCOPED_SOURCE_TEST_PRESENT_NO_EXACT_HEAD_FLUTTER_CI",
+      "access_status": "ACCESSIBLE_2026-12-10",
+      "a4_review": {
+        "audit_date": "2026-12-10",
+        "scoped_findings": 9,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "ci_grade": "NOT_EXACT_HEAD_FLUTTER_CI"
+      }
     },
     {
       "name": "Notification-Control",

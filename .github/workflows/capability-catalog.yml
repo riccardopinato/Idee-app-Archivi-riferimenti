@@ -9,6 +9,8 @@ on:
       - "scripts/validate_ml_intake.py"
       - "scripts/build_catalog.py"
       - "scripts/reconcile_capability_evidence.py"
+      - "scripts/a4_scoped_audit.py"
+      - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
       - "scripts/build_status_views.py"
       - "scripts/audit_flutter_antipatterns.py"
@@ -31,6 +33,8 @@ on:
       - "scripts/validate_ml_intake.py"
       - "scripts/build_catalog.py"
       - "scripts/reconcile_capability_evidence.py"
+      - "scripts/a4_scoped_audit.py"
+      - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
       - "scripts/build_status_views.py"
       - "scripts/audit_flutter_antipatterns.py"
@@ -63,6 +67,10 @@ jobs:
         run: python3 scripts/reconcile_capability_evidence.py --json "$RUNNER_TEMP/CAPABILITY_RECONCILIATION.json"
       - name: Reconciliation invariant tests (all CAP/apps)
         run: python3 -m unittest discover -s tests -p 'capability_reconciliation_test.py' -v
+      - name: Current-source A4 anti-duplicate audit of five apps
+        run: python3 scripts/a4_scoped_audit.py --out "$RUNNER_TEMP/capability-a4.json"
+      - name: A4 exact SHA and no-false-CI invariants
+        run: python3 -m unittest discover -s tests -p 'capability_a4_test.py' -v
       - name: Validate ML intake registry and links
         run: python3 scripts/validate_ml_intake.py
       - name: Test evidence state promotions

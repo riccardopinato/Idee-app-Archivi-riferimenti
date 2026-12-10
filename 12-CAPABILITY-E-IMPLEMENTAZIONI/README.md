@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 10/12/2026 — Wave A4: prove sorgente effettive su cinque app
+
+[**Audit per scope su Anna, Omni Cleaner, Art Drift, GalleryDrift, Notes**](A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md) · [Ledger JSON con prove e test](A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json). I 35 finding non implicano completamento delle 207 associazioni canoniche; nuovo controllo anti-duplicazione produce una coda conservativa senza modificare gli stati. [PR A4](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/201).
+
 ## 10/12/2026 — Wave A3: dodici record PARZIALE nel registro unico
 
 [**Ammissione dei 12 completamenti parziali documentati**](CAPABILITY_PARTIAL_SCOPE_A3_2026-12-10.md): la dimensione `app_scope_completion` è ora presente nelle CAP interessate, con `evidence_source_sha` e perimetro. Stati implementativi, 199 CAP, 441 associazioni e 56 `DA_VALUTARE` precedenti rimangono invariati. [PR A3](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/200).
