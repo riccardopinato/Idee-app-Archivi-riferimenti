@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 10/12/2026 — Wave A3: dodici record PARZIALE nel registro unico
+
+[**Ammissione dei 12 completamenti parziali documentati**](CAPABILITY_PARTIAL_SCOPE_A3_2026-12-10.md): la dimensione `app_scope_completion` è ora presente nelle CAP interessate, con `evidence_source_sha` e perimetro. Stati implementativi, 199 CAP, 441 associazioni e 56 `DA_VALUTARE` precedenti rimangono invariati. [PR A3](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/200).
+
 ## 10/12/2026 — Wave A2: riconciliazione a tre assi e gate CI
 
 [**Audit funzionale CAP/app e casi CAP-0102/0014**](CAPABILITY_RECONCILIATION_A2_2026-12-10.md). Nuovo generatore solo report deriva evidence tecnica, decisione prodotto e completamento reale dalle 199 CAP / 441 associazioni senza inventare promozioni. Il catalogo canonico rimane unico; [PR A2](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/199) include test CI sullo scope.
