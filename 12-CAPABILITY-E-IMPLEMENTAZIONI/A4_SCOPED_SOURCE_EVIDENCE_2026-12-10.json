@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-10",
+  "factory_baseline_sha": "0e05783c15be1537b01661ffe9474075190777fc",
+  "authority": "PINNED_MAIN_SOURCE_AND_SCOPED_CI_ONLY_NO_DEVICE_OR_STORE",
+  "scope": "Selected high-risk duplicate features in five repos; does not certify every catalogue association.",
+  "apps": [
+    {
+      "key": "Anna",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "ci_assertion": "EXACT_HEAD_CHECKS_GREEN_SCOPE_ONLY"
+    },
+    {
+      "key": "Omni",
+      "repository": "riccardopinato/Android-Omni-Cleaner",
+      "head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "ci_run_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/actions/runs/48316897302",
+      "ci_assertion": "EXACT_HEAD_CHECKS_GREEN_SCOPE_ONLY"
+    },
+    {
+      "key": "Art",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "ci_run_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48313495499",
+      "ci_assertion": "EXACT_HEAD_CHECKS_GREEN_SCOPE_ONLY"
+    },
+    {
+      "key": "Gallery",
+      "repository": "riccardopinato/GalleryDrift",
+      "head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "ci_run_url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48514621838",
+      "ci_assertion": "EXACT_HEAD_CHECKS_GREEN_SCOPE_ONLY"
+    },
+    {
+      "key": "Notes",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": null,
+      "ci_assertion": "NO_EXACT_HEAD_FLUTTER_SUITE_FOUND"
+    }
+  ],
+  "findings": [
+    {
+      "id": "A4-001",
+      "app": "Anna",
+      "cap_id": "CAP-0014",
+      "grade": "SCOPED_CI",
+      "existing_scope": "Cattura esplicita di ricordo da appuntamento passato nella memoria canonica, con account/Trash/revisione protetti.",
+      "remaining_gate": "UI e test fisici dell'APK; questo perimetro coincide con CAP-0113.",
+      "source_paths": [
+        "lib/src/event_memory_capture.dart"
+      ],
+      "test_paths": [
+        "test/v107_a1_event_to_memory_test.dart"
+      ],
+      "equivalent_to": "CAP-0113",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "CI_VERIFIED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-002",
+      "app": "Anna",
+      "cap_id": "CAP-0113",
+      "grade": "SCOPED_CI",
+      "existing_scope": "Stessa implementazione `event_memory_capture.dart` di CAP-0014: evento passato verso ricordo privato dopo conferma.",
+      "remaining_gate": "Non generare una seconda feature; collaudo Android/restore fisico distinto.",
+      "source_paths": [
+        "lib/src/event_memory_capture.dart"
+      ],
+      "test_paths": [
+        "test/v107_a1_event_to_memory_test.dart"
+      ],
+      "equivalent_to": "CAP-0014",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "CI_VERIFIED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-003",
+      "app": "Anna",
+      "cap_id": "CAP-0102",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Slot liberi e suggerimenti di recupero/ripianificazione deterministici esistenti.",
+      "remaining_gate": "Non è verificato un ottimizzatore di piani alternativi con vincoli hard/soft e confronto esplicito.",
+      "source_paths": [
+        "lib/src/calendar_free_slots.dart",
+        "lib/src/today_quick_wins.dart"
+      ],
+      "test_paths": [
+        "test/v107_b2_calendar_free_slots_test.dart",
+        "test/v107_quick_wins_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "CI_VERIFIED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-004",
+      "app": "Anna",
+      "cap_id": "CAP-0147",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Ordine reversibile e persistente di due card Oggi (Weekly Review e Realistic Day), nel modello preferenze esistente.",
+      "remaining_gate": "Non è una Home arbitrariamente riordinabile in tutti i moduli.",
+      "source_paths": [
+        "lib/src/screens/personalization_screen.dart",
+        "lib/src/planner_views.dart"
+      ],
+      "test_paths": [
+        "test/cap0120_cap0147_accessible_home_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-005",
+      "app": "Anna",
+      "cap_id": "CAP-0092",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Cattura locale frase→bozza attività tramite editor/parseNaturalEvent canonici, conferma manuale.",
+      "remaining_gate": "Non un parser universale di task complessi o automazioni.",
+      "source_paths": [
+        "lib/src/unified_capture.dart"
+      ],
+      "test_paths": [
+        "test/cap0092_0093_local_capture_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-006",
+      "app": "Anna",
+      "cap_id": "CAP-0093",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Da elenco letterale di una nota privata a checklist testuale dentro una bozza task.",
+      "remaining_gate": "Niente checklist gerarchica o backlink durevole automaticamente certificato.",
+      "source_paths": [
+        "lib/src/unified_capture.dart"
+      ],
+      "test_paths": [
+        "test/cap0092_0093_local_capture_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-007",
+      "app": "Anna",
+      "cap_id": "CAP-0101",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Metriche settimanali delle attività private canoniche con denominatore dichiarato.",
+      "remaining_gate": "Non dashboard globale analytics completa; privacy/uso reale da verificare.",
+      "source_paths": [
+        "lib/src/weekly_review.dart"
+      ],
+      "test_paths": [
+        "test/cap0145_cap0101_private_insights_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-008",
+      "app": "Anna",
+      "cap_id": "CAP-0145",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Griglia privata di frequenza ricordi in 12 mesi, senza inferenze su umore/attività non annotata.",
+      "remaining_gate": "Non heatmap generica di tutte le abitudini o dati sensibili.",
+      "source_paths": [
+        "lib/src/diary/diary_memories.dart"
+      ],
+      "test_paths": [
+        "test/cap0145_cap0101_private_insights_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-009",
+      "app": "Anna",
+      "cap_id": "CAP-0151",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Citazioni estrattive private, offset puntuali e filtri persona/luogo/data con limiti.",
+      "remaining_gate": "Non implementa il ranking TextRank completo né tutte le lingue possibili; device non verificato.",
+      "source_paths": [
+        "lib/src/memory_extractive_summary.dart",
+        "lib/src/screens/memory_extractive_summary_screen.dart"
+      ],
+      "test_paths": [
+        "test/cap0151_extractive_memory_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-010",
+      "app": "Anna",
+      "cap_id": "CAP-0152",
+      "grade": "SCOPED_CI",
+      "existing_scope": "Ricerca fuzzy locale bounded con priorità a risultati esatti e filtri account.",
+      "remaining_gate": "Soglie/prefiltri possono perdere refusi; benchmark e QA fisici restano separati.",
+      "source_paths": [
+        "lib/src/approved_search_policy.dart"
+      ],
+      "test_paths": [
+        "test/cap0152_fuzzy_fallback_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-011",
+      "app": "Anna",
+      "cap_id": "CAP-0160",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Suggerimenti tag TF-IDF locali opt-in, scrittura solo su Save, scope account e note private.",
+      "remaining_gate": "IT/EN/ES/FR/PT presenti; non dichiarare sesta lingua, AI semantica o QA fisica.",
+      "source_paths": [
+        "lib/src/cap0160_offline_tags.dart"
+      ],
+      "test_paths": [
+        "test/cap0160_offline_tags_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-012",
+      "app": "Anna",
+      "cap_id": "CAP-0120",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Alt text scritto volontariamente dall'utente, salvato tramite DiaryBlock e letto da screen reader.",
+      "remaining_gate": "Non riconoscimento automatico delle immagini; collaudo accessibilità fisica.",
+      "source_paths": [
+        "lib/src/domain_models.dart"
+      ],
+      "test_paths": [
+        "test/cap0120_cap0147_accessible_home_test.dart"
+      ],
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "registry_state": "PROPOSTA",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-013",
+      "app": "Omni",
+      "cap_id": "CAP-0147",
+      "grade": "SCOPED_CI",
+      "existing_scope": "Color Bento V2: 3 colonne, formati discreti, long-press reorder, resize/visibilità, preferenze locali e reset.",
+      "remaining_gate": "La CAP non è ancora associata a Omni nel registro; non ricreare la Home; test UI/reale OEM restano.",
+      "source_paths": [
+        "app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/OmniBentoV2Home.kt",
+        "app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/OmniBentoV2Layout.kt"
+      ],
+      "test_paths": [
+        "app/src/test/java/com/riccardopinato/omnicleaner/ui/redesign/OmniBentoV2LayoutTest.kt"
+      ],
+      "unmapped_crosswalk": true,
+      "repository": "riccardopinato/Android-Omni-Cleaner",
+      "source_head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "registry_state": "NOT_ASSOCIATED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-014",
+      "app": "Omni",
+      "cap_id": "CAP-0039",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Esportazione JPEG SAF con rimozione EXIF selezionata e controllo digest contenuto, senza modifica originale.",
+      "remaining_gate": "Test Android reale SAF/provider e copertura formati/metadata alternativi.",
+      "source_paths": [
+        "app/src/main/java/com/riccardopinato/omnicleaner/exif/FolderExifCleaner.kt",
+        "app/src/main/java/com/riccardopinato/omnicleaner/exif/JpegContentDigest.kt"
+      ],
+      "test_paths": [
+        "app/src/test/java/com/riccardopinato/omnicleaner/exif/JpegContentDigestTest.kt"
+      ],
+      "repository": "riccardopinato/Android-Omni-Cleaner",
+      "source_head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-015",
+      "app": "Omni",
+      "cap_id": "CAP-0040",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Gruppi foto simili tramite dHash 64-bit e finestra temporale con scanner MediaStore.",
+      "remaining_gate": "Nessuna precisione universale né autorizzazione automatica alla cancellazione; QA di falsi positivi su device.",
+      "source_paths": [
+        "app/src/main/java/com/riccardopinato/omnicleaner/gallery/GalleryProAnalysis.kt",
+        "app/src/main/java/com/riccardopinato/omnicleaner/gallery/GalleryProPhotoScanner.kt"
+      ],
+      "test_paths": [
+        "app/src/test/java/com/riccardopinato/omnicleaner/gallery/GalleryProAnalysisTest.kt"
+      ],
+      "repository": "riccardopinato/Android-Omni-Cleaner",
+      "source_head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-016",
+      "app": "Omni",
+      "cap_id": "CAP-0083",
+      "grade": "NOT_VERIFIED",
+      "existing_scope": "Non è stata prodotta prova puntuale dell'intera treemap interattiva di spazio, selezione e azioni sicure nel main esaminato.",
+      "remaining_gate": "Non dichiarare assente o pronta la feature sulla sola base di nomi file; audit UI/source specifico prima di proporre sviluppo.",
+      "source_paths": [],
+      "test_paths": [],
+      "repository": "riccardopinato/Android-Omni-Cleaner",
+      "source_head_sha": "697972517d63e5e47e6010007855fa2c189ebee8",
+      "registry_state": "PROPOSTA",
+      "action": "AUDIT_BEFORE_PROPOSAL"
+    },
+    {
+      "id": "A4-017",
+      "app": "Art",
+      "cap_id": "CAP-0042",
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Cataloghi museali + thumbnail offline in parte + pacchetti editoriali source-bound per 6 lingue in Art Drift.",
+      "remaining_gate": "Nuova associazione CAP non deliberata; diritti artwork/pack e nuove wave PR restano gate; non tutto il catalogo è disponibile offline.",
+      "source_paths": [
+        "lib/museums/museum_catalog.dart",
+        "lib/services/artwork_editorial_catalog.dart"
+      ],
+      "test_paths": [
+        "test/artwork_editorial_catalog_test.dart",
+        "test/fasttrack4_walters_editorial_runtime_test.dart"
+      ],
+      "unmapped_crosswalk": true,
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "source_head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "registry_state": "NOT_ASSOCIATED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-018",
+      "app": "Art",
+      "cap_id": null,
+      "grade": "SCOPED_CI",
+      "existing_scope": "Canvas infinito source-agnostic e Drift Core canonico con world deterministico, culling, zoom/pan e test.",
+      "remaining_gate": "Non clonare core in Gallery; upgrade pin e QA visiva/device sono separati.",
+      "source_paths": [
+        "packages/drift_core/lib/src/drift_canvas.dart"
+      ],
+      "test_paths": [
+        "packages/drift_core/test/drift_core_test.dart"
+      ],
+      "external_key": "ENG-0006",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "source_head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-019",
+      "app": "Art",
+      "cap_id": null,
+      "grade": "SCOPED_CI",
+      "existing_scope": "Doppelgänger già integrato come quiz/curiosità con coppie immagini incorporate offline e test UI.",
+      "remaining_gate": "Revisione qualità delle coppie, diritti e collaudo estetico; non riscrivere il gioco.",
+      "source_paths": [
+        "lib/screens/doppleganger.dart"
+      ],
+      "test_paths": [
+        "test/doppleganger_test.dart"
+      ],
+      "external_key": "ART-DOPPLEGANGER",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "source_head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-020",
+      "app": "Art",
+      "cap_id": null,
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Ricerca musei da Met/Cleveland con filtri diritti e allowlist dei media.",
+      "remaining_gate": "Acquisizione per nuovi musei e diritti delle immagini restano separati dal codice della ricerca.",
+      "source_paths": [
+        "lib/search/museum_search.dart"
+      ],
+      "test_paths": [
+        "test/international_museum_search_test.dart"
+      ],
+      "external_key": "ART-MUSEUM-SEARCH",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "source_head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-021",
+      "app": "Art",
+      "cap_id": null,
+      "grade": "UNMERGED_PR",
+      "existing_scope": "Pilota 100 opere / sei lingue nel ramo PR Art Drift #136, non attestato in main.",
+      "remaining_gate": "Non contare cataloghi o testi di questa PR come integrati finché non è mergiata e verificata.",
+      "source_paths": [],
+      "test_paths": [],
+      "external_key": "ART-PR136",
+      "pr_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "source_head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_COUNT_AS_MAIN"
+    },
+    {
+      "id": "A4-022",
+      "app": "Gallery",
+      "cap_id": null,
+      "grade": "SCOPED_CI",
+      "existing_scope": "GalleryDrift usa `drift_core` via git SHA esplicito e possiede un canvas locale per foto autorizzate.",
+      "remaining_gate": "Il pin 564396... è precedente ad ArtDrift main; nessuna prova E5 sulla versione Core più recente.",
+      "source_paths": [
+        "pubspec.yaml",
+        "lib/main.dart"
+      ],
+      "test_paths": [
+        "test/local_gallery_test.dart"
+      ],
+      "external_key": "ENG-0006-CONSUMER",
+      "dependency_pin": "564396436d7b6d185b1bcf219ff7d00735b2b91d",
+      "repository": "riccardopinato/GalleryDrift",
+      "source_head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-023",
+      "app": "Gallery",
+      "cap_id": null,
+      "grade": "SCOPED_CI",
+      "existing_scope": "AlbumPager bounded lazy con prefetched next page, gestione errore e ordine preservato >800 elementi.",
+      "remaining_gate": "Pura logica Dart testata; prestazioni/permessi su dispositivo fisico separati.",
+      "source_paths": [
+        "lib/services/album_pager.dart"
+      ],
+      "test_paths": [
+        "test/album_pager_test.dart"
+      ],
+      "external_key": "ENG-0016",
+      "repository": "riccardopinato/GalleryDrift",
+      "source_head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-024",
+      "app": "Gallery",
+      "cap_id": null,
+      "grade": "SCOPED_CI",
+      "existing_scope": "Cartelle selezionate esplicitamente, preferiti e lingua salvati in preferenze locali.",
+      "remaining_gate": "Privacy/permessi reali su diversi telefoni non coperti dal test fake prefs.",
+      "source_paths": [
+        "lib/services/local_gallery.dart",
+        "lib/screens/album_settings.dart"
+      ],
+      "test_paths": [
+        "test/local_gallery_test.dart"
+      ],
+      "external_key": "GALLERY-ALBUM-SELECT",
+      "repository": "riccardopinato/GalleryDrift",
+      "source_head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    },
+    {
+      "id": "A4-025",
+      "app": "Gallery",
+      "cap_id": null,
+      "grade": "PARTIAL_CI",
+      "existing_scope": "Ricerca unificata tra nome foto, cartella e label ML Kit facoltative.",
+      "remaining_gate": "Non riconoscimento universale di persone/luoghi, non garantita copertura ML Kit su tutti i device.",
+      "source_paths": [
+        "lib/search/combined_search.dart",
+        "lib/search/visual_index.dart"
+      ],
+      "test_paths": [
+        "test/combined_search_test.dart"
+      ],
+      "external_key": "GALLERY-LOCAL-SEARCH",
+      "repository": "riccardopinato/GalleryDrift",
+      "source_head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-026",
+      "app": "Gallery",
+      "cap_id": null,
+      "grade": "UNMERGED_PR",
+      "existing_scope": "Cestino Android evoluto e riconoscimento automatico del ramo Gallery #12, non merger sul main.",
+      "remaining_gate": "Non presentare gli affinamenti PR #12 come presenti nella versione corrente.",
+      "source_paths": [],
+      "test_paths": [],
+      "external_key": "GALLERY-PR12",
+      "pr_url": "https://github.com/riccardopinato/GalleryDrift/pull/12",
+      "repository": "riccardopinato/GalleryDrift",
+      "source_head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+      "registry_state": "NOT_CATALOGUED",
+      "action": "DO_NOT_COUNT_AS_MAIN"
+    },
+    {
+      "id": "A4-027",
+      "app": "Notes",
+      "cap_id": "CAP-0032",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Ricerca mediante embedding locali hash/deterministici e indice sorgente, con test nel repo.",
+      "remaining_gate": "Non equivale a modello multilingue semantico, indice ANN o benchmark mobile; nessuna CI Flutter exact HEAD disponibile.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/semantic_embeddings.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/semantic_embeddings_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-028",
+      "app": "Notes",
+      "cap_id": "CAP-0093",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Conversione di righe markdown esplicite a una task canonica con sottopassi e validazione selezione.",
+      "remaining_gate": "Resta perimetro parziale rispetto a elaborazione di appunti liberi; test Flutter presenti ma non eseguiti su questo HEAD.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/note_to_checklist.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/note_to_checklist_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-029",
+      "app": "Notes",
+      "cap_id": "CAP-0096",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Grafo dei prerequisiti e scrittura tag dipendenza controllata su task canoniche, con blocco cicli.",
+      "remaining_gate": "Non è l'intero scheduler ricorrenze e gerarchie richiesto dalla CAP; Flutter CI corrente mancante.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_dependency_review.dart",
+        "flutter_app/lib/src/domain/project_dependency_actions.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_dependency_review_test.dart",
+        "flutter_app/test/project_dependency_actions_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-030",
+      "app": "Notes",
+      "cap_id": "CAP-0098",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "KnowledgeGraph: nodi note/task/project/study/pdf e relazioni, con proiezione scoped e filtri.",
+      "remaining_gate": "Non è completo editor di mind-map bidirezionale con salvataggio/undo; Flutter CI corrente mancante.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/knowledge_graph.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/knowledge_graph_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-031",
+      "app": "Notes",
+      "cap_id": "CAP-0103",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Diagnostica blocker/cicli e aggiornamento dipendenze esplicito, usando note/tag canoniche e revisioni.",
+      "remaining_gate": "Matrice completa lifecycle/UI/performance/hardware della CAP non dimostrata; CI Flutter corrente mancante.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_dependency_actions.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_dependency_actions_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-032",
+      "app": "Notes",
+      "cap_id": "CAP-0106",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Workload locale read-only bounded su attività autorizzate, con durata sconosciuta segnalata.",
+      "remaining_gate": "Non heatmap completa di riunioni da provider esterni; CI Flutter corrente mancante.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_workload_guard.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_workload_guard_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-033",
+      "app": "Notes",
+      "cap_id": "CAP-0112",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Q/A già scritte in note trasformate in bozze di ripasso con riferimenti sorgente.",
+      "remaining_gate": "Nessun PDF OCR certificato né spaced repetition avanzata per questo modulo; Flutter CI corrente mancante.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/guided_study.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/guided_study_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-034",
+      "app": "Notes",
+      "cap_id": "CAP-0116",
+      "grade": "PARTIAL_SOURCE",
+      "existing_scope": "Suggerimento doppioni testuali MinHash/LSH/lessicale locale read-only su note autorizzate.",
+      "remaining_gate": "Non merge reversibile né eliminazione; la UI salva solo tramite editor canonico. Flutter CI non osservata.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/note_duplicate_review.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/note_duplicate_review_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "SOURCE_REPORTED",
+      "action": "EXTEND_EXISTING_ONLY"
+    },
+    {
+      "id": "A4-035",
+      "app": "Notes",
+      "cap_id": "CAP-0185",
+      "grade": "SCOPED_SOURCE",
+      "existing_scope": "Motore di automazioni tipizzate trigger→azione con rule store, controller, UI, test idempotenza e cancellazione.",
+      "remaining_gate": "Cap catalogata PROPOSTA: non ricreare il motore; verifichiare wiring runtime/permessi e CI Flutter esatta prima di promozione.",
+      "source_paths": [
+        "flutter_app/lib/src/domain/workflow_automation.dart",
+        "flutter_app/lib/src/state/workflow_automation_controller.dart",
+        "flutter_app/lib/src/screens/workflow_automation_screen.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/workflow_automation_test.dart"
+      ],
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "registry_state": "PROPOSTA",
+      "action": "DO_NOT_REIMPLEMENT_SCOPE"
+    }
+  ]
+}
