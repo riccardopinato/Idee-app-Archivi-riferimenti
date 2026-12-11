@@ -49,3 +49,9 @@ Riferimenti: [constructor e fallback del Core](https://github.com/riccardopinato
 - **Non modificati** Core, sorgenti delle app, PR #136/#12, permessi, dataset pubblicati, APK o Golden. Merge di questo audit non autorizza il merge delle PR applicative.
 
 **Passo di chiusura A6:** CI exact-head di questo registro PASS, review della PR audit e solo allora merge; in seguito pianificare rebase separati delle due PR e upgrade Core consumer con test fisici.
+
+### Compatibilità validatori storici
+
+Il ledger A4 del 10/12 conserva i suoi SHA originali e non è riscritto. Siccome `SOURCE_INVENTORY.head_sha` viene aggiornato agli HEAD A6, `scripts/a4_scoped_audit.py` accetta il nuovo stato **solo** quando `a6_review.previous_inventory_sha` coincide con l'A4 originale e il nuovo HEAD/CI coincide esattamente con il ledger A6. Un HEAD modificato arbitrariamente continua a fallire. [Regression](../tests/capability_a4_test.py) e [test A6](../tests/capability_a6_test.py) vengono eseguiti in CI.
+
+La [PR di compatibilità GalleryDrift #30](https://github.com/riccardopinato/GalleryDrift/pull/30) è **Draft e non mergiata**, modifica soltanto il pin Git del Core e la provenienza. Il suo CI exact-head, quando disponibile, deve essere distinto dalla prova fisica di gestures/memoria.
