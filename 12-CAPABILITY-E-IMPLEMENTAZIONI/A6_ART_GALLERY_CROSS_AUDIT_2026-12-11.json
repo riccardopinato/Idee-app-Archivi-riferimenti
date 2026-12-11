@@ -34,8 +34,8 @@
       "packages/drift_core/lib/src/world_layout.dart",
       "packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
     ],
-    "source_compatibility": "LIKELY_COMPATIBLE_OPTIONAL_API_CONSUMER_CI_PENDING",
-    "reason": "Art's AspectMasonryWorld is opt-in via itemAspects; Gallery main constructs DriftCanvas without itemAspects. Exact source-tree differences verified, but new consumer CI, gesture and memory device tests NOT performed.",
+    "source_compatibility": "SOURCE_AND_ANDROID_CONSUMER_CI_COMPATIBLE_DEVICE_PENDING",
+    "reason": "Art's AspectMasonryWorld is opt-in via itemAspects; Gallery main instantiates DriftCanvas without it. Immutable Core tree and Gallery candidate #30 exact-head CI PASS at 76e851a9, including pub get/analyze/test/ARM64 APK. Physical pan/zoom/camera/large-album acceptance NOT performed. Gallery main still pins older Core.",
     "upgrade_allowed_without_consumer_ci": false,
     "candidate_pr": {
       "repository": "riccardopinato/GalleryDrift",
@@ -45,8 +45,18 @@
       "new_pin": "39104da720c3a692d39d59e5be285cb3f3ac429f",
       "state": "DRAFT_DO_NOT_MERGE",
       "scope": "PUBSPEC_PIN_AND_PROVENANCE_ONLY",
-      "consumer_ci": "PENDING",
-      "physical_qa": "NOT_VERIFIED"
+      "consumer_ci": "PASS",
+      "physical_qa": "NOT_VERIFIED",
+      "consumer_ci_url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539",
+      "ci_success_steps": [
+        "Flutter pub get pinned Core",
+        "Flutter analyze",
+        "Flutter tests",
+        "Android ARM64 APK",
+        "ARM64 ABI/size verification",
+        "Internal APK signing certificate verification",
+        "DEX source-only inspection"
+      ]
     }
   },
   "pull_requests": [
@@ -369,5 +379,96 @@
     "Do not merge unrebased consumer PRs or silently copy canonical Drift Core.",
     "No CAP-0042 product admission without consumer roadmap approval; it remains a research-level crosswalk only.",
     "Default source/CI evidence never implies device QA, image rights, release or privacy-policy publication."
-  ]
+  ],
+  "a61": {
+    "date": "2026-12-11",
+    "phase": "A6.1",
+    "audit_pr": 205,
+    "consumer_pr": {
+      "repository": "riccardopinato/GalleryDrift",
+      "number": 30,
+      "head": "76e851a9c62a1bd2c5fbb1aa84b17c08a918b300",
+      "run_id": 48774957539,
+      "ci": "PASS",
+      "mergeable": true,
+      "draft": true,
+      "merged": false,
+      "main_changed": false,
+      "decision": "KEEP_DRAFT_UNTIL_PHYSICAL_GESTURES_CAMERA_AND_5000_ITEMS_QA"
+    },
+    "source_prs": [
+      {
+        "repository": "riccardopinato/GalleryDrift",
+        "number": 12,
+        "head": "2504a1f7e5fc001e0dbce9de49e72834705454cf",
+        "draft": true,
+        "mergeable": false,
+        "merged": false,
+        "gates": [
+          {
+            "id": "GD12-01",
+            "severity": "BLOCKER",
+            "gate": "Resolve PR branch divergence and merge conflict against current Gallery main, inspect native build patch and full diff"
+          },
+          {
+            "id": "GD12-02",
+            "severity": "BLOCKER",
+            "gate": "Run new exact-head Android analyze/test/ARM64 after rebasing (old PASS not sufficient)"
+          },
+          {
+            "id": "GD12-03",
+            "severity": "BLOCKER",
+            "gate": "Physical Android MediaStore trash: approve/deny, restore, irreversible deletion, partial permissions, OEM/SD card, selection limits"
+          },
+          {
+            "id": "GD12-04",
+            "severity": "BLOCKER",
+            "gate": "Physical 5,060+ media indexing and background/reboot scheduling, battery/thermal, search accuracy precision/recall"
+          },
+          {
+            "id": "GD12-05",
+            "severity": "PRODUCT_DECISION",
+            "gate": "Automatic indexing defaults ON (`getBool(enabledKey)!=false`) on selected albums. Decide user-facing opt-in, transparency and cancel/retry before enabling in release"
+          }
+        ]
+      },
+      {
+        "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+        "number": 136,
+        "head": "401569956bbe18817e6c93c0a26979b2913c19e5",
+        "draft": true,
+        "mergeable": true,
+        "merged": false,
+        "gates": [
+          {
+            "id": "AD136-01",
+            "severity": "BLOCKER",
+            "gate": "Refresh branch against current Art main, preserve source-only adapter and check change isolation (older snapshot 7 ahead / 6 behind)"
+          },
+          {
+            "id": "AD136-02",
+            "severity": "BLOCKER",
+            "gate": "Re-run exact-head editorial delta + Android CI after branch refresh and reconcile pinned Factory engine dependency"
+          },
+          {
+            "id": "AD136-03",
+            "severity": "PRODUCT_DECISION",
+            "gate": "Pilot only verifies 100 existing Walters records / 600 locale slots and nonpublishing hashes; separate approval for use in production"
+          },
+          {
+            "id": "AD136-04",
+            "severity": "RELEASE_GATE",
+            "gate": "Review original facts, six locale texts, museum rights/image licensing and source provenance before any publishing; CI is not evidence of rights"
+          }
+        ]
+      }
+    ],
+    "merged_audit_scope": "A6 ledger/catalog only, no app repo merges or product state promotions",
+    "unchanged_counts": {
+      "caps": 199,
+      "app_cap_associations": 441
+    },
+    "device": "NOT_VERIFIED",
+    "release": "NOT_VERIFIED"
+  }
 }
