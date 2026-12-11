@@ -1,3 +1,9 @@
+## 2026-12-10 — A4: audit source effettivo anti-duplicazione su cinque app
+- [Matrice A4 per 35 scope](../12-CAPABILITY-E-IMPLEMENTAZIONI/A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md) con source commit esatti e test associati, 32 prove di codice/test presente, 2 PR-only e 1 funzione ancora da verificare. Nei tre prodotti già associati al registro sono **207 CAP/app**, di cui 24 con approfondimento A4 e 183 da verificare puntualmente.
+- Rilevata **Omni CAP-0147 Home già in codice** senza associazione CAP (crosswalk da deliberare), Anna CAP-0014/0113 stesso writer, Notes CAP-0185 workflow già in sorgente ma catalogata PROPOSTA; Art e Gallery hanno zero associazioni CAP proprie, con motori/source già esistenti.
+- Notes-Ecosistema HEAD aggiornato all'osservazione reale `e14627db...`; **nessuna** Flutter CI exact-head dichiarata (il run Store paperwork non la sostituisce).
+- Aggiunti validatore e test fail-closed sull'evidence ledger, senza mutare `REGISTRO_CAPABILITY.json`, gli stati di prodotto, il codice delle app, le Golden o la release.
+
 ## 2026-11-27 — Spec Kit: ammissione OSS E1 e deduplicazione App Factory
 - Registrato [`github/spec-kit` v1.4.5 MIT](../12-CAPABILITY-E-IMPLEMENTAZIONI/OSS_GITHUB_SPEC_KIT_ADMISSION_2026-11-27.md) con commit release e main distinti, Factory baseline SHA e matrice strutturata di 20 aree REUSE/NEW/DUPLICATE.
 - Riletti overlap con Master v27, Golden Index v31, Agent Core, AppLab e 199 capability esistenti. Solo ricerca: **nessun CAP, Golden, codice app o roadmap modificato**, test Factory runtime non attestati.

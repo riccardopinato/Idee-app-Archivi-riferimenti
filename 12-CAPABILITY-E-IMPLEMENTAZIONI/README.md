@@ -1,5 +1,21 @@
 # Catalogo centrale capability — App Factory
 
+## 10/12/2026 — Wave A4: prove sorgente effettive su cinque app
+
+[**Audit per scope su Anna, Omni Cleaner, Art Drift, GalleryDrift, Notes**](A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md) · [Ledger JSON con prove e test](A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json). I 35 finding non implicano completamento delle 207 associazioni canoniche; nuovo controllo anti-duplicazione produce una coda conservativa senza modificare gli stati. [PR A4](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/201).
+
+## 10/12/2026 — Wave A3: dodici record PARZIALE nel registro unico
+
+[**Ammissione dei 12 completamenti parziali documentati**](CAPABILITY_PARTIAL_SCOPE_A3_2026-12-10.md): la dimensione `app_scope_completion` è ora presente nelle CAP interessate, con `evidence_source_sha` e perimetro. Stati implementativi, 199 CAP, 441 associazioni e 56 `DA_VALUTARE` precedenti rimangono invariati. [PR A3](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/200).
+
+## 10/12/2026 — Wave A2: riconciliazione a tre assi e gate CI
+
+[**Audit funzionale CAP/app e casi CAP-0102/0014**](CAPABILITY_RECONCILIATION_A2_2026-12-10.md). Nuovo generatore solo report deriva evidence tecnica, decisione prodotto e completamento reale dalle 199 CAP / 441 associazioni senza inventare promozioni. Il catalogo canonico rimane unico; [PR A2](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/199) include test CI sullo scope.
+
+## 10/12/2026 — Wave A1: inventario GitHub 44 HEAD verificati (non certificazione CAP)
+
+[**Riconciliazione A1 e gate A2/A3**](CAPABILITY_SYNC_WAVE1_2026-12-10.md): 44 repository accessibili con HEAD verificato, 15 nuovi nell'inventario e 29 HEAD cambiati rispetto alla fotografia dell'08/11; 2 vecchie voci conservate come non accessibili. `SOURCE_INVENTORY.json` contiene 46 voci storiche/correnti. **199 CAP, 441 associazioni e stati tecnici invariati**; HEAD non prova implementazione/CI/device. [PR #198](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/198).
+
 ## 27/11/2026 — Spec Kit: admission E1 e dedup trasversale (solo ricerca)
 
 [**Audit di ammissione GitHub Spec Kit con matrice 20 componenti**](OSS_GITHUB_SPEC_KIT_ADMISSION_2026-11-27.md) · [JSON strutturato](OSS_GITHUB_SPEC_KIT_ADMISSION_2026-11-27.json). Release stabile v1.4.5 MIT, SHAs pin, decisioni REUSE/NEW/DUPLICATE vs Core/Golden/AppLab/Agent Core. **Nessun CAP-NNNN nuovo, nessuna Golden promossa e nessuna app modificata.**
