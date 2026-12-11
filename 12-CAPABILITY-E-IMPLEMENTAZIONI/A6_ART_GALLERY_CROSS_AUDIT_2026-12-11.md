@@ -55,3 +55,22 @@ Riferimenti: [constructor e fallback del Core](https://github.com/riccardopinato
 Il ledger A4 del 10/12 conserva i suoi SHA originali e non è riscritto. Siccome `SOURCE_INVENTORY.head_sha` viene aggiornato agli HEAD A6, `scripts/a4_scoped_audit.py` accetta il nuovo stato **solo** quando `a6_review.previous_inventory_sha` coincide con l'A4 originale e il nuovo HEAD/CI coincide esattamente con il ledger A6. Un HEAD modificato arbitrariamente continua a fallire. [Regression](../tests/capability_a4_test.py) e [test A6](../tests/capability_a6_test.py) vengono eseguiti in CI.
 
 La [PR di compatibilità GalleryDrift #30](https://github.com/riccardopinato/GalleryDrift/pull/30) è **Draft e non mergiata**, modifica soltanto il pin Git del Core e la provenienza. Il suo CI exact-head, quando disponibile, deve essere distinto dalla prova fisica di gestures/memoria.
+
+## A6.1 — Accettazione cross-PR (11/12/2026, verifica dopo A6)
+
+**[GalleryDrift #30](https://github.com/riccardopinato/GalleryDrift/pull/30)**: **CI exact-head PASS** [run 48774957539](https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539) sul commit `76e851a9c62a1bd2c5fbb1aa84b17c08a918b300`. PASS verificati: dipendenze Git Core `39104da...`, analyze, test Flutter, build APK ARM64, controllo ABI/dimensioni, firma interna e ispezione DEX source-only. **Nessun merge; Gallery main rimane su `564396...`**. La compatibilità di compilazione/test consumer ora è verificata; **camera persistita, pan/zoom, culling, memoria e grandi album devono essere collaudati fisicamente** prima di promuovere il pin. La PR resta Draft.
+
+**[GalleryDrift #12](https://github.com/riccardopinato/GalleryDrift/pull/12)**: Draft, `mergeable=false`, non in main. Gate prima del merge:
+1. Risolvere divergenze/conflitti col main attuale, ispezionare tutto il diff nativo.
+2. Nuova CI analyze/test/APK exact-head **dopo** la riconciliazione.
+3. Collaudo fisico del cestino MediaStore: consenso sì/no, ripristino, cancellazione definitiva, accesso limitato, SD/OEM, limite selezione.
+4. Su almeno **5.060 media**, misurare scansione completa, indicizzazione background/reboot, limiti batteria/termica, precision e recall della ricerca.
+5. Decisione privacy/prodotto: `BackgroundIndexer.enabled() => getBool(enabledKey) != false` rende l'indicizzazione **abilitata di default** per gli album selezionati. Chiarire consenso, controllo esplicito, avvisi e comportamento prima di una release.
+
+**[Art Drift #136](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136)**: Draft, attualmente `mergeable=true` ma indietro di sei commit rispetto al main nello snapshot di confronto. Gate:
+1. Riconciliare la branch con main e riverificare il diff **solo adapter, test, workflow**.
+2. Nuove CI editorial-delta e Android exact-head sul ramo aggiornato, inclusa dipendenza Factory pinnata.
+3. Tenere il risultato come **pilota source-only non pubblicante**: 100 record Walters già presenti e 600 slot di lingua, senza certificazione diritti, nuovi musei o incremento runtime.
+4. Prima di eventuale pubblicazione: revisione fonti e traduzioni, diritti immagini individuali, approvazione editoriale e QA prodotto.
+
+**Merge gate A6.1:** la PR catalogo #205 può essere unita con check exact-head verdi e review non bloccanti. Questo merge non approva #12/#136/#30, non aggiorna il Core in Gallery main e **non cambia 199 CAP / 441 associazioni**. [Ledger dei blocchi per PR](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json).
