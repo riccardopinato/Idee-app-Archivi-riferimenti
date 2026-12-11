@@ -104,11 +104,11 @@
         "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/fasttrack4_walters_editorial_runtime_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-018",
@@ -134,11 +134,11 @@
         "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-019",
@@ -162,11 +162,11 @@
         "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/doppleganger_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-020",
@@ -188,11 +188,11 @@
         "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/international_museum_search_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-021",
@@ -206,11 +206,11 @@
       "source_urls": [],
       "test_urls": [],
       "pr_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136",
-      "main_code_certified": false,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": false
     },
     {
       "id": "A4-022",
@@ -238,11 +238,11 @@
         "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/scripts/tests/test_sync_drift_core.py"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-023",
@@ -264,11 +264,11 @@
         "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/album_pager_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-024",
@@ -292,11 +292,11 @@
         "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/local_gallery_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-025",
@@ -320,11 +320,11 @@
         "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/combined_search_test.dart"
       ],
       "pr_url": null,
-      "main_code_certified": true,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": true
     },
     {
       "id": "A4-026",
@@ -338,11 +338,11 @@
       "source_urls": [],
       "test_urls": [],
       "pr_url": "https://github.com/riccardopinato/GalleryDrift/pull/12",
-      "main_code_certified": false,
       "full_capability_certified": false,
       "device_verified": false,
       "release_verified": false,
-      "product_admission": false
+      "product_admission": false,
+      "scoped_source_present_on_main": false
     }
   ],
   "counts": {
