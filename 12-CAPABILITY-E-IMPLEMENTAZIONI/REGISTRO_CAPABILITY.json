@@ -600,6 +600,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/calendar_locale.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -763,6 +776,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/planner_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -3874,6 +3900,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/properties.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -7693,6 +7732,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/daily_rituals.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -8154,6 +8206,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/platform/quick_sync_bridge.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -9937,6 +10002,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -10583,6 +10661,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -10741,6 +10832,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/pubspec.yaml"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -14264,6 +14368,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/data_safety_domain.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15056,6 +15173,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/document_delta.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15191,6 +15321,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/platform/pdf_toolbox_bridge.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15328,6 +15471,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/pdf_workspace_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15542,6 +15698,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/smart_capture_sheet.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15649,6 +15818,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/knowledge_tools.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15773,6 +15955,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15897,6 +16092,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/structured_intelligence.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16215,6 +16423,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/smart_capture_sheet.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16377,6 +16598,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16862,6 +17096,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16986,6 +17233,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -17102,6 +17362,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -17226,6 +17499,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -17350,6 +17636,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -19232,6 +19531,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/contextual_work_insights.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -20316,6 +20628,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/knowledge_graph.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22000,6 +22325,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/workflow_automation.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22289,6 +22627,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/sync.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22395,6 +22746,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/blocks.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22729,6 +23093,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -23343,6 +23720,25 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/organization_domain.dart"
+          },
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/planner.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -23448,6 +23844,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -23566,6 +23975,19 @@
           }
         ],
         "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/android_overrides/MainActivity.kt"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     }
   ],
