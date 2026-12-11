@@ -1,3 +1,8 @@
+## 2026-12-11 — A6.2, riallineamento dei rami Art Drift #136 e GalleryDrift #12
+- [Ledger aggiornato A6.2](../12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json) e [dossier](../12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md): Art #136 a `081383362...` (solo 3 file editorial-only), Gallery #12 a `2152624cc...` (27 file con quattro conflitti risolti), entrambi 0 commit indietro e Draft.
+- Gallery mantiene prefetch paginato e bounded-image decode del main; il suo Core resta sul pin `564396...`. La PR #30 per `39104da...` è separata e non unita. CI exact-head dopo riconciliazione tracciate per nome/run; esiti e aggiornamenti nel ledger senza claim device/Play.
+- `REGISTRO_CAPABILITY.json` e app main **invariati**, zero feature merge. Test CI contro falsi stati, rami non aggiornati o conteggi CAP errati.
+
 ## 2026-12-11 — A6, cross-audit Art Drift / GalleryDrift e Core pin isolato
 - [Report A6](../12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md) e [10 finding machine-readable](../12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json): main Art `55e847a9...` (Android exact-head PASS) e Gallery `a55e315a...` (Android exact-head PASS), con scope sorgente/test e limite E5.
 - Git tree Core consumer `fdadea8...` vs nuova sorgente Art `afc6fb...` (immutata da `39104da...`): nuovo masonry opt-in, fallback legacy per Gallery; [PR candidata Gallery #30](https://github.com/riccardopinato/GalleryDrift/pull/30) limita la modifica al pin e provenienza, [CI Android sul nuovo pin PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539), resta Draft e attende QA dispositivo, nessun merge.
