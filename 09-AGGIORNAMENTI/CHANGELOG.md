@@ -1,3 +1,9 @@
+## 2026-12-11 — A4.2: 51 proposte duplicate/adiacenti riconciliate, Flutter Notes testato
+- [Matrice A4.2](../12-CAPABILITY-E-IMPLEMENTAZIONI/A42_CAPABILITY_PROPOSAL_RECONCILIATION_2026-12-11.md) e [evidenza JSON](../12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json) su 40 proposte Notes e 11 Anna ancora NON esaminate in A4: 8 nuclei implementati, 24 implementazioni parziali, 19 analogie insufficienti a certificare la capability.
+- Il workflow temporaneo [Notes #112](https://github.com/riccardopinato/Notes-Ecosistema/pull/112) ha eseguito checkout PINNED `main@e14627db...` con [run 48748263612 SUCCESS](https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612), Flutter `3.47.9`, analyze e intera suite test. PR chiusa senza merge. Nessun SDK/model/Play/device dichiarato.
+- A4+A4.2 verificano **75 su 207** associazioni CAP/app di Anna/Omni/Notes; **132** rimangono da esaminare, non 132 funzioni da creare. Le 199 CAP/441 associazioni canoniche, il Product Bible e il codice app rimangono invariati.
+- Aggiunta CI per validare i 51 record e impedire false promozioni o doppie feature; un overlay consultivo non sostituisce le viste generate.
+
 ## 2026-12-10 — A4: audit source effettivo anti-duplicazione su cinque app
 - [Matrice A4 per 35 scope](../12-CAPABILITY-E-IMPLEMENTAZIONI/A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md) con source commit esatti e test associati, 32 prove di codice/test presente, 2 PR-only e 1 funzione ancora da verificare. Nei tre prodotti già associati al registro sono **207 CAP/app**, di cui 24 con approfondimento A4 e 183 da verificare puntualmente.
 - Rilevata **Omni CAP-0147 Home già in codice** senza associazione CAP (crosswalk da deliberare), Anna CAP-0014/0113 stesso writer, Notes CAP-0185 workflow già in sorgente ma catalogata PROPOSTA; Art e Gallery hanno zero associazioni CAP proprie, con motori/source già esistenti.

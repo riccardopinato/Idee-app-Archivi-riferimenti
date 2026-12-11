@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "scope": "44 accessible owner repositories: 44 authenticated default-branch HEAD SHA checked on 2026-12-10; preserves 2 historical aliases/repositories not accessible in owner listing (app-fotografia, In-Cucina-con-gli-Anime), with stale HEAD explicitly marked; 46 total records. HEAD-only inventory is not source feature audit, CI/device/release evidence, canonical product decision or donor certification. App Factory Core main pinned @24971bfc4913d4d9be399c138185fb089e30c970. Archive self HEAD recorded pre-PR.",
   "repositories": [
     {
@@ -53,6 +53,12 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      },
+      "a42_scopes": {
+        "audit_date": "2026-12-11",
+        "new_proposals_triaged": 11,
+        "source_ledger": "12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json",
+        "no_auto_promotions": true
       }
     },
     {
@@ -416,7 +422,7 @@
       },
       "previous_head_sha": "ed5cada6bc0f04e68c3ababd0c1be84b9e271920",
       "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
-      "current_check_level": "SCOPED_SOURCE_TEST_PRESENT_NO_EXACT_HEAD_FLUTTER_CI",
+      "current_check_level": "A42_SOURCE_AND_TEST_PINNED_FLUTTER_ANALYZE_FULL_SUITE_SUCCESS_NO_DEVICE",
       "access_status": "ACCESSIBLE_2026-12-10",
       "a4_review": {
         "audit_date": "2026-12-10",
@@ -426,6 +432,25 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "NOT_EXACT_HEAD_FLUTTER_CI"
+      },
+      "a42_ci": {
+        "verified_at": "2026-12-11",
+        "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+        "workflow_head_sha": "7d81da2e5d9a25e810b640abbf25f5bdd0a85bf7",
+        "run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+        "full_analyze": "SUCCESS",
+        "flutter_full_test_suite": "SUCCESS",
+        "pubspec_lock_validated": true,
+        "source_pin_asserted": true,
+        "qa_pr_closed_unmerged": true,
+        "source_only": true,
+        "device_and_store_not_verified": true
+      },
+      "a42_scopes": {
+        "audit_date": "2026-12-11",
+        "new_proposals_triaged": 40,
+        "source_ledger": "12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json",
+        "no_auto_promotions": true
       }
     },
     {
