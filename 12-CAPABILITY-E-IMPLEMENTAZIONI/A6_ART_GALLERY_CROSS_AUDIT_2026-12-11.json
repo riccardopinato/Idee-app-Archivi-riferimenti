@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "phase": "A6",
+  "authority": "PINNED_MAIN_SOURCE_SELECTED_TESTS_EXACT_HEAD_CI_AND_UNMERGED_PR_DIFFS",
+  "factory_baseline": "0e05783c15be1537b01661ffe9474075190777fc",
+  "scope": "10 original A4 findings / Art Drift and GalleryDrift",
+  "main": {
+    "art": {
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "files": 5750,
+      "tree_truncated": false,
+      "ci_run": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48773701226",
+      "ci_last_observed": "PASS"
+    },
+    "gallery": {
+      "repository": "riccardopinato/GalleryDrift",
+      "sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "files": 54,
+      "tree_truncated": false,
+      "ci_run": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48762701358",
+      "ci_last_observed": "PASS"
+    }
+  },
+  "core": {
+    "consumer_pin": "564396436d7b6d185b1bcf219ff7d00735b2b91d",
+    "consumer_core_tree": "fdadea8e41e20fd60e42112ca9ef2a6ff1561f2d",
+    "latest_core_commit": "39104da720c3a692d39d59e5be285cb3f3ac429f",
+    "latest_core_tree": "afc6fb44cef134f2cd82bc7a72fa200cbad48c55",
+    "art_main_core_tree": "afc6fb44cef134f2cd82bc7a72fa200cbad48c55",
+    "changed_paths": [
+      "packages/drift_core/lib/src/drift_canvas.dart",
+      "packages/drift_core/lib/src/world_layout.dart",
+      "packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
+    ],
+    "source_compatibility": "SOURCE_AND_ANDROID_CONSUMER_CI_COMPATIBLE_DEVICE_PENDING",
+    "reason": "Art's AspectMasonryWorld is opt-in via itemAspects; Gallery main instantiates DriftCanvas without it. Immutable Core tree and Gallery candidate #30 exact-head CI PASS at 76e851a9, including pub get/analyze/test/ARM64 APK. Physical pan/zoom/camera/large-album acceptance NOT performed. Gallery main still pins older Core.",
+    "upgrade_allowed_without_consumer_ci": false,
+    "candidate_pr": {
+      "repository": "riccardopinato/GalleryDrift",
+      "number": 30,
+      "url": "https://github.com/riccardopinato/GalleryDrift/pull/30",
+      "head": "76e851a9c62a1bd2c5fbb1aa84b17c08a918b300",
+      "new_pin": "39104da720c3a692d39d59e5be285cb3f3ac429f",
+      "state": "DRAFT_DO_NOT_MERGE",
+      "scope": "PUBSPEC_PIN_AND_PROVENANCE_ONLY",
+      "consumer_ci": "PASS",
+      "physical_qa": "NOT_VERIFIED",
+      "consumer_ci_url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539",
+      "ci_success_steps": [
+        "Flutter pub get pinned Core",
+        "Flutter analyze",
+        "Flutter tests",
+        "Android ARM64 APK",
+        "ARM64 ABI/size verification",
+        "Internal APK signing certificate verification",
+        "DEX source-only inspection"
+      ]
+    }
+  },
+  "pull_requests": [
+    {
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "number": 136,
+      "head": "401569956bbe18817e6c93c0a26979b2913c19e5",
+      "state": "OPEN_DRAFT",
+      "mergeable": false,
+      "ahead_of_main": 7,
+      "behind_main": 6,
+      "changed_files": 3,
+      "ci_android": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/46654305928",
+      "ci_source": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/46654306086",
+      "ci_head": "PASS",
+      "effect": "ART_ONLY_EDITORIAL_DELTA_SOURCE_NO_RUNTIME_ASSET_CHANGES",
+      "gates": [
+        "Rebase onto actual main and review conflicts/diff",
+        "Exact-head CI after rebase",
+        "Human editorial evidence and independent image rights if ever publishing"
+      ]
+    },
+    {
+      "repository": "riccardopinato/GalleryDrift",
+      "number": 12,
+      "head": "2504a1f7e5fc001e0dbce9de49e72834705454cf",
+      "state": "OPEN_DRAFT",
+      "mergeable": false,
+      "ahead_of_main": 16,
+      "behind_main": 11,
+      "changed_files": 25,
+      "ci_android": "https://github.com/riccardopinato/GalleryDrift/actions/runs/45016988163",
+      "ci_head": "PASS",
+      "effect": "UNMERGED_NATIVE_TRASH_AND_AUTO_ML_INDEX_PLUS_ALBUM_CHANGES",
+      "gates": [
+        "Rebase onto actual main and diff/conflict review",
+        "Exact-head Android CI after rebase",
+        "Physical Android MediaStore deletion/restore/denial and limited access QA",
+        "Measure 5060+ photos background index, precision/recall, battery and restore",
+        "Check default auto-index privacy expectation; enabledKey getBool != false is default-on"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "A4-017",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "main_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "cap_id": "CAP-0042",
+      "grade": "PARTIAL_SOURCE",
+      "scope": "Museum catalog and six-locale editorial runtime catalog exist in Art main; package scope only. Human source/image rights and broad offline coverage not certified.",
+      "source_paths": [
+        "lib/museums/museum_catalog.dart",
+        "lib/services/artwork_editorial_catalog.dart"
+      ],
+      "test_paths": [
+        "test/artwork_editorial_catalog_test.dart",
+        "test/fasttrack4_walters_editorial_runtime_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/lib/museums/museum_catalog.dart",
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/lib/services/artwork_editorial_catalog.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/artwork_editorial_catalog_test.dart",
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/fasttrack4_walters_editorial_runtime_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-018",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "main_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "cap_id": null,
+      "grade": "SOURCE_PRESENT",
+      "scope": "Canonical DriftCanvas and deterministic world; latest optional AspectMasonryWorld is in Art main. Shared package not duplicated in Gallery.",
+      "source_paths": [
+        "packages/drift_core/lib/src/drift_canvas.dart",
+        "packages/drift_core/lib/src/world_layout.dart"
+      ],
+      "test_paths": [
+        "packages/drift_core/test/drift_core_test.dart",
+        "packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/packages/drift_core/lib/src/drift_canvas.dart",
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/packages/drift_core/lib/src/world_layout.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/packages/drift_core/test/drift_core_test.dart",
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-019",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "main_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "cap_id": null,
+      "grade": "SOURCE_PRESENT",
+      "scope": "Offline doppelganger quiz screen and UI test remain in Art main. Likeness quality/image provenance/device acceptance still separate.",
+      "source_paths": [
+        "lib/screens/doppleganger.dart",
+        "assets/doppleganger.json"
+      ],
+      "test_paths": [
+        "test/doppleganger_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/lib/screens/doppleganger.dart",
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/assets/doppleganger.json"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/doppleganger_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-020",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "main_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "cap_id": null,
+      "grade": "PARTIAL_SOURCE",
+      "scope": "User-invoked rights-filtered museum search exists, but rights/source coverage is not universal.",
+      "source_paths": [
+        "lib/search/museum_search.dart"
+      ],
+      "test_paths": [
+        "test/international_museum_search_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/lib/search/museum_search.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/blob/55e847a9fc2da8c65597e4bcc0003312f03875d4/test/international_museum_search_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-021",
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "main_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "cap_id": null,
+      "grade": "PR_ONLY_NOT_IN_MAIN",
+      "scope": "Art #136 adds only source-only 100-Walters editorial delta adapter, its tests and workflow. No artwork/rights publication; not a new 100 artwork runtime import.",
+      "source_paths": [],
+      "test_paths": [],
+      "source_urls": [],
+      "test_urls": [],
+      "pr_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136",
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": false
+    },
+    {
+      "id": "A4-022",
+      "repository": "riccardopinato/GalleryDrift",
+      "main_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "cap_id": null,
+      "grade": "SOURCE_PRESENT_CONSUMER_PIN_OLD",
+      "scope": "Gallery explicitly imports Git dependency drift_core@564396, no source copy; main UI calls DriftCanvas without itemAspects. New core optional masonry retains fallback at source level, but upgrade CI/device pending.",
+      "source_paths": [
+        "pubspec.yaml",
+        "lib/main.dart",
+        "docs/DRIFT_CORE_CONSUMER.md"
+      ],
+      "test_paths": [
+        "test/local_gallery_test.dart",
+        "scripts/tests/test_sync_drift_core.py"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/pubspec.yaml",
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/main.dart",
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/docs/DRIFT_CORE_CONSUMER.md"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/local_gallery_test.dart",
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/scripts/tests/test_sync_drift_core.py"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-023",
+      "repository": "riccardopinato/GalleryDrift",
+      "main_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "cap_id": null,
+      "grade": "SOURCE_PRESENT",
+      "scope": "AlbumPager bounded lazy detail paging and >800 preservation tested. Gallery canvas main remains constrained by selectedPhotos bootstrap; full-catalog PR-only.",
+      "source_paths": [
+        "lib/services/album_pager.dart"
+      ],
+      "test_paths": [
+        "test/album_pager_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/services/album_pager.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/album_pager_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-024",
+      "repository": "riccardopinato/GalleryDrift",
+      "main_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "cap_id": null,
+      "grade": "SOURCE_PRESENT",
+      "scope": "Explicit selected albums, local favorites and language preferences; Android scoped permissions and physical privacy remain separate.",
+      "source_paths": [
+        "lib/services/local_gallery.dart",
+        "lib/screens/album_settings.dart"
+      ],
+      "test_paths": [
+        "test/local_gallery_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/services/local_gallery.dart",
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/screens/album_settings.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/local_gallery_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-025",
+      "repository": "riccardopinato/GalleryDrift",
+      "main_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "cap_id": null,
+      "grade": "PARTIAL_SOURCE",
+      "scope": "Local filename/folder + optional ML Kit labels and tests; not open-vocabulary semantic search, not universal object identification.",
+      "source_paths": [
+        "lib/search/combined_search.dart",
+        "lib/search/visual_index.dart"
+      ],
+      "test_paths": [
+        "test/combined_search_test.dart"
+      ],
+      "source_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/search/combined_search.dart",
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/lib/search/visual_index.dart"
+      ],
+      "test_urls": [
+        "https://github.com/riccardopinato/GalleryDrift/blob/a55e315a45e266caeec100d505a8005a545171c9/test/combined_search_test.dart"
+      ],
+      "pr_url": null,
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": true
+    },
+    {
+      "id": "A4-026",
+      "repository": "riccardopinato/GalleryDrift",
+      "main_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "cap_id": null,
+      "grade": "PR_ONLY_NOT_IN_MAIN",
+      "scope": "Gallery #12 contains MediaStore system trash UI/native bridge, WorkManager label indexing, full catalog paging and QA tests. PR diverged; OS-consent/delete, limited-access, battery/restart and precision/recall device acceptance missing.",
+      "source_paths": [],
+      "test_paths": [],
+      "source_urls": [],
+      "test_urls": [],
+      "pr_url": "https://github.com/riccardopinato/GalleryDrift/pull/12",
+      "full_capability_certified": false,
+      "device_verified": false,
+      "release_verified": false,
+      "product_admission": false,
+      "scoped_source_present_on_main": false
+    }
+  ],
+  "counts": {
+    "findings": 10,
+    "art": 5,
+    "gallery": 5,
+    "cap_crosswalks": 1,
+    "new_cap_app_associations": 0,
+    "new_implementation_certifications": 0,
+    "unmerged_prs": 2
+  },
+  "guardrails": [
+    "Do not merge unrebased consumer PRs or silently copy canonical Drift Core.",
+    "No CAP-0042 product admission without consumer roadmap approval; it remains a research-level crosswalk only.",
+    "Default source/CI evidence never implies device QA, image rights, release or privacy-policy publication."
+  ],
+  "a61": {
+    "date": "2026-12-11",
+    "phase": "A6.1",
+    "audit_pr": 205,
+    "consumer_pr": {
+      "repository": "riccardopinato/GalleryDrift",
+      "number": 30,
+      "head": "76e851a9c62a1bd2c5fbb1aa84b17c08a918b300",
+      "run_id": 48774957539,
+      "ci": "PASS",
+      "mergeable": true,
+      "draft": true,
+      "merged": false,
+      "main_changed": false,
+      "decision": "KEEP_DRAFT_UNTIL_PHYSICAL_GESTURES_CAMERA_AND_5000_ITEMS_QA"
+    },
+    "source_prs": [
+      {
+        "repository": "riccardopinato/GalleryDrift",
+        "number": 12,
+        "head": "2504a1f7e5fc001e0dbce9de49e72834705454cf",
+        "draft": true,
+        "mergeable": false,
+        "merged": false,
+        "gates": [
+          {
+            "id": "GD12-01",
+            "severity": "BLOCKER",
+            "gate": "Resolve PR branch divergence and merge conflict against current Gallery main, inspect native build patch and full diff"
+          },
+          {
+            "id": "GD12-02",
+            "severity": "BLOCKER",
+            "gate": "Run new exact-head Android analyze/test/ARM64 after rebasing (old PASS not sufficient)"
+          },
+          {
+            "id": "GD12-03",
+            "severity": "BLOCKER",
+            "gate": "Physical Android MediaStore trash: approve/deny, restore, irreversible deletion, partial permissions, OEM/SD card, selection limits"
+          },
+          {
+            "id": "GD12-04",
+            "severity": "BLOCKER",
+            "gate": "Physical 5,060+ media indexing and background/reboot scheduling, battery/thermal, search accuracy precision/recall"
+          },
+          {
+            "id": "GD12-05",
+            "severity": "PRODUCT_DECISION",
+            "gate": "Automatic indexing defaults ON (`getBool(enabledKey)!=false`) on selected albums. Decide user-facing opt-in, transparency and cancel/retry before enabling in release"
+          }
+        ]
+      },
+      {
+        "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+        "number": 136,
+        "head": "401569956bbe18817e6c93c0a26979b2913c19e5",
+        "draft": true,
+        "mergeable": true,
+        "merged": false,
+        "gates": [
+          {
+            "id": "AD136-01",
+            "severity": "BLOCKER",
+            "gate": "Refresh branch against current Art main, preserve source-only adapter and check change isolation (older snapshot 7 ahead / 6 behind)"
+          },
+          {
+            "id": "AD136-02",
+            "severity": "BLOCKER",
+            "gate": "Re-run exact-head editorial delta + Android CI after branch refresh and reconcile pinned Factory engine dependency"
+          },
+          {
+            "id": "AD136-03",
+            "severity": "PRODUCT_DECISION",
+            "gate": "Pilot only verifies 100 existing Walters records / 600 locale slots and nonpublishing hashes; separate approval for use in production"
+          },
+          {
+            "id": "AD136-04",
+            "severity": "RELEASE_GATE",
+            "gate": "Review original facts, six locale texts, museum rights/image licensing and source provenance before any publishing; CI is not evidence of rights"
+          }
+        ]
+      }
+    ],
+    "merged_audit_scope": "A6 ledger/catalog only, no app repo merges or product state promotions",
+    "unchanged_counts": {
+      "caps": 199,
+      "app_cap_associations": 441
+    },
+    "device": "NOT_VERIFIED",
+    "release": "NOT_VERIFIED"
+  }
+}

@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 11/12/2026 — Wave A6: Art Drift ↔ GalleryDrift, Drift Core e PR separate
+
+[**Audit incrociato A6 su tutti i 10 scope**](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md) · [Ledger A6](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json). Verificati main Art `55e847a9...` e Gallery `a55e315a...` con CI exact-head PASS; Core Git pin Gallery `564396...` rispetto all'ultimo Core `39104da...`: opt-in masonry, fallback legacy; [CI Android esatta del consumer sul pin aggiornato PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539), QA fisica ancora aperta. [PR Art #136](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136) e [Gallery #12](https://github.com/riccardopinato/GalleryDrift/pull/12) restano Draft/non mergiate e indietro rispetto ai main; [Gallery #30](https://github.com/riccardopinato/GalleryDrift/pull/30) testa il solo pin Core senza merge. **199 CAP/441 associazioni invariati**, CAP-0042 solo crosswalk consultivo, nessuna nuova certificazione release/device.
+
 ## 11/12/2026 — Wave A5–A5.3: riconciliazione conservativa dei 33 casi
 
 [**Dossier A5 e confini Art Drift/GalleryDrift**](A5_EVIDENCE_RECONCILIATION_2026-12-11.md) · [A5.1: screening 33 casi](A51_DIRECT_PROOF_REVIEW_2026-12-11.json) · [A5.2: gate codice/UI/test/PR](A52_FEATURE_PROOF_GATES_2026-12-11.json) · [A5.3: decisioni a SHA](A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json). Inventariati gli alberi Git di Anna (652 file) e Notes (370 file), con lettura mirata di sorgenti e test. **33/33 coppie controllate**, **32 CAP distinte collegate nel JSON canonico**, **0 nuove certificazioni**: mancata prova non equivale ad assenza. Nessuno stato applicativo, gate di prodotto o release modificato. [PR #204](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/204).
