@@ -1,3 +1,9 @@
+## 2026-12-11 — A4.3, verifica di tutte le 132 associazioni residue su Anna/Notes
+- [Report completo a 132 righe](../12-CAPABILITY-E-IMPLEMENTAZIONI/A43_RECONCILIATION_132_2026-12-11.md) e due ledger JSON separati: 61 Anna, 71 Notes, 84 `PROPOSTA` e 48 stati storici analizzati contro i tree/commit/test main esatti.
+- Delle 132: **32 scoped code+CI**, **10 parziali**, **57 soltanto affini/non equivalenti**, **33 senza prova diretta nello screening** (NON assenti). Totale A4+A4.2+A4.3 **207/207** associazioni storiche Anna/Omni/Notes vagliate, senza alterare 199 CAP/441 associazioni canoniche.
+- Note di sicurezza: CRDT ≠ three-way merge, Android Calendar outbound ≠ CalDAV, Needle Flutter tests ≠ Android E4, attachment SHA ≠ cifratura. Non creare doppie implementazioni, non dichiarare release/device.
+- Nuovo validatore/test fail-closed con verifica di conteggi, duplicati, SHA, scopi, gap e invarianti, senza modifiche a app, Core Master/Golden o Store.
+
 ## 2026-12-11 — A4.2: 51 proposte duplicate/adiacenti riconciliate, Flutter Notes testato
 - [Matrice A4.2](../12-CAPABILITY-E-IMPLEMENTAZIONI/A42_CAPABILITY_PROPOSAL_RECONCILIATION_2026-12-11.md) e [evidenza JSON](../12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json) su 40 proposte Notes e 11 Anna ancora NON esaminate in A4: 8 nuclei implementati, 24 implementazioni parziali, 19 analogie insufficienti a certificare la capability.
 - Il workflow temporaneo [Notes #112](https://github.com/riccardopinato/Notes-Ecosistema/pull/112) ha eseguito checkout PINNED `main@e14627db...` con [run 48748263612 SUCCESS](https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612), Flutter `3.47.9`, analyze e intera suite test. PR chiusa senza merge. Nessun SDK/model/Play/device dichiarato.
