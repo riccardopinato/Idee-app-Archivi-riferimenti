@@ -34,9 +34,20 @@
       "packages/drift_core/lib/src/world_layout.dart",
       "packages/drift_core/test/fasttrack_source_aspect_world_test.dart"
     ],
-    "source_compatibility": "LIKELY_COMPATIBLE_OPTIONAL_API",
+    "source_compatibility": "LIKELY_COMPATIBLE_OPTIONAL_API_CONSUMER_CI_PENDING",
     "reason": "Art's AspectMasonryWorld is opt-in via itemAspects; Gallery main constructs DriftCanvas without itemAspects. Exact source-tree differences verified, but new consumer CI, gesture and memory device tests NOT performed.",
-    "upgrade_allowed_without_consumer_ci": false
+    "upgrade_allowed_without_consumer_ci": false,
+    "candidate_pr": {
+      "repository": "riccardopinato/GalleryDrift",
+      "number": 30,
+      "url": "https://github.com/riccardopinato/GalleryDrift/pull/30",
+      "head": "76e851a9c62a1bd2c5fbb1aa84b17c08a918b300",
+      "new_pin": "39104da720c3a692d39d59e5be285cb3f3ac429f",
+      "state": "DRAFT_DO_NOT_MERGE",
+      "scope": "PUBSPEC_PIN_AND_PROVENANCE_ONLY",
+      "consumer_ci": "PENDING",
+      "physical_qa": "NOT_VERIFIED"
+    }
   },
   "pull_requests": [
     {
