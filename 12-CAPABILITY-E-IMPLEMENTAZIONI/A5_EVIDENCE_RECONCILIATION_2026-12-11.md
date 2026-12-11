@@ -84,7 +84,7 @@ Entrambe erano già presenti in A4 con scope fonte/test su SHA immutabili. **Non
 
 ## A5.1 — Riesame puntuale delle 33 code di evidenza (11/12/2026)
 
-[**Ledger A5.1 per tutte le 33 coppie app/CAP**](A51_DIRECT_PROOF_REVIEW_2026-12-11.json) · [Test di invarianza](../../tests/capability_a51_test.py) · [CI capability catalog PASS, run 48761730754](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions/runs/48761730754).
+[**Ledger A5.1 per tutte le 33 coppie app/CAP**](A51_DIRECT_PROOF_REVIEW_2026-12-11.json) · [Test di invarianza](../tests/capability_a51_test.py) · [CI capability catalog PASS, run 48761730754](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions/runs/48761730754).
 
 Sono state effettuate ricerche mirate del codice sul default branch per 33 contratti, ispezionati direttamente alcuni sorgenti confinanti (QuickCaptureBridge, PdfWorkspaceScreen e CalendarLocaleConfig in Notes), eseguite ricerche PR per i rispettivi temi e riconciliati i risultati con gli SHA del precedente audit A4.3. **La ricerca per keyword non equivale a revisione esaustiva di ogni route/widget/test/PR** e non riproduce automaticamente il checkout immutabile; gli esiti rimangono conservativamente `NOT_VERIFIED_AFTER_TARGETED_SEARCH` finché manca prova diretta.
 
@@ -96,7 +96,7 @@ La CI di catalogo prova che struttura JSON, 199 CAP, 441 associazioni, viste gen
 
 - **[Ledger machine-readable A5.2 — 33/33](A52_FEATURE_PROOF_GATES_2026-12-11.json)** con query di ricerca, sorgente adiacente ispezionata a SHA immutabile dove pertinente, entrypoint UI ancora da dimostrare, test specifico necessario e PR candidate esaminate per filename.
 - **12 ancore di codice adiacente**, con esito esplicitamente *non equivalente alla capability*; **7 candidate PR** con file-list controllata, senza promozioni sulla base di match lessicali.
-- **[Test anti-promozione e copertura](../../tests/capability_a52_test.py)**, aggiunto alla pipeline `capability-catalog.yml`.
+- **[Test anti-promozione e copertura](../tests/capability_a52_test.py)**, aggiunto alla pipeline `capability-catalog.yml`.
 - Nel `REGISTRO_CAPABILITY.json` il campo per app `a52_proof_gate` collega le **32 CAP distinte / 33 coppie app-CAP**. Gli stati esistenti, i gate prodotto, la CI device e le release **non sono stati modificati**.
 
 **Evidenza concreta e confini**: `Notes-Ecosistema/flutter_app/lib/src/domain/calendar_locale.dart` fornisce una griglia di date locale, non dimostra l'overlay del Calendar Provider; `smart_capture_sheet.dart` usa OCR latino, non è un riconoscitore di formule manoscritte; `PdfToolboxBridge` implementa estrazione di pagine, merge, rotate e reorder (in preview/QA), non estrae tabelle strutturate; `quick_capture_bridge.dart` usa un MethodChannel per capture ingresso, non prova audio di sistema tramite MediaProjection. Le liste file delle PR #5 e #7 di Notes e delle PR #154, #283, #245 di Anna mostrano ambiti confinanti; non costituiscono una review di ogni diff e non giustificano promozioni.
@@ -105,7 +105,7 @@ La CI di catalogo prova che struttura JSON, 199 CAP, 441 associazioni, viste gen
 
 ## A5.3 — Decisione fonte per tutte le 33 coppie (11/12/2026)
 
-[**Ledger A5.3 completo**](A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json) · [Test A5.3](../../tests/capability_a53_test.py).
+[**Ledger A5.3 completo**](A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json) · [Test A5.3](../tests/capability_a53_test.py).
 
 - Inventariati per intero gli alberi Git *pinned*: **Notes 370 file**, **Anna 652 file**, entrambi `truncated=false`. L'inventario non implica che ogni file sia stato letto.
 - Ispezionati direttamente sorgenti nativi/Flutter, UI e test pertinenti: calendario locale, audio capture, OCR, PDF toolbox, editor, whiteboard/ink, knowledge, sync e privacy; in Anna moduli privacy, rituali, organizzazione e relativi test. Registrata, in ogni riga, la miglior evidenza adiacente con URL sul commit immutabile.
