@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 11/12/2026 — Wave A4.3: tutte le 132 coppie residue schermate
+
+[**Audit completo A4.3: 132 righe, codice, test e differenze reali**](A43_RECONCILIATION_132_2026-12-11.md) · [Anna: 61 evidenze](A43_ANNA_REMAINING_2026-12-11.json) · [Notes: 71 evidenze](A43_NOTES_REMAINING_2026-12-11.json). Ora sono **207/207** le associazioni Anna/Omni/Notes passate al filtro anti-duplicazione A4/A4.2/A4.3: 32 scoped code, 10 partial, 57 adjacent/non equivalent, 33 senza prova diretta nella wave. Nessuna promozione di capability o approvazione prodotto; `NO_DIRECT_EVIDENCE` non equivale a codice assente.
+
 ## 11/12/2026 — Wave A4.2: 51 `PROPOSTA` confrontate con il codice
 
 [**Analisi A4.2, 51 casi e CI Flutter Notes su SHA**](A42_CAPABILITY_PROPOSAL_RECONCILIATION_2026-12-11.md) · [Ledger A4.2](A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json). Prima di proporre una feature, filtrare la coda `DA_VALUTARE` con A4+A4.2: 8 nuclei implementati per scope, 24 parziali, 19 solo affini e 132 associazioni ancora da approfondire. Nessun aggiornamento dello stato canonico. [PR A4.2](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/202).
