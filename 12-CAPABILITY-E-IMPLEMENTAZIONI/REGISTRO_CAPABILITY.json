@@ -575,6 +575,19 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -713,6 +726,19 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -3799,6 +3825,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -7593,6 +7632,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -8029,6 +8081,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -9787,6 +9852,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -10408,6 +10486,19 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -10541,6 +10632,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -14039,6 +14143,19 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -14806,6 +14923,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -14916,6 +15046,19 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15028,6 +15171,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15217,6 +15373,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15299,6 +15468,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15398,6 +15580,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15497,6 +15692,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15790,6 +15998,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -15927,6 +16148,19 @@
           "rationale": "No licensed, benchmarked offline audio classifier model and microphone/privacy permission validation.",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -16387,6 +16621,19 @@
           "certified_golden": false,
           "source_evidence": "REPOSITORY_SHA_README_TARGETED_SOURCE_OR_TOPIC_E0_RESEARCH_ONLY"
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -16486,6 +16733,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -16577,6 +16837,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -16676,6 +16949,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -16775,6 +17061,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -18632,6 +18931,19 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -19691,6 +20003,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -21350,6 +21675,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -21614,6 +21952,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -21695,6 +22046,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -22004,6 +22368,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -22581,6 +22958,26 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          },
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -22661,6 +23058,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     },
     {
@@ -22754,6 +23164,19 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
       }
     }
   ],
