@@ -14,6 +14,7 @@ on:
       - "scripts/a43_source_audit.py"
       - "tests/capability_a43_test.py"
       - "tests/capability_a51_test.py"
+      - "tests/capability_a52_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -43,6 +44,7 @@ on:
       - "scripts/a43_source_audit.py"
       - "tests/capability_a43_test.py"
       - "tests/capability_a51_test.py"
+      - "tests/capability_a52_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -91,6 +93,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'capability_a43_test.py' -v
       - name: A5.1 all-33 source/UI/test/PR evidence-boundary invariant tests
         run: python3 -m unittest discover -s tests -p 'capability_a51_test.py' -v
+      - name: A5.2 full 33-case proof gate and canonical status invariant tests
+        run: python3 -m unittest discover -s tests -p 'capability_a52_test.py' -v
       - name: Validate ML intake registry and links
         run: python3 scripts/validate_ml_intake.py
       - name: Test evidence state promotions
