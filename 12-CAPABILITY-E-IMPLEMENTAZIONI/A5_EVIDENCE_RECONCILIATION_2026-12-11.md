@@ -102,3 +102,17 @@ La CI di catalogo prova che struttura JSON, 199 CAP, 441 associazioni, viste gen
 **Evidenza concreta e confini**: `Notes-Ecosistema/flutter_app/lib/src/domain/calendar_locale.dart` fornisce una griglia di date locale, non dimostra l'overlay del Calendar Provider; `smart_capture_sheet.dart` usa OCR latino, non è un riconoscitore di formule manoscritte; `PdfToolboxBridge` implementa estrazione di pagine, merge, rotate e reorder (in preview/QA), non estrae tabelle strutturate; `quick_capture_bridge.dart` usa un MethodChannel per capture ingresso, non prova audio di sistema tramite MediaProjection. Le liste file delle PR #5 e #7 di Notes e delle PR #154, #283, #245 di Anna mostrano ambiti confinanti; non costituiscono una review di ogni diff e non giustificano promozioni.
 
 **Limite operativo**: l'esame documenta 33 contratti e un insieme selezionato di sorgenti/PR pertinenti; **non è ancora una scansione esaustiva di ogni route, test o diff sul checkout delle due app, né un collaudo Android**. Il gate funzionale A5.2 rimane quindi aperto per tutti e 33; distinguere il **PASS del catalogo** dalla **certificazione della feature**.
+
+## A5.3 — Decisione fonte per tutte le 33 coppie (11/12/2026)
+
+[**Ledger A5.3 completo**](A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json) · [Test A5.3](../../tests/capability_a53_test.py).
+
+- Inventariati per intero gli alberi Git *pinned*: **Notes 370 file**, **Anna 652 file**, entrambi `truncated=false`. L'inventario non implica che ogni file sia stato letto.
+- Ispezionati direttamente sorgenti nativi/Flutter, UI e test pertinenti: calendario locale, audio capture, OCR, PDF toolbox, editor, whiteboard/ink, knowledge, sync e privacy; in Anna moduli privacy, rituali, organizzazione e relativi test. Registrata, in ogni riga, la miglior evidenza adiacente con URL sul commit immutabile.
+- Eseguite **33 ricerche PR per ID CAP** nei repository sorgenti: **nessun match dichiarato come CAP specifica**. Verifiche PR per temi e filename candidate già nel ledger A5.2; l'assenza del nome CAP nel titolo non prova l'assenza di una modifica equivalente.
+- Risultato **0/33 capability nuove dimostrate end-to-end**. Per ognuna mancano almeno una o più tra: codice del contratto completo, route UI abilitata in produzione, test specifico e sua esecuzione, diff PR attribuibile, QA dispositivo.
+- Il catalogo canonico `REGISTRO_CAPABILITY.json` collega tutte le **32 CAP distinte**, senza modificare alcuno stato storico, gate di prodotto o release.
+
+Esempi dei confini verificati: `InkPoint` di Notes conserva coordinate e pressione senza un tempo condiviso con registrazioni; `AudioRecorder` salva m4a da microfono e non dimostra MediaProjection; l'OCR ha `TextRecognitionScript.latin`, non il riconoscimento matematico; il PDF toolbox è un trasformator di pagine in QA, non un estrattore tabellare; il file di privacy copy Notes esclude esplicitamente l'uso come PDF redaction e non dimostra CAP-0114 di Anna. Le feature adiacenti **non vanno attribuite** alla CAP senza ulteriori integrazioni.
+
+**Decisione di readiness**: il materiale A5/A5.1/A5.2/A5.3 può essere sottoposto a review/merge **come audit conservativo**, dopo CI esatta e code review; il merge non certifica l'implementazione o assenza delle 33 feature. Se l'obiettivo è invece promuovere gli stati, occorrono interventi e test puntuali nei repository applicativi.
