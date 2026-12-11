@@ -186,7 +186,7 @@ Le due tabelle comprendono *tutte* le 132 coppie residue; nessun filtro di prior
 ## Prossime decisioni, senza nuove implementazioni automatiche
 
 1. **Catalogo:** è ora disponibile una vista decisionale derivata per **tutte le 207** associazioni, ma il `REGISTRO_CAPABILITY.json` ufficiale mantiene **199 CAP e 441 coppie totali**. Non modificare `GIA_INTEGRATI.md` senza esaminare match della CAP intera e device/provider gate. Applicare sempre il filtro before-build.
-2. **33 casi senza prova diretta:** selezionare approfondimenti manuali con ricerca di wiring UI, Android native bridge, feature flag, PR storiche e Product Bible, senza dichiararli da sviluppare in automatico. Gli esempi includono NFC, CalDAV, audio sistema, CRDT o OCR avanzato, secondo il contratto specifico di ciascuna app.
+2. **33 casi senza prova diretta:** selezionare approfondimenti manuali con ricerca di wiring UI, Android native bridge, feature flag, PR storiche e Product Bible, senza dichiararli da sviluppare in automatico. I casi senza prova diretta includono NFC, audio di sistema e OCR avanzato. CalDAV bidirezionale e CRDT hanno invece soltanto **codice affine**, non equivalente al contratto richiesto.
 3. **57 analogie:** trattare come controprova contro false deduzioni. Il solo fatto che esista import/export, Markdown, canvas o backup non copre il contratto più ampio.
 4. **Art Drift e GalleryDrift:** hanno evidenza E3 scoped nel registro Engines, ma **non hanno ancora** tutte le associazioni CAP/app nel catalogo. Non confondere l'assenza del crosswalk con una feature mancante.
 5. **Master/Golden:** D resta Draft, nessuna ammissione o consolidamento centrale eseguito.
