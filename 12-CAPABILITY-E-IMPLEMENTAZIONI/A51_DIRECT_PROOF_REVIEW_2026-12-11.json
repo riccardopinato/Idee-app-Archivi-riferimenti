@@ -44,7 +44,12 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Best Conditions Engine sensori",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/154"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
@@ -76,7 +81,12 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Redazione PII e privacy copy di note e PDF",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/283"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
@@ -108,7 +118,13 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Marcatura attività tramite NFC volontario",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/316",
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/245"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
@@ -140,7 +156,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Overlay calendari esterni read only",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -172,7 +191,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Esportazione esplicita eventi verso calendario",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -204,7 +226,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Professional Wallet CV attestati QR vCard",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -236,7 +261,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Trasferimento LAN QR HTTPS fidato",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -268,7 +296,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Document expiry and asset passport",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -300,7 +331,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Diarizzazione vocale locale per appunti riunioni",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -332,7 +366,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Sintesi vocale locale di note e contenuti editoriali",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -364,7 +401,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Lettura semplificata con originale affiancato",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -396,7 +436,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Estrazione di tabelle strutturate da immagini e PDF",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -428,7 +471,12 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Lettura bilingue sincronizzata di note e PDF",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Notes-Ecosistema/pull/111"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -460,7 +508,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Ricostruzione valori numerici da grafici fotografati",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -492,7 +543,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Glossario personale contestuale e terminologia",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -524,7 +578,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Note video navigabili per capitoli e timestamp",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -556,7 +613,12 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Estrazione campi da form in schede canoniche",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Notes-Ecosistema/pull/7"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -588,7 +650,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Riconoscimento formule a mano e conversione LaTeX",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -620,7 +685,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Diario sonoro e classificazione eventi acustici",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -652,7 +720,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Scontorno foto in elementi canvas riutilizzabili",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -684,7 +755,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Oggetti 3D da fotografie collegati alle note",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -716,7 +790,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Ink sincronizzato al tempo di una registrazione",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -748,7 +825,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Studio del movimento da video con pose annotate",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -780,7 +860,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Analisi forense non conclusiva delle immagini",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -812,7 +895,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Routine predittive con Markov solo opt in",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -844,7 +930,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Query e scripting locale su note e knowledge base",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -876,7 +965,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Punti  ricompense e progressione volontaria delle task",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -908,7 +1000,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Trasporto decentralizzato P2P per dati condivisi cifrat",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -940,7 +1035,10 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Editing Typst matematica con anteprima verificabile",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -972,7 +1070,13 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Editor multipannello con due note e split sincronizzato",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Notes-Ecosistema/pull/5",
+          "https://github.com/riccardopinato/Notes-Ecosistema/pull/9"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -1004,7 +1108,13 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Marcatura attività tramite NFC volontario",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/316",
+          "https://github.com/riccardopinato/Agenda-per-Anna/pull/245"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -1036,7 +1146,12 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Cattura audio di sistema e trascrizione locale consensu",
+        "search_performed": true,
+        "candidate_results_not_verified": [
+          "https://github.com/riccardopinato/Notes-Ecosistema/pull/5"
+        ]
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
@@ -1068,10 +1183,14 @@
       "pr": {
         "case_specific_diff_verified": false,
         "status": "NOT_VERIFIED",
-        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+        "note": "Ricerca PR per keyword pertinente effettuata; i match fuzzy non costituiscono prova di implementazione della CAP. Nessun diff pertinente verificato end-to-end.",
+        "search_query": "Interfaccia MCP API locale per lettura controllata di a",
+        "search_performed": true,
+        "candidate_results_not_verified": []
       },
       "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
       "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
     }
-  ]
+  ],
+  "pr_screening": "33 keyword searches in Notes/Anna plus broad calendar/wallet/NFC/MCP/Typst/audio; fuzzy GitHub matches were NOT treated as scope proof."
 }
