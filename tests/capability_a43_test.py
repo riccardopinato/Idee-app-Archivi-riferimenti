@@ -67,7 +67,8 @@ class A43FullResidualAudit(unittest.TestCase):
         x = next(r for r in self.payload[5]["records"] if r["id"] == "CAP-0167")
         self.assertEqual(x["grade"], "ADJACENT_NOT_CAP")
         self.assertIn("CRDT", x["remaining_gate"])
-        self.assertEqual(self.audit()["rows"][0]["review_wave"], "A4_OR_A42")
+        match = next(r for r in self.audit()["rows"] if r["app"] == "Notes-Ecosistema" and r["cap_id"] == "CAP-0167")
+        self.assertEqual(match["safe_action"], "DO_NOT_ASSERT_IMPLEMENTED")
 
     def test_anna_outbound_calendar_is_not_caldav(self):
         x = next(r for r in self.payload[4]["records"] if r["id"] == "CAP-0169")
