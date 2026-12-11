@@ -2,7 +2,7 @@
 
 **Data:** 11 dicembre 2026  
 **Factory Core:** `0e05783c15be1537b01661ffe9474075190777fc` — Master v27, Golden Index v32.  
-**Controllo riproducibile:** [`scripts/a42_scope_audit.py`](../../scripts/a42_scope_audit.py) · [Ledger machine-readable](A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json) · [A4 precedente](A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md).
+**Controllo riproducibile:** [`scripts/a42_scope_audit.py`](../scripts/a42_scope_audit.py) · [Ledger machine-readable](A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json) · [A4 precedente](A4_CAPABILITY_SOURCE_AUDIT_2026-12-10.md).
 
 ## Stato delle 183 associazioni residue prima della wave
 
