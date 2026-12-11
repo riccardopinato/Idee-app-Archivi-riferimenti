@@ -588,6 +588,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -739,6 +751,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -3838,6 +3862,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -7645,6 +7681,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -8094,6 +8142,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -9865,6 +9925,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -10499,6 +10571,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -10645,6 +10729,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -14156,6 +14252,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -14936,6 +15044,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15059,6 +15179,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15184,6 +15316,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15386,6 +15530,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15481,6 +15637,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15593,6 +15761,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -15705,6 +15885,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16011,6 +16203,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16161,6 +16365,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16634,6 +16850,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16746,6 +16974,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16850,6 +17090,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -16962,6 +17214,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -17074,6 +17338,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -18944,6 +19220,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -20016,6 +20304,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -21688,6 +21988,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -21965,6 +22277,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -22059,6 +22383,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -22381,6 +22717,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -22978,6 +23326,23 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          },
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -23071,6 +23436,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     },
     {
@@ -23177,6 +23554,18 @@
           }
         },
         "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
       }
     }
   ],
