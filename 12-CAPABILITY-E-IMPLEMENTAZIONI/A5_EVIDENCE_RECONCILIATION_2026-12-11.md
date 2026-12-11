@@ -6,7 +6,7 @@
 
 - **207/207** associazioni storiche di Anna/Omni/Notes sono state sottoposte allo screening A4+A4.2+A4.3. **Non** significa 207 feature complete.
 - Gli **8 nuclei scoped** e i **24 parziali** di A4.2, i **32 scoped** e i **10 parziali** di A4.3 e gli scope A4 **restano associati alle proprie evidenze**; un nucleo verificato non promuove automaticamente la CAP sovraordinata. Non duplicare motori già esistenti.
-- Gli **83 esiti non equivalenti** (19 A4.2 + 57 A4.3 + altri scope A4 da valutare separatamente) non diventano implementazioni per somiglianza di nome. I 33 sotto rimangono senza prova diretta; no deduzione di assenza.
+- I **76 esiti non equivalenti delle wave A4.2 e A4.3** (19 + 57; gli scope A4 sono valutati separatamente) non diventano implementazioni per somiglianza di nome. I 33 sotto rimangono senza prova diretta; no deduzione di assenza.
 - **Decisione conservativa:** nessuna mutazione automatica di `implementation_status`, `product_decision` o `app_scope_completion` sui record delle CAP. Una promozione richiede collegamento preciso tra requisito, codice, test, source SHA, CI e percorso di produzione. Questo dossier è un overlay di riconciliazione **dentro il repository canonico**, non un registro concorrente.
 - I limiti di dispositivi reali, provider, permessi, privacy, immagini/diritti, firma, Play e Store rimangono distinti dalla CI. Nessuna certificazione E4/E5 implicita.
 
