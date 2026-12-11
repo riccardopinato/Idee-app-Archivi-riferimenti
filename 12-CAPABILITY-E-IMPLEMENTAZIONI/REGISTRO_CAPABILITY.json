@@ -5476,6 +5476,25 @@
           "remaining_gate": "Riusare pattern non mescolare dati editoriali di prodotti differenti",
           "origin": "partial_source_evidence_v28; no new runtime certification"
         }
+      },
+      "a6_artdrift_research_crosswalk": {
+        "date": "2026-12-11",
+        "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+        "source_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+        "source_paths": [
+          "lib/museums/museum_catalog.dart",
+          "lib/services/artwork_editorial_catalog.dart"
+        ],
+        "test_paths": [
+          "test/artwork_editorial_catalog_test.dart",
+          "test/fasttrack4_walters_editorial_runtime_test.dart"
+        ],
+        "grade": "PARTIAL_SOURCE_RESEARCH_ONLY",
+        "admission_to_app_states": false,
+        "capability_complete": false,
+        "rights_or_store_certified": false,
+        "action": "NEEDS_PRODUCT_ROADMAP_APPROVAL_BEFORE_CONSUMER_ADMISSION",
+        "ledger": "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
       }
     },
     {
@@ -24861,5 +24880,15 @@
     "product_decisions_changed": 0,
     "app_code_changed": false,
     "source_inventory_used": "2026-12-10 HEAD_ONLY_NOT_RUNTIME_CERTIFICATION"
+  },
+  "a6_cross_repo_audit": {
+    "date": "2026-12-11",
+    "art_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+    "gallery_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+    "findings": 10,
+    "cap_crosswalks": 1,
+    "new_cap_app_associations": 0,
+    "new_implementation_certifications": 0,
+    "report": "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
   }
 }
