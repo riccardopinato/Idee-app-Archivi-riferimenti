@@ -81,3 +81,13 @@ Entrambe erano già presenti in A4 con scope fonte/test su SHA immutabili. **Non
 1. Per ciascuno dei **33**: prova diretta sullo stesso SHA o esito esplicito `NOT_VERIFIED`, con motivo e link; distinguere implementato parziale, affine, assente provato e non esaminabile. La coda non va chiusa solo perché compare il nome in un file.
 2. Per Art/Gallery: verificare contratto produttore/consumer Drift Core, cache/decode e regression Android sui rispettivi SHA; provare UX su dispositivo e diritti delle immagini separatamente. Nessuna importazione automatica nel catalogo CAP senza decisione di associazione.
 3. Solo dopo gli esiti puntuali, aggiornare i campi canonici delle singole CAP che soddisfano i gate e rigenerare le viste del catalogo tramite script esistenti con CI green. Non applicare un batch di promozioni immotivate.
+
+## A5.1 — Riesame puntuale delle 33 code di evidenza (11/12/2026)
+
+[**Ledger A5.1 per tutte le 33 coppie app/CAP**](A51_DIRECT_PROOF_REVIEW_2026-12-11.json) · [Test di invarianza](../../tests/capability_a51_test.py) · [CI capability catalog PASS, run 48761730754](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/actions/runs/48761730754).
+
+Sono state effettuate ricerche mirate del codice sul default branch per 33 contratti, ispezionati direttamente alcuni sorgenti confinanti (QuickCaptureBridge, PdfWorkspaceScreen e CalendarLocaleConfig in Notes), eseguite ricerche PR per i rispettivi temi e riconciliati i risultati con gli SHA del precedente audit A4.3. **La ricerca per keyword non equivale a revisione esaustiva di ogni route/widget/test/PR** e non riproduce automaticamente il checkout immutabile; gli esiti rimangono conservativamente `NOT_VERIFIED_AFTER_TARGETED_SEARCH` finché manca prova diretta.
+
+Il **registro sorgente** `REGISTRO_CAPABILITY.json` ora contiene il campo per-app `a51_proof_review` sulle **32 CAP distinte** che rappresentano **33 abbinamenti** (CAP-0197 appartiene a due app). Ogni riferimento punta al ledger; **nessuno stato `app_states`, `app_scope_completion` o `product_decision` è promosso**. Le schede Markdown derivate restano generate automaticamente da `build_catalog.py`; nessuna loro modifica manuale.
+
+La CI di catalogo prova che struttura JSON, 199 CAP, 441 associazioni, viste generate e test A4/A4.2/A4.3/A5.1 rimangono coerenti. **Non prova** l'esistenza o assenza delle 33 feature, né il wiring UI di produzione, il device o una distribuzione. La PR deve restare Draft finché non vengono raccolte le evidenze specifiche richieste dal singolo caso e non si verifica il gate exact-head finale.
