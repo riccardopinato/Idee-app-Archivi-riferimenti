@@ -12,7 +12,7 @@
       "files": 5750,
       "tree_truncated": false,
       "ci_run": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48773701226",
-      "ci_last_observed": "IN_PROGRESS"
+      "ci_last_observed": "PASS"
     },
     "gallery": {
       "repository": "riccardopinato/GalleryDrift",
