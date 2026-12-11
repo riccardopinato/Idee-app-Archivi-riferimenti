@@ -49,6 +49,19 @@ class A4SourceAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale"):
             a4.analyze(self.reg, self.inv, self.data)
 
+    def test_A6_new_head_preserves_A4_snapshot_only_if_linked_to_exact_ledger(self):
+        for name in ("ArtDrift-Infinite-Art-Gallery", "GalleryDrift"):
+            source = next(r for r in self.inv["repositories"] if r["name"] == name)
+            prior = next(a["head_sha"] for a in self.data["apps"]
+                         if a["repository"].endswith("/" + name))
+            self.assertNotEqual(source["head_sha"], prior)
+            self.assertEqual(source["a6_review"]["previous_inventory_sha"], prior)
+            self.assertTrue(a4.pinned_historical_inventory_head(name, prior, source))
+        tampered = next(r for r in self.inv["repositories"] if r["name"] == "GalleryDrift")
+        tampered["a6_review"]["head_sha"] = "f" * 40
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            a4.analyze(self.reg, self.inv, self.data)
+
     def test_unregistered_crosswalk_never_masquerades_as_catalogued(self):
         row = next(f for f in self.data["findings"]
                    if f["repository"].endswith("/Android-Omni-Cleaner")
