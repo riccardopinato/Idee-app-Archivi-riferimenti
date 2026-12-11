@@ -1,0 +1,1184 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "stage": "A5.2",
+  "factory_baseline": "0e05783c15be1537b01661ffe9474075190777fc",
+  "scope": "33 A4.3 no-direct-evidence pairs",
+  "rows_reviewed": 33,
+  "counts": {
+    "anna": 3,
+    "notes": 30,
+    "positive_full_capability_proofs": 0,
+    "promotions": 0,
+    "adjacent_source_anchors": 12,
+    "pr_candidate_filenames_inspected": 7
+  },
+  "method": "Targeted GitHub code/PR searches followed by selected immutable-SHA source reads and candidate PR changed-file lists; assess source scope against full CAP contract. Explicitly not exhaustive route-by-route/manual device audit.",
+  "limitations": [
+    "Search index default branch may differ from SHA; explicit read_pinned_source is immutable SHA.",
+    "Every UI/test section identifies a gate, NOT a completed UI/test verification.",
+    "No claim of absent functionality; no inferred release or device pass.",
+    "Current-source files are inspected as adjacent functionality only, not proof of the CAP."
+  ],
+  "rows": [
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0062",
+      "title": "Best Conditions Engine sensori",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "best conditions"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Best Conditions Engine sensori",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Best Conditions Engine sensori",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Agenda-per-Anna/pull/154",
+        "filenames_checked": true,
+        "outcome": "Ampia PR UI5; file list non prova engine sensori",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0114",
+      "title": "Redazione PII e privacy copy di note e PDF",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "redact"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Redazione PII e privacy copy di note e PDF",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Redazione PII e privacy copy di note e PDF",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Agenda-per-Anna/pull/283",
+        "filenames_checked": true,
+        "outcome": "Solo template Notion, nessuna redazione PII end-to-end",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0197",
+      "title": "Marcatura attività tramite NFC volontario",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "NFC",
+          "NfcAdapter",
+          "NfcManager"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Marcatura attività tramite NFC volontario",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Marcatura attività tramite NFC volontario",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Agenda-per-Anna/pull/245",
+        "filenames_checked": true,
+        "outcome": "Feature CAP-0160 suggerimenti tag, non marcatura task NFC",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0004",
+      "title": "Overlay calendari esterni read-only",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "ROADMAP_STORICA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "CalendarProvider"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/domain/calendar_locale.dart",
+        "source_scope_read": "Griglia calendario locale; non provider esterno read-only",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Overlay calendari esterni read-only",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Overlay calendari esterni read-only",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0005",
+      "title": "Esportazione esplicita eventi verso calendario",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "ROADMAP_STORICA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "ACTION_INSERT"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/domain/calendar_locale.dart",
+        "source_scope_read": "Calcolo date, non intent/export di eventi",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Esportazione esplicita eventi verso calendario",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Esportazione esplicita eventi verso calendario",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0030",
+      "title": "Professional Wallet CV attestati QR vCard",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "ROADMAP_STORICA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "vCard"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Professional Wallet CV attestati QR vCard",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Professional Wallet CV attestati QR vCard",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0066",
+      "title": "Trasferimento LAN QR HTTPS fidato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "mDNS"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Trasferimento LAN QR HTTPS fidato",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Trasferimento LAN QR HTTPS fidato",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0080",
+      "title": "Document expiry and asset passport",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "documentExpiry"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Document expiry and asset passport",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Document expiry and asset passport",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0085",
+      "title": "Diarizzazione vocale locale per appunti riunioni",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "speaker diarization"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/pubspec.yaml",
+        "source_scope_read": "Dipendenza record presente, nessuna diarizzazione attribuibile",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Diarizzazione vocale locale per appunti riunioni",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Diarizzazione vocale locale per appunti riunioni",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0086",
+      "title": "Sintesi vocale locale di note e contenuti editoriali",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "flutter_tts"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/pubspec.yaml",
+        "source_scope_read": "Nessun servizio TTS verificato dal manifesto dipendenze",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Sintesi vocale locale di note e contenuti editoriali",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Sintesi vocale locale di note e contenuti editoriali",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0121",
+      "title": "Lettura semplificata con originale affiancato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "simplified reading"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Lettura semplificata con originale affiancato",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Lettura semplificata con originale affiancato",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0122",
+      "title": "Estrazione di tabelle strutturate da immagini e PDF",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "table_ocr"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/screens/pdf_workspace_screen.dart",
+        "source_scope_read": "Workspace PDF (feature QA) non prova estrazione tabellare",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Estrazione di tabelle strutturate da immagini e PDF",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Estrazione di tabelle strutturate da immagini e PDF",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": "flutter_app/test/pdf_toolbox_bridge_test.dart: valida payload/operazioni PDF, non tabelle"
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0123",
+      "title": "Lettura bilingue sincronizzata di note e PDF",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "parallel_text"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Lettura bilingue sincronizzata di note e PDF",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Lettura bilingue sincronizzata di note e PDF",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Notes-Ecosistema/pull/111",
+        "filenames_checked": true,
+        "outcome": "Solo file listing Play/data safety: localizzazione store ≠ lettura bilingue PDF sincronizzata",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0125",
+      "title": "Ricostruzione valori numerici da grafici fotografati",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "chart_digitizer"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Ricostruzione valori numerici da grafici fotografati",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Ricostruzione valori numerici da grafici fotografati",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0126",
+      "title": "Glossario personale contestuale e terminologia",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "terminology"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Glossario personale contestuale e terminologia",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Glossario personale contestuale e terminologia",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0127",
+      "title": "Note video navigabili per capitoli e timestamp",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "video_timestamp"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Note video navigabili per capitoli e timestamp",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Note video navigabili per capitoli e timestamp",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0128",
+      "title": "Estrazione campi da form in schede canoniche",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "form_fields"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/domain/derivatives.dart",
+        "source_scope_read": "Estrazione task da testo non equivale a parsing campi form",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Estrazione campi da form in schede canoniche",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Estrazione campi da form in schede canoniche",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Notes-Ecosistema/pull/7",
+        "filenames_checked": true,
+        "outcome": "Diff file-list intelligence opzionale; nessun parser strutturato di form verificato",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0131",
+      "title": "Riconoscimento formule a mano e conversione LaTeX",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "mathpix"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/widgets/smart_capture_sheet.dart",
+        "source_scope_read": "OCR latino non prova riconoscimento matematico manoscritto",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Riconoscimento formule a mano e conversione LaTeX",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Riconoscimento formule a mano e conversione LaTeX",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0132",
+      "title": "Diario sonoro e classificazione eventi acustici",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "acoustic_event"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Diario sonoro e classificazione eventi acustici",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Diario sonoro e classificazione eventi acustici",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0136",
+      "title": "Scontorno foto in elementi canvas riutilizzabili",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "remove_background"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Scontorno foto in elementi canvas riutilizzabili",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Scontorno foto in elementi canvas riutilizzabili",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0137",
+      "title": "Oggetti 3D da fotografie collegati alle note",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "photogrammetry"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Oggetti 3D da fotografie collegati alle note",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Oggetti 3D da fotografie collegati alle note",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0138",
+      "title": "Ink sincronizzato al tempo di una registrazione",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "ink_audio"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/domain/blocks.dart",
+        "source_scope_read": "Blocco audio generico, non timeline ink sincronizzata",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Ink sincronizzato al tempo di una registrazione",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Ink sincronizzato al tempo di una registrazione",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0139",
+      "title": "Studio del movimento da video con pose annotate",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "pose_landmark"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Studio del movimento da video con pose annotate",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Studio del movimento da video con pose annotate",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0140",
+      "title": "Analisi forense non conclusiva delle immagini",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "image_authenticity"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Analisi forense non conclusiva delle immagini",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Analisi forense non conclusiva delle immagini",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0154",
+      "title": "Routine predittive con Markov solo opt-in",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "markov_chain"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Routine predittive con Markov solo opt-in",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Routine predittive con Markov solo opt-in",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0164",
+      "title": "Query e scripting locale su note e knowledge base",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "query_language"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/domain/intelligence.dart",
+        "source_scope_read": "Tokenizzazione/analisi locale, non motore query script",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Query e scripting locale su note e knowledge base",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Query e scripting locale su note e knowledge base",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0183",
+      "title": "Punti, ricompense e progressione volontaria delle task",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "task_rewards"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Punti, ricompense e progressione volontaria delle task",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Punti, ricompense e progressione volontaria delle task",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0186",
+      "title": "Trasporto decentralizzato P2P per dati condivisi cifrati",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "webrtc"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Trasporto decentralizzato P2P per dati condivisi cifrati",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Trasporto decentralizzato P2P per dati condivisi cifrati",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0187",
+      "title": "Editing Typst/matematica con anteprima verificabile",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "typst"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Editing Typst/matematica con anteprima verificabile",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Editing Typst/matematica con anteprima verificabile",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0191",
+      "title": "Editor multipannello con due note e split sincronizzato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "split_editor"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/app.dart",
+        "source_scope_read": "Root app ispezionata; nessun editor multipannello certificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Editor multipannello con due note e split sincronizzato",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Editor multipannello con due note e split sincronizzato",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Notes-Ecosistema/pull/5",
+        "filenames_checked": true,
+        "outcome": "Diff file-list workday/quick switcher; non due editor sincronizzati",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0197",
+      "title": "Marcatura attività tramite NFC volontario",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "NFC",
+          "NfcAdapter",
+          "NfcManager"
+        ],
+        "read_pinned_source": null,
+        "source_scope_read": "Ricerca sorgente per identificatori funzionali; nessun file che implementi il contratto verificato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Marcatura attività tramite NFC volontario",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Marcatura attività tramite NFC volontario",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0198",
+      "title": "Cattura audio di sistema e trascrizione locale consensuale",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "MediaProjection"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/lib/src/platform/quick_capture_bridge.dart",
+        "source_scope_read": "Widget/capture channel, non cattura audio di sistema",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Cattura audio di sistema e trascrizione locale consensuale",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Cattura audio di sistema e trascrizione locale consensuale",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": "https://github.com/riccardopinato/Notes-Ecosistema/pull/5",
+        "filenames_checked": true,
+        "outcome": "Diff file-list quick capture/workday; non MediaProjection consensuale",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0199",
+      "title": "Interfaccia MCP/API locale per lettura controllata di agenda e task",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "prior_state": "PROPOSTA",
+      "outcome": "DIRECT_FEATURE_PROOF_STILL_OPEN",
+      "code": {
+        "search_terms": [
+          "McpServer"
+        ],
+        "read_pinned_source": "riccardopinato/Notes-Ecosistema/blob/e14627db10199a40c9c15d50df84cb4f1277cace/flutter_app/android_overrides/MainActivity.kt",
+        "source_scope_read": "Canali Flutter interni non sono server MCP/API autenticato",
+        "feature_source_verified": false
+      },
+      "ui": {
+        "required": "Verificare entrypoint di produzione, trigger, permessi, fallback e flag per Interfaccia MCP/API locale per lettura controllata di agenda e task",
+        "route_verified": false,
+        "feature_flag_verified": false
+      },
+      "test": {
+        "required": "Test eseguibile dedicato e prova specifica su SHA per Interfaccia MCP/API locale per lettura controllata di agenda e task",
+        "specific_test_verified": false,
+        "device_verified": false,
+        "adjacent_only": null
+      },
+      "pr": {
+        "checked_candidate": null,
+        "filenames_checked": false,
+        "outcome": "Ricerca PR per tema senza diff che dimostri l'intero contratto",
+        "feature_diff_verified": false
+      },
+      "gating": "Nessuna promozione da PROPOSTA/ROADMAP_STORICA/SOURCE_REPORTED su mera corrispondenza lessicale o UI adiacente",
+      "attribution": "Puntuale per contratto sulla base di query A5.1; sottosistema esaminato quando read_pinned_source è valorizzato."
+    }
+  ]
+}

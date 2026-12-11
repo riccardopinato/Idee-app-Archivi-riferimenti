@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 11/12/2026 — Wave A5–A5.3: riconciliazione conservativa dei 33 casi
+
+[**Dossier A5 e confini Art Drift/GalleryDrift**](A5_EVIDENCE_RECONCILIATION_2026-12-11.md) · [A5.1: screening 33 casi](A51_DIRECT_PROOF_REVIEW_2026-12-11.json) · [A5.2: gate codice/UI/test/PR](A52_FEATURE_PROOF_GATES_2026-12-11.json) · [A5.3: decisioni a SHA](A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json). Inventariati gli alberi Git di Anna (652 file) e Notes (370 file), con lettura mirata di sorgenti e test. **33/33 coppie controllate**, **32 CAP distinte collegate nel JSON canonico**, **0 nuove certificazioni**: mancata prova non equivale ad assenza. Nessuno stato applicativo, gate di prodotto o release modificato. [PR #204](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/204).
+
 ## 11/12/2026 — Wave A4.3: tutte le 132 coppie residue schermate
 
 [**Audit completo A4.3: 132 righe, codice, test e differenze reali**](A43_RECONCILIATION_132_2026-12-11.md) · [Anna: 61 evidenze](A43_ANNA_REMAINING_2026-12-11.json) · [Notes: 71 evidenze](A43_NOTES_REMAINING_2026-12-11.json). Ora sono **207/207** le associazioni Anna/Omni/Notes passate al filtro anti-duplicazione A4/A4.2/A4.3: 32 scoped code, 10 partial, 57 adjacent/non equivalent, 33 senza prova diretta nella wave. Nessuna promozione di capability o approvazione prodotto; `NO_DIRECT_EVIDENCE` non equivale a codice assente.

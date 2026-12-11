@@ -1,3 +1,8 @@
+## 2026-12-11 — A5–A5.3, decisioni su 33 casi e registro canonico
+- [Dossier A5](../12-CAPABILITY-E-IMPLEMENTAZIONI/A5_EVIDENCE_RECONCILIATION_2026-12-11.md) con ledger [A5.1](../12-CAPABILITY-E-IMPLEMENTAZIONI/A51_DIRECT_PROOF_REVIEW_2026-12-11.json), [A5.2](../12-CAPABILITY-E-IMPLEMENTAZIONI/A52_FEATURE_PROOF_GATES_2026-12-11.json) e [A5.3](../12-CAPABILITY-E-IMPLEMENTAZIONI/A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json) per 3 coppie Anna e 30 Notes; incrocio sorgenti/UI, test e PR, con limiti espliciti.
+- Catalogo canonico collegato: **32 CAP distinte / 33 coppie**, 0 promozioni; inventario repository completo (Anna 652 file, Notes 370 file) senza assumere lettura esaustiva o test dispositivo. 33 ricerche PR per ID senza corrispondenze esplicite; non si deduce assenza di codice.
+- Aggiunti test e step CI anti-promozione A5.1/A5.2/A5.3. [PR #204](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/pull/204) resta audit only; nessuna modifica a sorgenti app, Factory Core o release.
+
 ## 2026-12-11 — A4.3, verifica di tutte le 132 associazioni residue su Anna/Notes
 - [Report completo a 132 righe](../12-CAPABILITY-E-IMPLEMENTAZIONI/A43_RECONCILIATION_132_2026-12-11.md) e due ledger JSON separati: 61 Anna, 71 Notes, 84 `PROPOSTA` e 48 stati storici analizzati contro i tree/commit/test main esatti.
 - Delle 132: **32 scoped code+CI**, **10 parziali**, **57 soltanto affini/non equivalenti**, **33 senza prova diretta nello screening** (NON assenti). Totale A4+A4.2+A4.3 **207/207** associazioni storiche Anna/Omni/Notes vagliate, senza alterare 199 CAP/441 associazioni canoniche.
