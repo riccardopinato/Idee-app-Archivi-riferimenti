@@ -1,0 +1,1077 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "scope": "33 A4.3 NO_DIRECT_EVIDENCE pairs",
+  "authority": "TARGETED_CODE_SEARCH_AND_SELECTED_SOURCE_READ_ONLY_NOT_DIRECT_FEATURE_PROOF",
+  "baseline": "0e05783c15be1537b01661ffe9474075190777fc",
+  "reviewed_pairs": 33,
+  "distinct_capabilities": 32,
+  "counts": {
+    "Anna": 3,
+    "Notes": 30
+  },
+  "warnings": [
+    "All 33 require further UI/route/test/PR inspection for a conclusive result.",
+    "GitHub code search indexes default branch, not necessarily immutable audited SHA.",
+    "A green general CI run does not demonstrate any feature lacking a specific source/test path.",
+    "No negative absence claim, no new production or device certification."
+  ],
+  "reviews": [
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0062",
+      "title": "Best Conditions Engine sensori",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "best conditions",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0114",
+      "title": "Redazione PII e privacy copy di note e PDF",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "redact",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Documentazione privacy non prova redazione PII end-to-end e output PDF sicuro."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0197",
+      "title": "Marcatura attività tramite NFC volontario",
+      "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "NFC",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Ricerca NFC ha restituito solo documentazione/asset non dimostrativo; nessun reader/writer di task provato."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_ANNA_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0004",
+      "title": "Overlay calendari esterni read-only",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "ROADMAP_STORICA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "CalendarProvider",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "`calendar_locale.dart` calcola griglie locali, non adapter calendario esterno."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0005",
+      "title": "Esportazione esplicita eventi verso calendario",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "ROADMAP_STORICA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "ACTION_INSERT",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0030",
+      "title": "Professional Wallet CV attestati QR vCard",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "ROADMAP_STORICA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "vCard",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0066",
+      "title": "Trasferimento LAN QR HTTPS fidato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "mDNS",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0080",
+      "title": "Document expiry and asset passport",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "documentExpiry",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0085",
+      "title": "Diarizzazione vocale locale per appunti riunioni",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "speaker diarization",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0086",
+      "title": "Sintesi vocale locale di note e contenuti editoriali",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "flutter_tts",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0121",
+      "title": "Lettura semplificata con originale affiancato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "simplified reading",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0122",
+      "title": "Estrazione di tabelle strutturate da immagini e PDF",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "table_ocr",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Workspace PDF/OCR esistente non dimostra estrazione tabellare strutturata."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0123",
+      "title": "Lettura bilingue sincronizzata di note e PDF",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "parallel_text",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0125",
+      "title": "Ricostruzione valori numerici da grafici fotografati",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "chart_digitizer",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0126",
+      "title": "Glossario personale contestuale e terminologia",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "terminology",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0127",
+      "title": "Note video navigabili per capitoli e timestamp",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "video_timestamp",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0128",
+      "title": "Estrazione campi da form in schede canoniche",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "form_fields",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0131",
+      "title": "Riconoscimento formule a mano e conversione LaTeX",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "mathpix",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0132",
+      "title": "Diario sonoro e classificazione eventi acustici",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "acoustic_event",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0136",
+      "title": "Scontorno foto in elementi canvas riutilizzabili",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "remove_background",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0137",
+      "title": "Oggetti 3D da fotografie collegati alle note",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "photogrammetry",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0138",
+      "title": "Ink sincronizzato al tempo di una registrazione",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "ink_audio",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0139",
+      "title": "Studio del movimento da video con pose annotate",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "pose_landmark",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0140",
+      "title": "Analisi forense non conclusiva delle immagini",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "image_authenticity",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0154",
+      "title": "Routine predittive con Markov solo opt-in",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "markov_chain",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0164",
+      "title": "Query e scripting locale su note e knowledge base",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "query_language",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0183",
+      "title": "Punti, ricompense e progressione volontaria delle task",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "task_rewards",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0186",
+      "title": "Trasporto decentralizzato P2P per dati condivisi cifrati",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "webrtc",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0187",
+      "title": "Editing Typst/matematica con anteprima verificabile",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "typst",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0191",
+      "title": "Editor multipannello con due note e split sincronizzato",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "split_editor",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0197",
+      "title": "Marcatura attività tramite NFC volontario",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "NFC",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Ricerca NFC ha restituito solo documentazione/asset non dimostrativo; nessun reader/writer di task provato."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0198",
+      "title": "Cattura audio di sistema e trascrizione locale consensuale",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "MediaProjection",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "`quick_capture_bridge.dart` gestisce ingressi testuali, non cattura MediaProjection/audio di sistema."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0199",
+      "title": "Interfaccia MCP/API locale per lettura controllata di agenda e task",
+      "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "canonical_state": "PROPOSTA",
+      "audit_status": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+      "code": {
+        "repository_search_query": "McpServer",
+        "positive_source_path": null,
+        "scope_proven": false,
+        "observation": "Nessuna prova diretta dell'intero contratto trovata con la query mirata; una mancata corrispondenza non prova assenza."
+      },
+      "ui": {
+        "verified_route": null,
+        "production_flag_verified": false,
+        "status": "NOT_VERIFIED"
+      },
+      "test": {
+        "specific_test_path": null,
+        "executed_for_feature": false,
+        "status": "NOT_VERIFIED",
+        "general_flutter_ci": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612"
+      },
+      "pr": {
+        "case_specific_diff_verified": false,
+        "status": "NOT_VERIFIED",
+        "note": "Ricerca PR tematica svolta per calendar/wallet/NFC/MCP/Typst/audio; non prova inventario completo PR per ogni CAP."
+      },
+      "next_gate": "Leggere manifest, UI/route/feature flag, adapter e suite pertinente sullo stesso commit; seguire PR specifiche; collaudare su device se native/provider.",
+      "original_a43": "A43_NOTES_REMAINING_2026-12-11.json"
+    }
+  ]
+}
