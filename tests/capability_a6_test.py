@@ -69,6 +69,29 @@ class A6CrossRepo(unittest.TestCase):
         self.assertEqual(self.audit["counts"]["new_implementation_certifications"],0)
         self.assertEqual(self.audit["counts"]["new_cap_app_associations"],0)
 
+    def test_a61_exact_head_core_ci_and_all_pr_acceptance_gates(self):
+        a=self.audit["a61"]
+        self.assertEqual(a["consumer_pr"]["number"],30)
+        self.assertEqual(a["consumer_pr"]["head"],self.audit["core"]["candidate_pr"]["head"])
+        self.assertEqual(a["consumer_pr"]["ci"],"PASS")
+        self.assertEqual(a["consumer_pr"]["run_id"],48774957539)
+        self.assertTrue(a["consumer_pr"]["draft"])
+        self.assertFalse(a["consumer_pr"]["merged"])
+        self.assertFalse(a["consumer_pr"]["main_changed"])
+        self.assertEqual(self.audit["core"]["candidate_pr"]["consumer_ci"],"PASS")
+        self.assertIn("48774957539",self.audit["core"]["candidate_pr"]["consumer_ci_url"])
+        self.assertEqual({x["number"] for x in a["source_prs"]},{12,136})
+        self.assertEqual({x["number"]:len(x["gates"]) for x in a["source_prs"]},{12:5,136:4})
+        for pr in a["source_prs"]:
+            self.assertTrue(pr["draft"])
+            self.assertFalse(pr["merged"])
+            self.assertEqual(len({x["id"] for x in pr["gates"]}),len(pr["gates"]))
+            self.assertTrue(any(x["severity"]=="BLOCKER" for x in pr["gates"]))
+        self.assertEqual(a["unchanged_counts"]["caps"],199)
+        self.assertEqual(a["unchanged_counts"]["app_cap_associations"],441)
+        self.assertEqual(a["device"],"NOT_VERIFIED")
+        self.assertEqual(a["release"],"NOT_VERIFIED")
+
     def test_canonical_cap42_research_only_and_inventory_pinned(self):
         cap42=next(r for r in self.catalog["records"] if r["id"]=="CAP-0042")
         meta=cap42["a6_artdrift_research_crosswalk"]
