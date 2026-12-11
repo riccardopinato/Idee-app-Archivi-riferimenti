@@ -470,5 +470,116 @@
     },
     "device": "NOT_VERIFIED",
     "release": "NOT_VERIFIED"
+  },
+  "a62": {
+    "date": "2026-12-11",
+    "phase": "A6.2",
+    "purpose": "Branch reconciliation only. Historic A6/A6.1 PR refs deliberately preserved as provenance.",
+    "feature_merges": 0,
+    "cap_state_promotions": 0,
+    "art": {
+      "repo": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "pr": 136,
+      "head": "081383362b0922bb9cb61b63f5f6d25e63bf0437",
+      "parents": [
+        "401569956bbe18817e6c93c0a26979b2913c19e5",
+        "55e847a9fc2da8c65597e4bcc0003312f03875d4"
+      ],
+      "base_main": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "files_changed_from_main": 3,
+      "behind_main": 0,
+      "mergeable": true,
+      "draft": true,
+      "merged": false,
+      "source_only_files": [
+        ".github/workflows/artdrift-fasttrack41-delta.yml",
+        "tools/artdrift_fasttrack4_delta_adapter.py",
+        "tools/test_artdrift_fasttrack4_delta_adapter.py"
+      ],
+      "ci_runs": [
+        {
+          "kind": "Editorial delta",
+          "id": 48800586712,
+          "conclusion": "PASS"
+        },
+        {
+          "kind": "Museum-only release candidate (no deploy)",
+          "id": 48800586650,
+          "conclusion": "PASS"
+        },
+        {
+          "kind": "Android analyze/test/APK",
+          "id": 48800586680,
+          "conclusion": "IN_PROGRESS"
+        },
+        {
+          "kind": "Web preview",
+          "id": 48800587002,
+          "conclusion": "IN_PROGRESS"
+        }
+      ],
+      "remaining": [
+        "Rights/editorial approval separate from source-only pilot",
+        "Not published, no physical/Store acceptance"
+      ]
+    },
+    "gallery": {
+      "repo": "riccardopinato/GalleryDrift",
+      "pr": 12,
+      "head": "2152624cc0abd46e3137ec474dbd6169bdc3a33c",
+      "parents": [
+        "2504a1f7e5fc001e0dbce9de49e72834705454cf",
+        "a55e315a45e266caeec100d505a8005a545171c9"
+      ],
+      "base_main": "a55e315a45e266caeec100d505a8005a545171c9",
+      "files_changed_from_main": 27,
+      "behind_main": 0,
+      "mergeable": true,
+      "draft": true,
+      "merged": false,
+      "overlaps_resolved": [
+        {
+          "path": "README.md",
+          "decision": "Keep main Play/privacy/signature guidance; append explicit PR-only branch section."
+        },
+        {
+          "path": "lib/screens/photo_detail.dart",
+          "decision": "Keep PR mediaVersion and video viewer; restore main AlbumPager.prefetchNext and dart:async."
+        },
+        {
+          "path": "lib/widgets/local_photo.dart",
+          "decision": "Keep PR video overlay, restore main image cacheWidth 420/1200 decode bounds and public test helper."
+        },
+        {
+          "path": "pubspec.yaml",
+          "decision": "Keep PR version/deps but retain current Gallery main immutable Drift Core ref 564396...; Core #30 remains separate."
+        }
+      ],
+      "ci_runs": [
+        {
+          "kind": "Android analyze/test/ARM64",
+          "id": 48800789622,
+          "conclusion": "IN_PROGRESS"
+        },
+        {
+          "kind": "Play paperwork preflight (not certification)",
+          "id": 48800789565,
+          "conclusion": "PASS"
+        }
+      ],
+      "remaining": [
+        "MediaStore delete/restore/denial/OEM SD-card device QA",
+        "5,060+ media background/reboot, thermal, precision/recall",
+        "User/product decision for background index opt-in; current getBool(enabledKey)!=false default ON",
+        "No physical, Play or app release certification"
+      ]
+    },
+    "cross": {
+      "gallery_core_candidate_pr": 30,
+      "source_only_not_published": true,
+      "gallery_main_unchanged": true,
+      "art_main_unchanged": true,
+      "other_app_pr_merges": 0
+    }
   }
 }
