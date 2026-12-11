@@ -91,3 +91,14 @@ Sono state effettuate ricerche mirate del codice sul default branch per 33 contr
 Il **registro sorgente** `REGISTRO_CAPABILITY.json` ora contiene il campo per-app `a51_proof_review` sulle **32 CAP distinte** che rappresentano **33 abbinamenti** (CAP-0197 appartiene a due app). Ogni riferimento punta al ledger; **nessuno stato `app_states`, `app_scope_completion` o `product_decision` è promosso**. Le schede Markdown derivate restano generate automaticamente da `build_catalog.py`; nessuna loro modifica manuale.
 
 La CI di catalogo prova che struttura JSON, 199 CAP, 441 associazioni, viste generate e test A4/A4.2/A4.3/A5.1 rimangono coerenti. **Non prova** l'esistenza o assenza delle 33 feature, né il wiring UI di produzione, il device o una distribuzione. La PR deve restare Draft finché non vengono raccolte le evidenze specifiche richieste dal singolo caso e non si verifica il gate exact-head finale.
+
+## A5.2 — Gate di prova per ciascuna delle 33 associazioni (11/12/2026)
+
+- **[Ledger machine-readable A5.2 — 33/33](A52_FEATURE_PROOF_GATES_2026-12-11.json)** con query di ricerca, sorgente adiacente ispezionata a SHA immutabile dove pertinente, entrypoint UI ancora da dimostrare, test specifico necessario e PR candidate esaminate per filename.
+- **12 ancore di codice adiacente**, con esito esplicitamente *non equivalente alla capability*; **7 candidate PR** con file-list controllata, senza promozioni sulla base di match lessicali.
+- **[Test anti-promozione e copertura](../../tests/capability_a52_test.py)**, aggiunto alla pipeline `capability-catalog.yml`.
+- Nel `REGISTRO_CAPABILITY.json` il campo per app `a52_proof_gate` collega le **32 CAP distinte / 33 coppie app-CAP**. Gli stati esistenti, i gate prodotto, la CI device e le release **non sono stati modificati**.
+
+**Evidenza concreta e confini**: `Notes-Ecosistema/flutter_app/lib/src/domain/calendar_locale.dart` fornisce una griglia di date locale, non dimostra l'overlay del Calendar Provider; `smart_capture_sheet.dart` usa OCR latino, non è un riconoscitore di formule manoscritte; `PdfToolboxBridge` implementa estrazione di pagine, merge, rotate e reorder (in preview/QA), non estrae tabelle strutturate; `quick_capture_bridge.dart` usa un MethodChannel per capture ingresso, non prova audio di sistema tramite MediaProjection. Le liste file delle PR #5 e #7 di Notes e delle PR #154, #283, #245 di Anna mostrano ambiti confinanti; non costituiscono una review di ogni diff e non giustificano promozioni.
+
+**Limite operativo**: l'esame documenta 33 contratti e un insieme selezionato di sorgenti/PR pertinenti; **non è ancora una scansione esaustiva di ogni route, test o diff sul checkout delle due app, né un collaudo Android**. Il gate funzionale A5.2 rimane quindi aperto per tutti e 33; distinguere il **PASS del catalogo** dalla **certificazione della feature**.
