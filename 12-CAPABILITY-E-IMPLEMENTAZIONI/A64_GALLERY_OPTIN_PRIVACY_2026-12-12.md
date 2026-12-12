@@ -39,3 +39,26 @@ Ripetere almeno il testo del consenso in **it/en/es/fr/de/pt** e testare diniego
 - **Mantenere Draft** PR #12 e PR #30; nessuna ammissione di release o cambio nei **199 CAP/441 associazioni** canonici.
 
 **Prossimo gate:** validare la nuova CI del ramo, poi eseguire le sei prove sopra su Android reale e registrare esiti/E5 con screenshot e modello dispositivo, senza foto private.
+
+## A6.5 — Exact-head APK evidence (12/12/2026)
+
+- PR #12 HEAD `9879d081a2acdc32bbd64817f4cf2c7038b71d0c` — [GitHub Actions Android #48975435408](https://github.com/riccardopinato/GalleryDrift/actions/runs/48975435408) **completed SUCCESS**, matched against PR head and workflow event `pull_request`.
+- All workflow jobs PASS: pinned Core dependency, Flutter analyze, full Flutter test suite including `test/background_indexer_privacy_test.dart`, build APK ARM64, size/ABI, SHA-256 signer certificate proof for **internal test identity**, and source-only DEX evidence.
+- Artifact exact run: `GalleryDrift-ARM64-internal-fc310a07c358f153508ca31b7cd51a5315d5b2d9`, ID `16617113798`, ZIP bytes `17,091,604` (non sostituire con vecchi APK delle PR). Disponibile dalla sezione Artifacts del [workflow #48975435408](https://github.com/riccardopinato/GalleryDrift/actions/runs/48975435408).
+- Audit CI non rileva regressioni; **non prova** che l'app si comporti correttamente con permessi reali, SDK/WorkManager Android, background/reboot, foto/video o un aggiornamento di firma stabile.
+- Ambiente operativo A6.5: qui **non è disponibile un dispositivo Android collegato né ADB/emulatore**, perciò **G-23/G-24/G-25/G-27/G-32 sono NOT_RUN**, come gli altri 43 casi. Zero foto personali scaricate o elaborate, zero operazioni distruttive.
+
+### Scheda di collaudo con foto sacrificabili
+
+Sul dispositivo di prova, creare un album con circa 60 immagini sintetiche/non personali. Installare il nuovo APK **solo dopo confronto package, versionCode e certificato** con l'installazione eventualmente presente; in caso di firma diversa, usare un ambiente isolato e non disinstallare l'app che contiene dati. Registrare per ogni caso device/Android, hash APK, screenshot o video che riprendano **solo** l'album test, esito ed eventuali log ripuliti.
+
+1. `G-23`: prima installazione → nessuna preferenza → switch OFF, nessun job; selezione album non abilita automaticamente ML; vecchio `enabled=true` senza `consent.v1=true` richiede nuovo consenso.
+2. `G-23`: ricerca → Analizza foto manualmente con OFF → al massimo 48 elementi per azione e nessun job periodico; verificare se il pulsante resta reattivo.
+3. `G-23`: switch ON → Annulla/dismiss → OFF; switch ON → Accetta → ON con job Android, secondo vincoli reali. Ripetere conferma nelle sei lingue.
+4. `G-24`: dopo consenso ON → OFF, chiudere/rilanciare e riavviare dispositivo; verificare che nessun job automatico riprenda; le etichette già calcolate rimangono finché non cancellate.
+5. `G-24`: Ricerca → Cancella indice → Annulla (etichette invariate), poi Conferma (etichette locali cancellate, originali intatti).
+6. `G-25/G-27/G-32`: estendere a 5.060+ media/test di riavvio, batteria/storage, accuratezza precision/recall e network inventory senza media privati; non dedurre Play Data Safety da CI verde.
+
+Comando Windows PowerShell **solo diagnostico**, con Android SDK e dispositivo collegato: `adb devices`, `adb shell getprop ro.build.version.release`, `adb shell dumpsys jobscheduler`, `adb shell dumpsys meminfo com.riccardopinato.gallerydrift`. L'output jobscheduler richiede interpretazione per UID/package e non costituisce di per sé prova che nessun worker stia girando. **Non usare `adb uninstall`, `pm clear` o comandi di cancellazione media**.
+
+**Verdetto A6.5:** pipeline **PASS**, correzione privacy implementata **nel ramo Draft**, **collaudo fisico NOT_RUN**. Non unire PR #12/#30 né dichiarare pubblicabile l'APK senza prove dispositivo e privacy policy.
