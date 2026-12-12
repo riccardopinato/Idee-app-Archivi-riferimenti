@@ -663,14 +663,14 @@
     "scope": "GALLERY_ONLY background auto-label consent gate on draft PR #12; existing Art/Core source unchanged",
     "repo": "riccardopinato/GalleryDrift",
     "pr": 12,
-    "head_at_review": "58edafdf9e098cf0fbbd325db53c2096e9c81d1e",
+    "head_at_review": "6e838939bc380855093461ecee2ba0e5e53e7812",
     "main_unchanged": true,
     "pr_still_draft": true,
     "merged": false,
     "default_before": "IMPLICIT_ON_PREF_MISSING",
     "default_after": "OFF_UNLESS_EXPLICIT_SAVED_TRUE",
-    "consent": "USER_CONFIRMED_SETTINGS_DIALOG_6_LANGUAGES",
-    "legacy_jobs": "CANCEL_TAGGED_ON_COLD_START_IF_NOT_OPTED_IN",
+    "consent": "USER_CONFIRMED_SETTINGS_DIALOG_6_LANGUAGES_PLUS_VERSIONED_CONSENT_V1",
+    "legacy_jobs": "CANCEL_IF_ENABLED_PREF_OR_CONSENT_V1_MISSING",
     "disable_behavior": "SAVE_FALSE_BEFORE_CANCEL_TAG",
     "enable_failure": "ROLLBACK_TO_FALSE",
     "manual_photo_analysis": "FOREGROUND_EXPLICIT_MAX_48_NO_PERIODIC_WORK",
@@ -691,6 +691,8 @@
     "device_tests_unchanged": 48,
     "play_ready": false,
     "source_only_not_released": true,
-    "capability_promotions": 0
+    "capability_promotions": 0,
+    "consent_key": "gallerydrift.autotag.consent.v1",
+    "legacy_true_behavior": "NOT_TRUSTED_RECONFIRM_REQUIRED"
   }
 }
