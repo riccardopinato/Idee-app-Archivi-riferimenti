@@ -480,7 +480,7 @@
       "priority": "P0",
       "title": "Disattivazione indicizzazione",
       "steps": "Dopo attivazione esplicita, disattivare, verificare cancelByTag, interrompere/rilanciare l'app e riavviare il telefono. Verificare che etichette già scritte siano conservate fino al comando Cerca → Cancella indice visivo; confermare il comando e verificare che foto e video non vengano rimossi.",
-      "expected": "La preferenza false è persistita prima della cancellazione dei job; nessuna elaborazione automatica ulteriore dopo disattivazione; i job vecchi vengono cancellati alla successiva inizializzazione se mancava consenso. Cancella indice rimuove solo etichette locali dopo conferma, preservando media originali. I processi isolati rileggono lo stato persistito prima di lavorare, non la cache in memoria.",
+      "expected": "La preferenza false è persistita prima della cancellazione dei job; nessuna elaborazione automatica ulteriore dopo disattivazione; i job vecchi vengono cancellati alla successiva inizializzazione se mancava consenso. Cancella indice rimuove solo etichette locali dopo conferma, preservando media originali. I processi isolati rileggono lo stato persistito prima di lavorare, non la cache in memoria. Verificare anche la chiamata WorkManager.cancelByTag per i job precedentemente pianificati.",
       "evidence_required": [
         "workmanager_info",
         "settings_screens",
