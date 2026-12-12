@@ -14,6 +14,8 @@
 | Eliminazione etichette locali | Icona “Cancella indice” avviava in realtà retry | Azione reale di cancellazione indice con conferma; foto e video originali inalterati |
 | Etichette già calcolate | Persistono | **Persistono anche dopo OFF** finché l'utente non sceglie “Cancella indice visivo” |
 
+**Correttezza multi-isolate:** prima di schedulare/eseguire lavori automatici la preferenza viene riletta da storage (`SharedPreferences.reload()`), evitando di utilizzare un consenso obsoleto nei worker. Da verificare in Android reale durante una disattivazione con job attivo.
+
 **Fonti e prova:** [indice/scheduling](https://github.com/riccardopinato/GalleryDrift/blob/fix/gd-01-10-catalog-media-reliability/lib/search/background_indexer.dart), [consenso impostazioni](https://github.com/riccardopinato/GalleryDrift/blob/fix/gd-01-10-catalog-media-reliability/lib/screens/album_settings.dart), [ricerca manuale e cancellazione](https://github.com/riccardopinato/GalleryDrift/blob/fix/gd-01-10-catalog-media-reliability/lib/main.dart), [6 localizzazioni](https://github.com/riccardopinato/GalleryDrift/blob/fix/gd-01-10-catalog-media-reliability/lib/localization.dart) e [test automatici](https://github.com/riccardopinato/GalleryDrift/blob/fix/gd-01-10-catalog-media-reliability/test/background_indexer_privacy_test.dart). L'APK test è interno, non Play-ready.
 
 ## Prove Android eseguibili senza dati personali
