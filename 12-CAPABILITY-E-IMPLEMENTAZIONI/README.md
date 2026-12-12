@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 12/12/2026 — Wave A6.4: GalleryDrift privacy opt-in (solo ramo Draft)
+
+[**Audit default-off e collaudo privacy su Android**](A64_GALLERY_OPTIN_PRIVACY_2026-12-12.md) · [Matrice fisica 48 casi aggiornata](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Nella PR Gallery [#12](https://github.com/riccardopinato/GalleryDrift/pull/12) il default implicito ON è sostituito da **OFF fino a consenso esplicito** (6 lingue), job preesistenti cancellati se non autorizzati, analisi manuale in primo piano e cancellazione effettiva delle etichette locali. **Source-only: test device 48 NOT_RUN, Play e release non approvati.**
+
 ## 12/12/2026 — Wave A6.3: APK CI finali e 48 prove fisiche ancora aperte
 
 [**Runbook dispositivo e artifact esatti**](A63_ART_GALLERY_DEVICE_ACCEPTANCE_2026-12-12.md) · [Matrice completa 48 casi (32 Gallery, 16 Art)](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Art [#136 Android/Web/editorial PASS](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586680); Gallery [#12 Android/ARM64 PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48800789622). Tutte le **48 prove hardware sono NOT_RUN**, nessuna firma Store/collaudo device/diritto immagine promosso. Rami app Draft, PR archivio #206 audit-only.
