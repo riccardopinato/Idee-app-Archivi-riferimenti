@@ -460,8 +460,8 @@
       "app": "GalleryDrift",
       "priority": "P0",
       "title": "Indicizzazione default e consenso",
-      "steps": "Installazione pulita con una cartella test: verificare auto-tag OFF e nessun job; selezionare cartella e controllare che non partano job; usare Analizza foto per una sola batch locale senza attivare WorkManager; provare dialogo consenso ANNULLA, poi ACCETTA, in tutte le sei lingue. Verificare anche la riapertura di una vecchia installazione senza preferenza esplicita.",
-      "expected": "Default OFF quando manca gallerydrift.autotag.enabled; nessun job WorkManager automatico su nuova installazione né su cartella selezionata. Analisi manuale una batch <=48 senza job periodici. Solo un consenso affermativo esplicito abilita la preferenza true e i job; annullamento non la abilita. QA dispositivo ancora NOT_RUN.",
+      "steps": "Installazione pulita con una cartella test: verificare auto-tag OFF e nessun job; selezionare cartella e controllare che non partano job; usare Analizza foto per una sola batch locale senza attivare WorkManager; provare dialogo consenso ANNULLA, poi ACCETTA, in tutte le sei lingue. Verificare anche la riapertura di una vecchia installazione senza preferenza esplicita. Verificare anche la migrazione di un vecchio enabled=true senza consent.v1: rimane OFF e i job pregressi sono cancellati.",
+      "expected": "Default OFF quando manca gallerydrift.autotag.enabled; nessun job WorkManager automatico su nuova installazione né su cartella selezionata. Analisi manuale una batch <=48 senza job periodici. Solo un consenso affermativo esplicito salva gallerydrift.autotag.enabled=true E gallerydrift.autotag.consent.v1=true e abilita i job; vecchio true senza marker non è valido, annullamento non la abilita. QA dispositivo ancora NOT_RUN.",
       "evidence_required": [
         "settings_screens",
         "consent_video",
@@ -878,7 +878,7 @@
     "date": "2026-12-12",
     "repository": "riccardopinato/GalleryDrift",
     "pr": 12,
-    "head_at_source_change": "58edafdf9e098cf0fbbd325db53c2096e9c81d1e",
+    "head_at_source_change": "6e838939bc380855093461ecee2ba0e5e53e7812",
     "implementation": "SOURCE_ONLY_DEFAULT_OFF_EXPLICIT_CONSENT_MANUAL_FOREGROUND_LOCAL_CLEAR",
     "physical_status": "NOT_RUN",
     "app_main_unchanged": true,
@@ -890,6 +890,7 @@
       "G-25",
       "G-27",
       "G-32"
-    ]
+    ],
+    "legacy_consent_migration": "RECONSENT_REQUIRED"
   }
 }
