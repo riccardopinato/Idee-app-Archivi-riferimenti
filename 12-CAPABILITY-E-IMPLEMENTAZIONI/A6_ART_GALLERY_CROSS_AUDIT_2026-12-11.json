@@ -685,8 +685,8 @@
     "test_paths": [
       "test/background_indexer_privacy_test.dart"
     ],
-    "android_ci_run": null,
-    "android_ci_conclusion": "PENDING",
+    "android_ci_run": 48975435408,
+    "android_ci_conclusion": "PASS",
     "physical_acceptance": "NOT_RUN",
     "device_tests_unchanged": 48,
     "play_ready": false,
@@ -694,6 +694,26 @@
     "capability_promotions": 0,
     "consent_key": "gallerydrift.autotag.consent.v1",
     "legacy_true_behavior": "NOT_TRUSTED_RECONFIRM_REQUIRED",
-    "worker_cache": "RELOAD_SHARED_PREFERENCES_BEFORE_EACH_AUTOMATIC_JOB"
+    "worker_cache": "RELOAD_SHARED_PREFERENCES_BEFORE_EACH_AUTOMATIC_JOB",
+    "android_ci_url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48975435408",
+    "head_verified": "9879d081a2acdc32bbd64817f4cf2c7038b71d0c",
+    "android_ci_checks_passed": [
+      "Dependencies pinned Core",
+      "Flutter analyze",
+      "Flutter tests including background_indexer_privacy_test.dart",
+      "Android ARM64 internal APK",
+      "ARM64-only ABI and APK size",
+      "Internal PEM signer SHA-256 verification",
+      "Source-only DEX inspection"
+    ],
+    "android_artifact": {
+      "id": 16617113798,
+      "name": "GalleryDrift-ARM64-internal-fc310a07c358f153508ca31b7cd51a5315d5b2d9",
+      "zip_bytes": 17091604,
+      "signature": "INTERNAL_TEST_NOT_STABLE_RELEASE"
+    },
+    "device_environment": "NOT_CONNECTED_NO_ADB_OR_EMULATOR",
+    "device_tests_executed": 0,
+    "gate": "CI_GREEN_SOURCE_ONLY_DEVICE_HOLD"
   }
 }
