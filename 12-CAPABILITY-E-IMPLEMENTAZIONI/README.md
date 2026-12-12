@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 12/12/2026 — Wave A6.3: APK CI finali e 48 prove fisiche ancora aperte
+
+[**Runbook dispositivo e artifact esatti**](A63_ART_GALLERY_DEVICE_ACCEPTANCE_2026-12-12.md) · [Matrice completa 48 casi (32 Gallery, 16 Art)](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Art [#136 Android/Web/editorial PASS](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586680); Gallery [#12 Android/ARM64 PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48800789622). Tutte le **48 prove hardware sono NOT_RUN**, nessuna firma Store/collaudo device/diritto immagine promosso. Rami app Draft, PR archivio #206 audit-only.
+
 ## 11/12/2026 — Wave A6.2: PR Art #136 e Gallery #12 riconciliate senza merge
 
 [**Ledger e dossier A6.2**](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md#a62--due-pr-riallineate-ai-rispettivi-main-11122026): Art #136 ora 3 soli file source-only su main, Gallery #12 integra 27 file e conserva prefetch, decode memory bounds e pin Drift Core stabile. Entrambe Draft, 0 commit indietro. Le CI exact-head di Art/Gallery sul nuovo head sono riportate nel ledger `a62`; QA dispositivo/diritti e decisione privacy restano gate. Nessuna modifica 199 CAP/441 associazioni.
