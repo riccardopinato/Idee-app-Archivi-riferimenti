@@ -656,5 +656,41 @@
     "core_main_upgrade": 0,
     "app_main_changed": false,
     "capability_promotions": 0
+  },
+  "a64": {
+    "date": "2026-12-12",
+    "phase": "A6.4",
+    "scope": "GALLERY_ONLY background auto-label consent gate on draft PR #12; existing Art/Core source unchanged",
+    "repo": "riccardopinato/GalleryDrift",
+    "pr": 12,
+    "head_at_review": "58edafdf9e098cf0fbbd325db53c2096e9c81d1e",
+    "main_unchanged": true,
+    "pr_still_draft": true,
+    "merged": false,
+    "default_before": "IMPLICIT_ON_PREF_MISSING",
+    "default_after": "OFF_UNLESS_EXPLICIT_SAVED_TRUE",
+    "consent": "USER_CONFIRMED_SETTINGS_DIALOG_6_LANGUAGES",
+    "legacy_jobs": "CANCEL_TAGGED_ON_COLD_START_IF_NOT_OPTED_IN",
+    "disable_behavior": "SAVE_FALSE_BEFORE_CANCEL_TAG",
+    "enable_failure": "ROLLBACK_TO_FALSE",
+    "manual_photo_analysis": "FOREGROUND_EXPLICIT_MAX_48_NO_PERIODIC_WORK",
+    "visual_index_deletion": "USER_CONFIRMED_LOCAL_LABEL_CLEAR_NOT_MEDIA_DELETE",
+    "labels_on_disable": "RETAIN_UNTIL_EXPLICIT_CLEAR",
+    "code_paths": [
+      "lib/search/background_indexer.dart",
+      "lib/screens/album_settings.dart",
+      "lib/localization.dart",
+      "lib/main.dart"
+    ],
+    "test_paths": [
+      "test/background_indexer_privacy_test.dart"
+    ],
+    "android_ci_run": null,
+    "android_ci_conclusion": "PENDING",
+    "physical_acceptance": "NOT_RUN",
+    "device_tests_unchanged": 48,
+    "play_ready": false,
+    "source_only_not_released": true,
+    "capability_promotions": 0
   }
 }
