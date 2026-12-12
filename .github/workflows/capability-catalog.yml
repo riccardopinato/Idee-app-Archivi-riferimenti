@@ -17,6 +17,8 @@ on:
       - "tests/capability_a52_test.py"
       - "tests/capability_a53_test.py"
       - "tests/capability_a6_test.py"
+      - "tests/capability_a62_test.py"
+      - "tests/capability_a63_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -49,6 +51,8 @@ on:
       - "tests/capability_a52_test.py"
       - "tests/capability_a53_test.py"
       - "tests/capability_a6_test.py"
+      - "tests/capability_a62_test.py"
+      - "tests/capability_a63_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -103,6 +107,10 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'capability_a53_test.py' -v
       - name: A6 Art/Gallery ten-scope and immutable Core consumer gate tests
         run: python3 -m unittest discover -s tests -p 'capability_a6_test.py' -v
+      - name: A6.2 resolved cross-PR ancestry and no-promotion invariants
+        run: python3 -m unittest discover -s tests -p 'capability_a62_test.py' -v
+      - name: A6.3 exact PR CI run linkage and 48 unrun physical QA invariants
+        run: python3 -m unittest discover -s tests -p 'capability_a63_test.py' -v
       - name: Validate ML intake registry and links
         run: python3 scripts/validate_ml_intake.py
       - name: Test evidence state promotions

@@ -1,5 +1,13 @@
 # Catalogo centrale capability — App Factory
 
+## 12/12/2026 — Wave A6.3: APK CI finali e 48 prove fisiche ancora aperte
+
+[**Runbook dispositivo e artifact esatti**](A63_ART_GALLERY_DEVICE_ACCEPTANCE_2026-12-12.md) · [Matrice completa 48 casi (32 Gallery, 16 Art)](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Art [#136 Android/Web/editorial PASS](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586680); Gallery [#12 Android/ARM64 PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48800789622). Tutte le **48 prove hardware sono NOT_RUN**, nessuna firma Store/collaudo device/diritto immagine promosso. Rami app Draft, PR archivio #206 audit-only.
+
+## 11/12/2026 — Wave A6.2: PR Art #136 e Gallery #12 riconciliate senza merge
+
+[**Ledger e dossier A6.2**](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md#a62--due-pr-riallineate-ai-rispettivi-main-11122026): Art #136 ora 3 soli file source-only su main, Gallery #12 integra 27 file e conserva prefetch, decode memory bounds e pin Drift Core stabile. Entrambe Draft, 0 commit indietro. Le CI exact-head di Art/Gallery sul nuovo head sono riportate nel ledger `a62`; QA dispositivo/diritti e decisione privacy restano gate. Nessuna modifica 199 CAP/441 associazioni.
+
 ## 11/12/2026 — Wave A6: Art Drift ↔ GalleryDrift, Drift Core e PR separate
 
 [**Audit incrociato A6 su tutti i 10 scope**](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.md) · [Ledger A6](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json). Verificati main Art `55e847a9...` e Gallery `a55e315a...` con CI exact-head PASS; Core Git pin Gallery `564396...` rispetto all'ultimo Core `39104da...`: opt-in masonry, fallback legacy; [CI Android esatta del consumer sul pin aggiornato PASS](https://github.com/riccardopinato/GalleryDrift/actions/runs/48774957539), QA fisica ancora aperta. [PR Art #136](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136) e [Gallery #12](https://github.com/riccardopinato/GalleryDrift/pull/12) restano Draft/non mergiate e indietro rispetto ai main; [Gallery #30](https://github.com/riccardopinato/GalleryDrift/pull/30) testa il solo pin Core senza merge. **199 CAP/441 associazioni invariati**, CAP-0042 solo crosswalk consultivo, nessuna nuova certificazione release/device.

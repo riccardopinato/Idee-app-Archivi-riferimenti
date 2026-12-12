@@ -74,3 +74,18 @@ La [PR di compatibilità GalleryDrift #30](https://github.com/riccardopinato/Gal
 4. Prima di eventuale pubblicazione: revisione fonti e traduzioni, diritti immagini individuali, approvazione editoriale e QA prodotto.
 
 **Merge gate A6.1:** la PR catalogo #205 può essere unita con check exact-head verdi e review non bloccanti. Questo merge non approva #12/#136/#30, non aggiorna il Core in Gallery main e **non cambia 199 CAP / 441 associazioni**. [Ledger dei blocchi per PR](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json).
+
+## A6.2 — Due PR riallineate ai rispettivi main (11/12/2026)
+
+**[Art Drift #136](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/pull/136)** — merge-commit di riconciliazione `081383362b0922bb9cb61b63f5f6d25e63bf0437` con genitori vecchio head `4015699...` e main `55e847a...`. Diff contro main: **solo 3 file nuovi** (workflow, adapter, test), 0 commit indietro, PR ancora Draft. [CI editoriale Delta](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586712) PASS; [museum-only no deploy](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586650) PASS. [Android](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800586680) e [Web](https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48800587002) sul nuovo head vanno verificati in conclusione. Nessun aggiornamento catalogo runtime o GalleryDrift.
+
+**[GalleryDrift #12](https://github.com/riccardopinato/GalleryDrift/pull/12)** — merge-commit `2152624cc0abd46e3137ec474dbd6169bdc3a33c` con genitori vecchio head `2504a1f...` e main `a55e315...`. Diff contro main: **27 file** (tutti gli scope PR conservati), 0 commit indietro, PR ancora Draft. Conflitti risolti esplicitamente in quattro file:
+
+- `README.md`: preservati disclosure Play, firma e privacy del main; appendice scope Draft.
+- `lib/screens/photo_detail.dart`: mediaVersion/video viewer del ramo, **più prefetch AlbumPager** del main.
+- `lib/widgets/local_photo.dart`: overlay video del ramo, **più limiti decode 420/1200** e helper test del main.
+- `pubspec.yaml`: version 0.3.5+9 e dipendenze del ramo, **pin Core originale main `564396...` conservato**; upgrade `39104da...` rimane isolato nella PR #30.
+
+[CI Gallery Android](https://github.com/riccardopinato/GalleryDrift/actions/runs/48800789622) in verifica; [preflight paperwork](https://github.com/riccardopinato/GalleryDrift/actions/runs/48800789565) PASS (non Play). Restano test fisici del cestino e accesso limitato, oltre 5.060 media, background/batteria, precision-recall e scelta esplicita sul default-on ML Kit. **No merge delle tre PR applicative**.
+
+I riferimenti PR A6.1 restano nel ledger come fotografia storica; lo stato aggiornato è `a62` dentro [A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json](A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json). Nessuna nuova CAP o associazione.

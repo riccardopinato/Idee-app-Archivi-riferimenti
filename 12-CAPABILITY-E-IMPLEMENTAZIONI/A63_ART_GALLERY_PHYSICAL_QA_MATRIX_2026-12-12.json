@@ -1,0 +1,871 @@
+{
+  "schema_version": 1,
+  "phase": "A6.3",
+  "audit_date": "2026-12-12",
+  "source_scope": "PR_HEAD_CI_AND_ANDROID_DEVICE_QA_NOT_YET_PERFORMED",
+  "repos": {
+    "ArtDrift": {
+      "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+      "pr": 136,
+      "head": "081383362b0922bb9cb61b63f5f6d25e63bf0437",
+      "android_run": 48800586680,
+      "android_conclusion": "PASS",
+      "web_run": 48800587002,
+      "web_conclusion": "PASS",
+      "editorial_delta_run": 48800586712,
+      "editorial_delta_conclusion": "PASS",
+      "museum_nondeploy_run": 48800586650,
+      "museum_nondeploy_conclusion": "PASS",
+      "android_artifact_id": 16528644652,
+      "artifact_name": "ArtDrift-Android-ARM64-internal-552689fa5c6f5cd25a4a6c19cfa6939719b0ee5b",
+      "artifact_bytes": 43049908
+    },
+    "GalleryDrift": {
+      "repository": "riccardopinato/GalleryDrift",
+      "pr": 12,
+      "head": "2152624cc0abd46e3137ec474dbd6169bdc3a33c",
+      "android_run": 48800789622,
+      "android_conclusion": "PASS",
+      "paperwork_run": 48800789565,
+      "paperwork_conclusion": "PASS",
+      "android_artifact_id": 16530137910,
+      "artifact_name": "GalleryDrift-ARM64-internal-0984933ee8114a7b2016425ce5f25bdd6b9e976a",
+      "artifact_bytes": 17085751
+    },
+    "CoreUpgradeCandidate": {
+      "repository": "riccardopinato/GalleryDrift",
+      "pr": 30,
+      "head": "76e851a9c62a1bd2c5fbb1aa84b17c08a918b300",
+      "android_run": 48774957539,
+      "android_conclusion": "PASS",
+      "merged": false,
+      "physical_qa": "NOT_RUN"
+    }
+  },
+  "device_fixtures": [
+    {
+      "id": "D1",
+      "target": "Android 11–13, representative Xiaomi or other mid-range Android",
+      "status": "NEEDS_DEVICE"
+    },
+    {
+      "id": "D2",
+      "target": "Android 14+ with READ_MEDIA_VISUAL_USER_SELECTED partial access",
+      "status": "NEEDS_DEVICE"
+    },
+    {
+      "id": "D3",
+      "target": "Second OEM (Pixel/Samsung) or separate removable SD provider, if available",
+      "status": "NEEDS_DEVICE"
+    },
+    {
+      "id": "D4",
+      "target": "Low-RAM / energy constrained profile for 10k+ corpus",
+      "status": "NEEDS_DEVICE"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "MEDIA-MINI",
+      "contents": "Only disposable synthetic/sample test photos/videos + clearly distinct selected/unselected albums; no personal originals.",
+      "status": "NEEDS_PREPARATION"
+    },
+    {
+      "id": "MEDIA-LARGE",
+      "contents": "At least 5,060 media and optional 10,001 item album; includes file clearly recognizable at index 1501.",
+      "status": "NEEDS_PREPARATION"
+    },
+    {
+      "id": "SEARCH-LABELED",
+      "contents": "Annotated cat/dog/non-cat mixed images with independently expected TP/FP/FN to calculate precision/recall.",
+      "status": "NEEDS_PREPARATION"
+    },
+    {
+      "id": "ART-RIGHTS",
+      "contents": "Exact museum source identifiers, per-image rights provenance, six-language fact sample and doppelganger pair review.",
+      "status": "NEEDS_PREPARATION"
+    }
+  ],
+  "rules": [
+    "No real user media for destructive tests; only disposable synthetic fixtures.",
+    "Internal debug/test signature differs from stable signed release; do not uninstall or overwrite installed user app unless identity matches.",
+    "QA status NOT_RUN never promoted by CI PASS.",
+    "Capture only safe metadata/logs; do not upload private device photo/video or credentials.",
+    "Any failed P0 means HOLD app merge or release until fixed and retested.",
+    "Background/default-on indexing requires explicit product/privacy decision, not inferred approval."
+  ],
+  "results": {
+    "total": 48,
+    "gallery": 32,
+    "art": 16,
+    "not_run": 48,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 0,
+    "merge_allowed": false,
+    "store_ready": false
+  },
+  "tests": [
+    {
+      "id": "G-01",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Installazione isolata",
+      "steps": "Installare l'APK interno su dispositivo secondario o profilo di test senza sostituire un'installazione firmata con altra chiave.",
+      "expected": "Avvio senza crash; package verificato e nessuna cancellazione preventiva di dati reali.",
+      "evidence_required": [
+        "screenshot",
+        "adb_package",
+        "signer"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-02",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Compatibilità aggiornamento firma",
+      "steps": "Confrontare package/versionCode/certificato di un'installazione preesistente con l'APK di CI, senza forzare l'upgrade.",
+      "expected": "Se certificati diversi, NON installare sopra l'app esistente; test migrazione solo con firma identica e versionCode crescente.",
+      "evidence_required": [
+        "signer_comparison"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-03",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Privacy selezione cartelle",
+      "steps": "Concedere accesso, selezionare una cartella test e lasciare non selezionata una seconda cartella con immagini distintive.",
+      "expected": "Il canvas mostra solo contenuti autorizzati delle cartelle selezionate.",
+      "evidence_required": [
+        "screen_recording"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-04",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Permesso negato",
+      "steps": "Su installazione pulita negare le richieste media e aprire il canvas.",
+      "expected": "Nessun crash né foto non autorizzate; istruzioni e impostazioni recuperabili.",
+      "evidence_required": [
+        "screen_recording",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-05",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Permessi parziali Android 14+",
+      "steps": "Su dispositivo compatibile concedere accesso solo a elementi scelti, poi ampliare.",
+      "expected": "Vengono visualizzati solo gli elementi consentiti; aggiunte rilevate senza duplicati.",
+      "evidence_required": [
+        "screen_recording",
+        "android_version"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-06",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Revoca permessi",
+      "steps": "Revocare l'accesso foto/video dalle impostazioni Android con app in pausa; tornare.",
+      "expected": "UI ricarica in modo sicuro e smette di mostrare contenuti non accessibili.",
+      "evidence_required": [
+        "screen_recording",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-07",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Album oltre 800 foto",
+      "steps": "Usare una cartella test con oltre 800 immagini, includendo un file riconoscibile dopo l'indice 800.",
+      "expected": "Elemento visibile e ricercabile; ordine e navigazione corretti.",
+      "evidence_required": [
+        "count",
+        "screen_recording"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-08",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Scansione 5.060+ media",
+      "steps": "Con cartelle di prova contenenti almeno 5.060 elementi, caricare elenco e ricerca.",
+      "expected": "Raggiungibili anche gli ultimi elementi, senza omissione sistematica o OOM.",
+      "evidence_required": [
+        "counts",
+        "logcat",
+        "memory_record"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-09",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Album oltre 10.000 media",
+      "steps": "Su dispositivo/dataset disponibile caricare almeno 10.001 media selezionati.",
+      "expected": "Scansione terminata senza blocco permanente, dati non troncati e vista navigabile.",
+      "evidence_required": [
+        "counts",
+        "memory_record"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-10",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Cambio media esterno",
+      "steps": "Con app aperta creare, rinominare e spostare foto da altra app; ritornare.",
+      "expected": "Le modifiche sono riconciliate senza doppioni, foto fantasma o perdere preferiti validi.",
+      "evidence_required": [
+        "before_after_video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-11",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Album mutato durante viewer",
+      "steps": "Aprire un'immagine, spostarla/eliminarla altrove, scorrere avanti e indietro.",
+      "expected": "Il viewer non apre immagini diverse dalla selezionata senza avviso; rileva stato obsoleto e rientra in sicurezza.",
+      "evidence_required": [
+        "video",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-12",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Camera e preferiti dopo riavvio",
+      "steps": "Impostare posizione canvas e preferiti, chiudere/rilanciare l'app.",
+      "expected": "Stato persistito dove previsto; preferiti conservati su elementi esistenti.",
+      "evidence_required": [
+        "before_after_screens"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-13",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Decodifica 48MP/EXIF",
+      "steps": "Aprire immagini 12MP e 48MP, HEIC e orientamento EXIF quando supportati.",
+      "expected": "Orientamento corretto, zoom leggibile e nessun crash/OOM.",
+      "evidence_required": [
+        "screen_recording",
+        "memory_record"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-14",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Video locale",
+      "steps": "Riprodurre video brevi/lunghi, pausare, effettuare seek e cambiare app.",
+      "expected": "Playback coerente e stop/ripresa controllata; nessun upload.",
+      "evidence_required": [
+        "screen_recording"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-15",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Video formato non supportato",
+      "steps": "Aprire video di test in codec non supportato.",
+      "expected": "Fallback/errore esplicito, non crash o audio inatteso.",
+      "evidence_required": [
+        "screen_recording",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-16",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Cestino richiesta annullata",
+      "steps": "Spostare un'immagine di prova nel cestino e negare il dialogo di sistema.",
+      "expected": "Nessuna rimozione dall'app o dal media store senza consenso.",
+      "evidence_required": [
+        "screen_recording",
+        "source_exists"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-17",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Cestino richiesta approvata",
+      "steps": "Spostare un'immagine sacrificabile nel cestino, approvare il sistema.",
+      "expected": "Risultato verificato, elemento non più visibile tra media attivi, presente in cestino se OS accessibile.",
+      "evidence_required": [
+        "screen_recording",
+        "before_after"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-18",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Ripristino cestino",
+      "steps": "Ripristinare dal cestino di sistema una foto di prova.",
+      "expected": "Torna tra media attivi senza duplicazioni; il codice non dichiara ripristino senza riscontro.",
+      "evidence_required": [
+        "screen_recording",
+        "before_after"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-19",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Eliminazione definitiva",
+      "steps": "Solo su media sintetico sacrificial: chiedere eliminazione definitiva e prima annullare, poi approvare.",
+      "expected": "Doppia conferma, nessun effetto al rifiuto; dopo l'approvazione risultato verificato.",
+      "evidence_required": [
+        "screen_recording",
+        "before_after"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-20",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Batch cestino parziale",
+      "steps": "Selezionare oltre 50 media di test; approvare primo blocco e rifiutare il successivo.",
+      "expected": "Solo gli ID confermati sono rimossi, gli altri restano accessibili e selezionati.",
+      "evidence_required": [
+        "video",
+        "counts"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-21",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Limite cestino 100",
+      "steps": "Tentare selezione >100 elementi nel cestino di sistema.",
+      "expected": "Controllo limite fino a 100 per richiesta e nessuna operazione fuori insieme selezionato.",
+      "evidence_required": [
+        "video",
+        "counts"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-22",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "MediaStore OEM e SD",
+      "steps": "Su due OEM e storage secondario se disponibile, enumerare cestino e tentare ripristino approvato.",
+      "expected": "Nessun accesso oltre permessi; limiti del provider mostrati chiaramente.",
+      "evidence_required": [
+        "device_matrix",
+        "video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-23",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Indicizzazione default e consenso",
+      "steps": "Installazione pulita: verificare valore predefinito e schedulazione ML Kit senza toccare impostazioni.",
+      "expected": "Registrare comportamento reale; **BLOCK release** finché proprietario prodotto decide esplicitamente opt-in e disclosure.",
+      "evidence_required": [
+        "screen_recording",
+        "workmanager_info"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-24",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Disattivazione indicizzazione",
+      "steps": "Disattivare indicizzazione, interrompere/rilanciare app e verificare job futuri.",
+      "expected": "Nessun nuovo job visuale non richiesto; scelta preservata.",
+      "evidence_required": [
+        "workmanager_info",
+        "settings_screens"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-25",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Background e reboot",
+      "steps": "Avviare indicizzazione locale di 5.060+ foto test, mandare in background e riavviare dispositivo.",
+      "expected": "Ripresa coerente con scheduling OS, niente loop infinito, indice non corrotto.",
+      "evidence_required": [
+        "logcat",
+        "workmanager_info",
+        "counts"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-26",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Limiti batteria e memoria",
+      "steps": "Ripetere scansione con batteria bassa, storage basso e device low-RAM.",
+      "expected": "Vincoli WorkManager rispettati, nessun OOM e recupero dopo restrizioni.",
+      "evidence_required": [
+        "memory",
+        "thermal",
+        "battery_stats"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-27",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Precision/recall label",
+      "steps": "Su corpus annotato con gatti, cani e negativi, cercare gatto/felino/cane e parole non in dizionario.",
+      "expected": "Misurare TP/FP/FN/precision/recall e copertura; non dichiarare Lens/riconoscimento universale.",
+      "evidence_required": [
+        "label_matrix",
+        "query_results"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-28",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Ricerca metadati senza ML",
+      "steps": "Disattivare indicizzazione; cercare nomi file/cartella e file dopo indice 1500.",
+      "expected": "Ricerca lessicale funzionante su tutto il set accessibile.",
+      "evidence_required": [
+        "screen_recording",
+        "counts"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-29",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Backup preferenze valido",
+      "steps": "Esportare preferenze test, azzerare solo ambiente di prova, importare e riaprire.",
+      "expected": "ID cartelle, preferiti, lingua e camera recuperati; nessuna foto copiata nel backup.",
+      "evidence_required": [
+        "backup_hash",
+        "before_after"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-30",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Backup corrotto / non fidato",
+      "steps": "Modificare SHA/JSON del backup test e provare ripristino.",
+      "expected": "Rifiuto atomico, dati presenti intatti, nessuna applicazione di backup parziale.",
+      "evidence_required": [
+        "error_screen",
+        "before_after"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-31",
+      "app": "GalleryDrift",
+      "priority": "P1",
+      "title": "Lingue/Accessibilità",
+      "steps": "Provare it/en/es/fr/de/pt, font grande e TalkBack, 360dp.",
+      "expected": "Azioni distruttive e permessi leggibili, nessun controllo essenziale fuori schermo.",
+      "evidence_required": [
+        "screenshots",
+        "talkback_record"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "G-32",
+      "app": "GalleryDrift",
+      "priority": "P0",
+      "title": "Rete / dati personali",
+      "steps": "Con album test e rete monitorata verificare richieste runtime e log (senza catturare foto personali).",
+      "expected": "Nessun upload intenzionale di immagini/identificatori via codice applicativo; richieste di SDK terzi inventariate separatamente.",
+      "evidence_required": [
+        "network_inventory",
+        "sdk_list"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-01",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Installazione isolata Art",
+      "steps": "Usare APK interno su dispositivo/profilo di test con package e firma verificati.",
+      "expected": "Nessun crash, dati esistenti non sovrascritti da firma diversa.",
+      "evidence_required": [
+        "signer",
+        "launch_video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-02",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Pan/zoom/fling canvas",
+      "steps": "Trascinare canvas, pinch avanti/indietro e fling su mosaico denso.",
+      "expected": "Hit-test e ancoraggio coerenti, senza tiles fantasma.",
+      "evidence_required": [
+        "video",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-03",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Ritorno camera salvata",
+      "steps": "Impostare viewport non centrale, chiudere e riaprire.",
+      "expected": "Posizione e scala persistono secondo contratto dell'app.",
+      "evidence_required": [
+        "before_after_video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-04",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Prestazioni scroll",
+      "steps": "Scorrere rapidamente e cambiare zoom su molte opere con profiler.",
+      "expected": "Nessun crash/OOM; raccolti frame timings e picco memoria per decisione di prodotto.",
+      "evidence_required": [
+        "fps",
+        "memory",
+        "video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-05",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Offline opere esistenti",
+      "steps": "Senza rete navigare le opere già incorporate e aprire dettagli disponibili offline.",
+      "expected": "Anteprime locali e metadati previsti accessibili; download HD non inventato.",
+      "evidence_required": [
+        "offline_video"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-06",
+      "app": "ArtDrift",
+      "priority": "P1",
+      "title": "Ricerca museale",
+      "steps": "Con rete provare ricerca locale e ricerca on demand Met/Cleveland; poi negare rete.",
+      "expected": "Risultati filtrati secondo fonti e diritti, errori rete leggibili.",
+      "evidence_required": [
+        "queries",
+        "screens"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-07",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Provenienza e licenze",
+      "steps": "Campionare opere attuali con ID museali, fonte, attribuzioni e licenze.",
+      "expected": "Dichiarazioni validate contro fonte, nessun nuovo diritto immagine dedotto dal modello.",
+      "evidence_required": [
+        "source_evidence_matrix"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-08",
+      "app": "ArtDrift",
+      "priority": "P1",
+      "title": "Sei lingue UI e schede",
+      "steps": "Passare it/en/es/fr/de/pt e aprire schede lunghe.",
+      "expected": "Testo non troncato e fatti coerenti nei dati effettivamente pubblicati.",
+      "evidence_required": [
+        "screenshots",
+        "text_review"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-09",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Doppelgänger interattivo",
+      "steps": "Giocare con coppie offline e controlli di risposta, uscita e ripresa.",
+      "expected": "UI navigabile e dati coerenti; qualità sosia e diritti valutati separatamente.",
+      "evidence_required": [
+        "video",
+        "pair_review"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-10",
+      "app": "ArtDrift",
+      "priority": "P1",
+      "title": "Accessibilità/visual",
+      "steps": "Verificare 360dp, font grandi, landscape dove previsto e contrasto.",
+      "expected": "Controlli e informazioni fondamentali raggiungibili.",
+      "evidence_required": [
+        "screenshots",
+        "talkback"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-11",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Pilota Walters non pubblicato",
+      "steps": "Confrontare dati runtime del main e report PR #136 di 100 record/six locales.",
+      "expected": "Nessuna nuova opera o immagine compare per il solo adapter; report mode SOURCE_ONLY_NO_PUBLISH.",
+      "evidence_required": [
+        "runtime_manifest_diff",
+        "report"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-12",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Delta singola lingua",
+      "steps": "Nel test non pubblicante modificare solo una lingua di un record di fixture.",
+      "expected": "Si invalida solo la locale attesa; altre 5 riutilizzate.",
+      "evidence_required": [
+        "qa_report_diff"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-13",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Revision facts/source",
+      "steps": "Nel test fonte modificare fingerprint di un record fixture.",
+      "expected": "Tutte le 6 locali entrano in QA, senza pubblicazione automatica.",
+      "evidence_required": [
+        "qa_report_diff"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-14",
+      "app": "ArtDrift",
+      "priority": "P0",
+      "title": "Diritti editoriale Walters",
+      "steps": "Verificare per ogni record destinato a eventuale pubblicazione fonte dati, licenza immagine e review del testo.",
+      "expected": "Mai dedurre licenza/approvazione dai 100 record source-only; blocco publishing finché check separati.",
+      "evidence_required": [
+        "rights_registry"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-15",
+      "app": "ArtDrift",
+      "priority": "P1",
+      "title": "Confine Core condiviso",
+      "steps": "Verificare stessa versione canonical Drift Core e assenza di copia del canvas su Gallery.",
+      "expected": "Sorgenti Core invariati dalla PR #136 e Gallery main invariato.",
+      "evidence_required": [
+        "git_tree_diff"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    },
+    {
+      "id": "A-16",
+      "app": "ArtDrift",
+      "priority": "P1",
+      "title": "Errori/controlli app",
+      "steps": "Passare da canvas a cerca/dettagli/gioco e tornare; sospendere/riprendere app.",
+      "expected": "Nessuna perdita di stato o rotte bloccate.",
+      "evidence_required": [
+        "video",
+        "logcat"
+      ],
+      "status": "NOT_RUN",
+      "device_id": null,
+      "apk_sha256": null,
+      "notes": null
+    }
+  ]
+}
