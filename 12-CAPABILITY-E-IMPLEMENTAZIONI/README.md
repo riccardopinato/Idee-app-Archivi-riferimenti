@@ -2,7 +2,7 @@
 
 ## 12/12/2026 — Wave A6.4: GalleryDrift privacy opt-in (solo ramo Draft)
 
-[**Audit default-off e collaudo privacy su Android**](A64_GALLERY_OPTIN_PRIVACY_2026-12-12.md) · [Matrice fisica 48 casi aggiornata](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Nella PR Gallery [#12](https://github.com/riccardopinato/GalleryDrift/pull/12) il default implicito ON è sostituito da **OFF fino a consenso esplicito** (6 lingue), job preesistenti cancellati se non autorizzati, analisi manuale in primo piano e cancellazione effettiva delle etichette locali. **Source-only: test device 48 NOT_RUN, Play e release non approvati.**
+[**Audit default-off e collaudo privacy su Android**](A64_GALLERY_OPTIN_PRIVACY_2026-12-12.md) · [Matrice fisica 48 casi aggiornata](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Nella PR Gallery [#12](https://github.com/riccardopinato/GalleryDrift/pull/12) il default implicito ON è sostituito da **OFF fino a consenso esplicito** (6 lingue), job preesistenti cancellati se non autorizzati, analisi manuale in primo piano e cancellazione effettiva delle etichette locali. **CI exact-head della PR Gallery #12 PASS** ([run Android 48975435408](https://github.com/riccardopinato/GalleryDrift/actions/runs/48975435408), APK ARM64 interno, firma di test); **test device 48 NOT_RUN, Play e release non approvati.**
 
 ## 12/12/2026 — Wave A6.3: APK CI finali e 48 prove fisiche ancora aperte
 
