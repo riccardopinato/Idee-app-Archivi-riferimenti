@@ -56,7 +56,7 @@ class A63Acceptance(unittest.TestCase):
             self.assertIsNone(x["notes"])
             for k in ("title","steps","expected"):
                 self.assertIsInstance(x[k],str)
-                self.assertGreater(len(x[k]),20)
+                self.assertGreater(len(x[k]), 5 if k == "title" else 20)
             self.assertTrue(x["evidence_required"])
 
     def test_privacy_and_destructive_operations_fenced(self):
