@@ -480,7 +480,7 @@
       "priority": "P0",
       "title": "Disattivazione indicizzazione",
       "steps": "Dopo attivazione esplicita, disattivare, verificare cancelByTag, interrompere/rilanciare l'app e riavviare il telefono. Verificare che etichette già scritte siano conservate fino al comando Cerca → Cancella indice visivo; confermare il comando e verificare che foto e video non vengano rimossi.",
-      "expected": "La preferenza false è persistita prima della cancellazione dei job; nessuna elaborazione automatica ulteriore dopo disattivazione; i job vecchi vengono cancellati alla successiva inizializzazione se mancava consenso. Cancella indice rimuove solo etichette locali dopo conferma, preservando media originali.",
+      "expected": "La preferenza false è persistita prima della cancellazione dei job; nessuna elaborazione automatica ulteriore dopo disattivazione; i job vecchi vengono cancellati alla successiva inizializzazione se mancava consenso. Cancella indice rimuove solo etichette locali dopo conferma, preservando media originali. I processi isolati rileggono lo stato persistito prima di lavorare, non la cache in memoria.",
       "evidence_required": [
         "workmanager_info",
         "settings_screens",
@@ -878,7 +878,7 @@
     "date": "2026-12-12",
     "repository": "riccardopinato/GalleryDrift",
     "pr": 12,
-    "head_at_source_change": "6e838939bc380855093461ecee2ba0e5e53e7812",
+    "head_at_source_change": "9879d081a2acdc32bbd64817f4cf2c7038b71d0c",
     "implementation": "SOURCE_ONLY_DEFAULT_OFF_EXPLICIT_CONSENT_MANUAL_FOREGROUND_LOCAL_CLEAR",
     "physical_status": "NOT_RUN",
     "app_main_unchanged": true,
