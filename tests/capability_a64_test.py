@@ -36,17 +36,15 @@ class A64Privacy(unittest.TestCase):
 
     def test_exact_head_ci_pass_and_release_still_blocked(self):
         a=self.audit["a64"]
-        self.assertIn(a["android_ci_conclusion"],("PENDING","PASS"))
-        if a["android_ci_conclusion"]=="PASS":
-            self.assertIsInstance(a["android_ci_run"],int)
-            self.assertGreater(a["android_ci_run"],0)
-        else:
-            # Pending is allowed for DRAFT audit evidence only, never merge
-            # or claim source CI as green before the workflow finishes.
-            self.assertIsNone(a["android_ci_run"])
-            self.assertTrue(a["pr_still_draft"])
-            self.assertFalse(a["merged"])
-            self.assertEqual(a["physical_acceptance"],"NOT_RUN")
+        self.assertEqual(a["android_ci_conclusion"],"PASS")
+        self.assertEqual(a["android_ci_run"],48975435408)
+        self.assertEqual(a["head_verified"],"9879d081a2acdc32bbd64817f4cf2c7038b71d0c")
+        self.assertIn(str(a["android_ci_run"]),a["android_ci_url"])
+        self.assertEqual(a["android_artifact"]["id"],16617113798)
+        self.assertGreater(a["android_artifact"]["zip_bytes"],17000000)
+        self.assertEqual(a["android_artifact"]["signature"],"INTERNAL_TEST_NOT_STABLE_RELEASE")
+        self.assertEqual(a["device_tests_executed"],0)
+        self.assertEqual(a["gate"],"CI_GREEN_SOURCE_ONLY_DEVICE_HOLD")
         self.assertFalse(a["merged"])
         self.assertTrue(a["pr_still_draft"])
         self.assertTrue(a["main_unchanged"])
