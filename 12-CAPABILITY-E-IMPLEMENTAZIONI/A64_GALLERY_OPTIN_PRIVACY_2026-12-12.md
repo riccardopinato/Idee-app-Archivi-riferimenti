@@ -6,8 +6,8 @@
 
 | Comportamento | Prima della modifica | Candidato A6.4 |
 |---|---|---|
-| Prima installazione o preferenza mancante | `getBool(...) != false`: analisi automatica **ON** | `optedIn(getBool(...)) == true`: **OFF** |
-| Job preesistenti di migrazione implicit-on | Potenzialmente schedulati senza scelta | All'avvio `cancelByTag` quando consenso assente/revocato; dispatcher ricontrolla il consenso |
+| Prima installazione, preferenza mancante o vecchio ON senza nuovo consenso | `getBool(...) != false`: analisi automatica **ON** | **OFF**, a meno che entrambi `gallerydrift.autotag.enabled=true` e `gallerydrift.autotag.consent.v1=true` siano presenti |
+| Job preesistenti di migrazione, incluso vecchio true senza consenso versionato | Potenzialmente schedulati senza scelta | All'avvio `cancelByTag` quando consenso assente/revocato; dispatcher ricontrolla il consenso |
 | Attivazione | Switch immediato | Conferma esplicita, **6 lingue**, solo dopo si salva `true` e si schedulano i job |
 | Disattivazione | Memorizzata e cancel | Memorizza `false` **prima** di cancellare; controlli fail-closed e rollback su errore di scheduling |
 | Ricerca “Analizza foto” | Schedulava WorkManager e non agiva senza flag automatico | Analisi **manuale in primo piano**, massimo 48 immagini per pressione, senza job periodici |
@@ -22,7 +22,7 @@
 
 1. **G-23A — Fresh install:** aprire Impostazioni senza toccare l'interruttore. Deve essere OFF; nessun job automatico WorkManager. Selezionare una cartella e controllare che rimanga OFF.
 2. **G-23B — Scansione manuale:** Cercare → Analizza foto, con interruttore OFF. Devono essere elaborate al massimo 48 immagini per invocazione senza iscrizione a job ricorrenti.
-3. **G-23C — Consenso negativo:** Impostazioni → switch ON → Annulla (o chiusura dialogo). Lo switch rimane OFF e non vengono creati job.
+3. **G-23C — Consenso negativo e migrazione:** Impostazioni → switch ON → Annulla (o chiusura dialogo). Lo switch rimane OFF e non vengono creati job. Anche un vecchio `enabled=true` privo di `consent.v1=true` richiede un nuovo consenso.
 4. **G-23D — Consenso positivo:** riprovare → confermare. Solo allora si può pianificare una scansione locale a piccoli lotti con vincoli batteria/storage.
 5. **G-24A — Revoca:** switch OFF, terminare/riavviare app e telefono. Non devono ripartire job automatici; le etichette già generate devono rimanere consultabili finché non vengono cancellate.
 6. **G-24B — Eliminazione indice:** Ricerca → Cancella indice visivo → Annulla (nessun effetto), poi Conferma (spariscono solo le etichette; immagini originali conservate).
