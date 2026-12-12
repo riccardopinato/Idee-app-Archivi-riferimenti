@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-02",
   "sourceRepository": "riccardopinato/Idee-app-Archivi-riferimenti",
-  "factoryBaselineSha": "0d4e260924b6529be0f4fd87f1fa619c64c52049",
+  "factoryBaselineSha": "44bdca48b0c27ee4692780ff666102dac2221b2b",
   "sourceMainSha": "559a13508558948ce57e91fe14df492328bdeb0d",
   "scope": "Only public repository metadata. No private repository names, credentials or sensitive content.",
   "evidenceLegend": {
@@ -147,7 +147,20 @@
           "evidence": "VERCEL_READY"
         }
       ],
-      "packages": []
+      "packages": [
+        {
+          "label": "NGA FT IA 4.3 · Android ARM64 test interno · 4ea22f8",
+          "url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/46926078921",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "observedAt": "2026-12-02",
+          "sourceSha": "4ea22f8c5e8a62f887e60328629f56c723b68421",
+          "artifactId": 15632305299,
+          "artifactSha256": "76c2fd3e2f9ef610827c7e981ffbf58089583ea0f4efd65eae9a081e259f5426",
+          "rightsReviewStatus": "7_HOLD_PACKAGE_EXCLUDED",
+          "distribution": "INTERNAL_TEST_ONLY"
+        }
+      ]
     },
     {
       "id": "Battery_Guard",
