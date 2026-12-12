@@ -19,6 +19,7 @@ on:
       - "tests/capability_a6_test.py"
       - "tests/capability_a62_test.py"
       - "tests/capability_a63_test.py"
+      - "tests/capability_a64_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -53,6 +54,7 @@ on:
       - "tests/capability_a6_test.py"
       - "tests/capability_a62_test.py"
       - "tests/capability_a63_test.py"
+      - "tests/capability_a64_test.py"
       - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
@@ -111,6 +113,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'capability_a62_test.py' -v
       - name: A6.3 exact PR CI run linkage and 48 unrun physical QA invariants
         run: python3 -m unittest discover -s tests -p 'capability_a63_test.py' -v
+      - name: A6.4 Gallery background photo privacy opt-in and 48 unrun QA tests
+        run: python3 -m unittest discover -s tests -p 'capability_a64_test.py' -v
       - name: Validate ML intake registry and links
         run: python3 scripts/validate_ml_intake.py
       - name: Test evidence state promotions
