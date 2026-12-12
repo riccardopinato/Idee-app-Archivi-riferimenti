@@ -663,7 +663,7 @@
     "scope": "GALLERY_ONLY background auto-label consent gate on draft PR #12; existing Art/Core source unchanged",
     "repo": "riccardopinato/GalleryDrift",
     "pr": 12,
-    "head_at_review": "6e838939bc380855093461ecee2ba0e5e53e7812",
+    "head_at_review": "9879d081a2acdc32bbd64817f4cf2c7038b71d0c",
     "main_unchanged": true,
     "pr_still_draft": true,
     "merged": false,
@@ -693,6 +693,7 @@
     "source_only_not_released": true,
     "capability_promotions": 0,
     "consent_key": "gallerydrift.autotag.consent.v1",
-    "legacy_true_behavior": "NOT_TRUSTED_RECONFIRM_REQUIRED"
+    "legacy_true_behavior": "NOT_TRUSTED_RECONFIRM_REQUIRED",
+    "worker_cache": "RELOAD_SHARED_PREFERENCES_BEFORE_EACH_AUTOMATIC_JOB"
   }
 }
