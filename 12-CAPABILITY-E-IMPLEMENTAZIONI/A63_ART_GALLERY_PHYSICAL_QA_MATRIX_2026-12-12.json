@@ -460,11 +460,14 @@
       "app": "GalleryDrift",
       "priority": "P0",
       "title": "Indicizzazione default e consenso",
-      "steps": "Installazione pulita: verificare valore predefinito e schedulazione ML Kit senza toccare impostazioni.",
-      "expected": "Registrare comportamento reale; **BLOCK release** finché proprietario prodotto decide esplicitamente opt-in e disclosure.",
+      "steps": "Installazione pulita con una cartella test: verificare auto-tag OFF e nessun job; selezionare cartella e controllare che non partano job; usare Analizza foto per una sola batch locale senza attivare WorkManager; provare dialogo consenso ANNULLA, poi ACCETTA, in tutte le sei lingue. Verificare anche la riapertura di una vecchia installazione senza preferenza esplicita.",
+      "expected": "Default OFF quando manca gallerydrift.autotag.enabled; nessun job WorkManager automatico su nuova installazione né su cartella selezionata. Analisi manuale una batch <=48 senza job periodici. Solo un consenso affermativo esplicito abilita la preferenza true e i job; annullamento non la abilita. QA dispositivo ancora NOT_RUN.",
       "evidence_required": [
-        "screen_recording",
-        "workmanager_info"
+        "settings_screens",
+        "consent_video",
+        "workmanager_info",
+        "batch_count",
+        "android_version"
       ],
       "status": "NOT_RUN",
       "device_id": null,
@@ -476,11 +479,13 @@
       "app": "GalleryDrift",
       "priority": "P0",
       "title": "Disattivazione indicizzazione",
-      "steps": "Disattivare indicizzazione, interrompere/rilanciare app e verificare job futuri.",
-      "expected": "Nessun nuovo job visuale non richiesto; scelta preservata.",
+      "steps": "Dopo attivazione esplicita, disattivare, verificare cancelByTag, interrompere/rilanciare l'app e riavviare il telefono. Verificare che etichette già scritte siano conservate fino al comando Cerca → Cancella indice visivo; confermare il comando e verificare che foto e video non vengano rimossi.",
+      "expected": "La preferenza false è persistita prima della cancellazione dei job; nessuna elaborazione automatica ulteriore dopo disattivazione; i job vecchi vengono cancellati alla successiva inizializzazione se mancava consenso. Cancella indice rimuove solo etichette locali dopo conferma, preservando media originali.",
       "evidence_required": [
         "workmanager_info",
-        "settings_screens"
+        "settings_screens",
+        "index_before_after",
+        "media_originals_unchanged"
       ],
       "status": "NOT_RUN",
       "device_id": null,
@@ -867,5 +872,24 @@
       "apk_sha256": null,
       "notes": null
     }
-  ]
+  ],
+  "a64_privacy_gate": {
+    "phase": "A6.4",
+    "date": "2026-12-12",
+    "repository": "riccardopinato/GalleryDrift",
+    "pr": 12,
+    "head_at_source_change": "58edafdf9e098cf0fbbd325db53c2096e9c81d1e",
+    "implementation": "SOURCE_ONLY_DEFAULT_OFF_EXPLICIT_CONSENT_MANUAL_FOREGROUND_LOCAL_CLEAR",
+    "physical_status": "NOT_RUN",
+    "app_main_unchanged": true,
+    "feature_merge": false,
+    "google_play_compliance": "NOT_VERIFIED",
+    "required_cases": [
+      "G-23",
+      "G-24",
+      "G-25",
+      "G-27",
+      "G-32"
+    ]
+  }
 }
