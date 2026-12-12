@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "scope": "44 accessible owner repositories: 44 authenticated default-branch HEAD SHA checked on 2026-12-10; preserves 2 historical aliases/repositories not accessible in owner listing (app-fotografia, In-Cucina-con-gli-Anime), with stale HEAD explicitly marked; 46 total records. HEAD-only inventory is not source feature audit, CI/device/release evidence, canonical product decision or donor certification. App Factory Core main pinned @24971bfc4913d4d9be399c138185fb089e30c970. Archive self HEAD recorded pre-PR.",
   "repositories": [
     {
@@ -53,6 +53,12 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      },
+      "a42_scopes": {
+        "audit_date": "2026-12-11",
+        "new_proposals_triaged": 11,
+        "source_ledger": "12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json",
+        "no_auto_promotions": true
       }
     },
     {
@@ -163,11 +169,11 @@
       "name": "ArtDrift-Infinite-Art-Gallery",
       "default_branch": "main",
       "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
-      "head_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
-      "head_observed_at": "2026-12-10",
-      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
-      "access_status": "ACCESSIBLE_2026-12-10",
-      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "head_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+      "head_observed_at": "2026-12-11",
+      "current_check_level": "A6_PINNED_SOURCE_REVIEW_EXACT_HEAD_CI_PASS_NO_DEVICE",
+      "access_status": "ACCESSIBLE_2026-12-11",
+      "source_diff_status": "A6_CROSS_REPO_SCOPED_REVIEW_WITH_UNMERGED_PR_INSPECTION",
       "a4_review": {
         "audit_date": "2026-12-10",
         "scoped_findings": 5,
@@ -176,6 +182,20 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      },
+      "a6_review": {
+        "audit_date": "2026-12-11",
+        "previous_inventory_sha": "dac4e9267dcecb5ebc0d7c22605f42030536c709",
+        "head_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+        "scoped_findings": 5,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json",
+        "core_source_tree": "afc6fb44cef134f2cd82bc7a72fa200cbad48c55",
+        "ci_run_url": "https://github.com/riccardopinato/ArtDrift-Infinite-Art-Gallery/actions/runs/48773701226",
+        "ci_last_observed": "PASS",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "pr_staging_not_in_main": true
       }
     },
     {
@@ -310,11 +330,11 @@
       "name": "GalleryDrift",
       "default_branch": "main",
       "audit_scope": "SCOPED_A4_SOURCE_TEST_REUSE_CHECK",
-      "head_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
-      "head_observed_at": "2026-12-10",
-      "current_check_level": "SCOPED_SOURCE_TEST_MATCH_AND_EXACT_HEAD_CI_NO_DEVICE",
-      "access_status": "ACCESSIBLE_2026-12-10",
-      "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
+      "head_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+      "head_observed_at": "2026-12-11",
+      "current_check_level": "A6_PINNED_SOURCE_REVIEW_EXACT_HEAD_CI_PASS_NO_DEVICE",
+      "access_status": "ACCESSIBLE_2026-12-11",
+      "source_diff_status": "A6_CROSS_REPO_SCOPED_REVIEW_WITH_UNMERGED_PR_INSPECTION",
       "a4_review": {
         "audit_date": "2026-12-10",
         "scoped_findings": 5,
@@ -323,6 +343,20 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "EXACT_HEAD_SCOPED_CI"
+      },
+      "a6_review": {
+        "audit_date": "2026-12-11",
+        "previous_inventory_sha": "f8b19a5669c3149a60ffd0de04ec7c54aa588c60",
+        "head_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+        "scoped_findings": 5,
+        "evidence_path": "12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json",
+        "core_source_tree": "fdadea8e41e20fd60e42112ca9ef2a6ff1561f2d",
+        "ci_run_url": "https://github.com/riccardopinato/GalleryDrift/actions/runs/48762701358",
+        "ci_last_observed": "PASS",
+        "feature_completion_not_certified": true,
+        "physical_device_not_verified": true,
+        "store_not_verified": true,
+        "pr_staging_not_in_main": true
       }
     },
     {
@@ -416,7 +450,7 @@
       },
       "previous_head_sha": "ed5cada6bc0f04e68c3ababd0c1be84b9e271920",
       "source_diff_status": "A4_SCOPED_REVIEW_ONLY_NOT_FULL_REPO",
-      "current_check_level": "SCOPED_SOURCE_TEST_PRESENT_NO_EXACT_HEAD_FLUTTER_CI",
+      "current_check_level": "A42_SOURCE_AND_TEST_PINNED_FLUTTER_ANALYZE_FULL_SUITE_SUCCESS_NO_DEVICE",
       "access_status": "ACCESSIBLE_2026-12-10",
       "a4_review": {
         "audit_date": "2026-12-10",
@@ -426,6 +460,25 @@
         "physical_device_not_verified": true,
         "store_not_verified": true,
         "ci_grade": "NOT_EXACT_HEAD_FLUTTER_CI"
+      },
+      "a42_ci": {
+        "verified_at": "2026-12-11",
+        "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+        "workflow_head_sha": "7d81da2e5d9a25e810b640abbf25f5bdd0a85bf7",
+        "run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+        "full_analyze": "SUCCESS",
+        "flutter_full_test_suite": "SUCCESS",
+        "pubspec_lock_validated": true,
+        "source_pin_asserted": true,
+        "qa_pr_closed_unmerged": true,
+        "source_only": true,
+        "device_and_store_not_verified": true
+      },
+      "a42_scopes": {
+        "audit_date": "2026-12-11",
+        "new_proposals_triaged": 40,
+        "source_ledger": "12-CAPABILITY-E-IMPLEMENTAZIONI/A42_PROPOSAL_SOURCE_EVIDENCE_2026-12-11.json",
+        "no_auto_promotions": true
       }
     },
     {

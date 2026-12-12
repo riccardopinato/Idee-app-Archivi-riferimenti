@@ -33,6 +33,45 @@ def safe_path(path):
             and all(part not in ("", ".", "..") for part in path.split("/")))
 
 
+
+def pinned_historical_inventory_head(name, historical_sha, source):
+    """Allow a later immutable A6 snapshot without rewriting A4 historical evidence.
+
+    The current inventory head can advance only when its explicit A6 review
+    points back to the A4 SHA *and* to the immutable A6 source ledger. Mutating
+    the current head without amending the A6 ledger still fails closed.
+    """
+    if source is None:
+        return False
+    if source.get("head_sha") == historical_sha:
+        return True
+    if name not in ("ArtDrift-Infinite-Art-Gallery", "GalleryDrift"):
+        return False
+    review = source.get("a6_review")
+    if not isinstance(review, dict):
+        return False
+    evidence_file = BASE / "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
+    if not evidence_file.is_file():
+        return False
+    try:
+        evidence = json.loads(evidence_file.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return False
+    kind = "art" if name == "ArtDrift-Infinite-Art-Gallery" else "gallery"
+    pinned = evidence.get("main", {}).get(kind, {})
+    current = source.get("head_sha")
+    return (
+        SHA.fullmatch(str(current)) is not None
+        and review.get("previous_inventory_sha") == historical_sha
+        and review.get("head_sha") == current == pinned.get("sha")
+        and review.get("evidence_path") ==
+            "12-CAPABILITY-E-IMPLEMENTAZIONI/A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
+        and review.get("ci_run_url") == pinned.get("ci_run")
+        and review.get("ci_last_observed") == "PASS"
+        and review.get("physical_device_not_verified") is True
+    )
+
+
 def analyze(registry, inventory, audit):
     if (registry.get("schema_version") != 1
             or inventory.get("schema_version") != 1
@@ -54,7 +93,7 @@ def analyze(registry, inventory, audit):
             raise ValueError("Invalid A4 repository/commit")
         name = repo.split("/", 1)[1]
         source = repo_by_name.get(name)
-        if source is None or source.get("head_sha") != sha:
+        if not pinned_historical_inventory_head(name, sha, source):
             raise ValueError("Stale or unknown inventory HEAD for " + name)
         ci = app.get("ci_run_url")
         if ci is not None and (not CI_URL.fullmatch(ci)

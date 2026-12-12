@@ -10,6 +10,14 @@ on:
       - "scripts/build_catalog.py"
       - "scripts/reconcile_capability_evidence.py"
       - "scripts/a4_scoped_audit.py"
+      - "scripts/a42_scope_audit.py"
+      - "scripts/a43_source_audit.py"
+      - "tests/capability_a43_test.py"
+      - "tests/capability_a51_test.py"
+      - "tests/capability_a52_test.py"
+      - "tests/capability_a53_test.py"
+      - "tests/capability_a6_test.py"
+      - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
       - "scripts/build_status_views.py"
@@ -34,6 +42,14 @@ on:
       - "scripts/build_catalog.py"
       - "scripts/reconcile_capability_evidence.py"
       - "scripts/a4_scoped_audit.py"
+      - "scripts/a42_scope_audit.py"
+      - "scripts/a43_source_audit.py"
+      - "tests/capability_a43_test.py"
+      - "tests/capability_a51_test.py"
+      - "tests/capability_a52_test.py"
+      - "tests/capability_a53_test.py"
+      - "tests/capability_a6_test.py"
+      - "tests/capability_a42_test.py"
       - "tests/capability_a4_test.py"
       - "tests/capability_reconciliation_test.py"
       - "scripts/build_status_views.py"
@@ -71,6 +87,22 @@ jobs:
         run: python3 scripts/a4_scoped_audit.py --out "$RUNNER_TEMP/capability-a4.json"
       - name: A4 exact SHA and no-false-CI invariants
         run: python3 -m unittest discover -s tests -p 'capability_a4_test.py' -v
+      - name: A4.2 pinned proposal source/CI overlay (no CAP promotion)
+        run: python3 scripts/a42_scope_audit.py --out "$RUNNER_TEMP/capability-a42.json"
+      - name: A4.2 anti-duplicate and exact source evidence tests
+        run: python3 -m unittest discover -s tests -p 'capability_a42_test.py' -v
+      - name: Full A4.3 207-association anti-duplicate overlay
+        run: python3 scripts/a43_source_audit.py --out "$RUNNER_TEMP/capability-a43-all207.json"
+      - name: A4.3 no-false-absence/no-device and all-132 invariant tests
+        run: python3 -m unittest discover -s tests -p 'capability_a43_test.py' -v
+      - name: A5.1 all-33 source/UI/test/PR evidence-boundary invariant tests
+        run: python3 -m unittest discover -s tests -p 'capability_a51_test.py' -v
+      - name: A5.2 full 33-case proof gate and canonical status invariant tests
+        run: python3 -m unittest discover -s tests -p 'capability_a52_test.py' -v
+      - name: A5.3 all-33 pinned source decisions and canonical status invariants
+        run: python3 -m unittest discover -s tests -p 'capability_a53_test.py' -v
+      - name: A6 Art/Gallery ten-scope and immutable Core consumer gate tests
+        run: python3 -m unittest discover -s tests -p 'capability_a6_test.py' -v
       - name: Validate ML intake registry and links
         run: python3 scripts/validate_ml_intake.py
       - name: Test evidence state promotions

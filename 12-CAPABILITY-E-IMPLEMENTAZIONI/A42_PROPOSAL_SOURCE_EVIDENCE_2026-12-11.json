@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-11",
+  "factory_baseline_sha": "0e05783c15be1537b01661ffe9474075190777fc",
+  "authority": "PINNED_MAIN_SCOPED_SOURCE_TEST_CI_NO_DEVICE_NO_STORE",
+  "catalogue_baseline_sha": "54b0e524c2b71e65389cc0f559bd85552ce0259d",
+  "a4_predecessor": "A4_SCOPED_SOURCE_EVIDENCE_2026-12-10.json",
+  "notes_ci": {
+    "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+    "qa_workflow_head_sha": "7d81da2e5d9a25e810b640abbf25f5bdd0a85bf7",
+    "run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+    "conclusion": "SUCCESS",
+    "flutter_version": "3.47.9",
+    "steps": [
+      "assert_checkout_sha SUCCESS",
+      "pub_get_enforce_lockfile SUCCESS",
+      "flutter_analyze_no_pub SUCCESS",
+      "flutter_test_full_suite_no_pub SUCCESS"
+    ],
+    "qa_only_pr": "https://github.com/riccardopinato/Notes-Ecosistema/pull/112",
+    "qa_pr_closed_without_merge": true,
+    "app_source_changed": false
+  },
+  "findings": [
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0013",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/library.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/library_organization_test.dart"
+      ],
+      "implemented_scope": "Raccolte, ricerca locale con filtri/ordinamento, saved-search.",
+      "remaining_delta": "Verificare benchmark e navigazione reale; nessun claim globale sul dispositivo.",
+      "id": "A42-001",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0015",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/unified_retrieval.dart",
+        "flutter_app/lib/src/domain/library.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/library_organization_test.dart"
+      ],
+      "implemented_scope": "Indice di ricerca locale con filtri tipo/scope e ordinamento.",
+      "remaining_delta": "Regola ricerca con un carattere e ordine di tutte le entità non certificati.",
+      "id": "A42-002",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0016",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/library.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/library_organization_test.dart"
+      ],
+      "implemented_scope": "Gestione raccolte e filtri dell'archivio.",
+      "remaining_delta": "Non prova Inbox con categorie personalizzabili come dominio distinto.",
+      "id": "A42-003",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0027",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/quick_capture.dart",
+        "flutter_app/lib/src/domain/smart_capture.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/smart_capture_test.dart"
+      ],
+      "implemented_scope": "Contratto di ingresso cattura contenuti/testo con validazione e Web Clip.",
+      "remaining_delta": "Resta da provare share intent Android per testo/immagine/file su device.",
+      "id": "A42-004",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0028",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/visual_documents.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/whiteboard_viewport_test.dart"
+      ],
+      "implemented_scope": "Whiteboard con nodi, spostamento e archi tipizzati con connessione.",
+      "remaining_delta": "Test hardware e gesture/visibilità sotto zoom da verificare su device.",
+      "id": "A42-005",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0035",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/documents.dart",
+        "flutter_app/lib/src/screens/pdf_workspace_screen.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/document_workspace_test.dart"
+      ],
+      "implemented_scope": "Derivati OCR, correzioni, ricerca e ancore documento mantenendo l'originale.",
+      "remaining_delta": "Non certifica motore OCR in ogni formato/dispositivo né qualità del riconoscimento.",
+      "id": "A42-006",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0037",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/screens/pdf_workspace_screen.dart",
+        "flutter_app/android_overrides/PdfToolkitBridge.kt"
+      ],
+      "test_paths": [
+        "flutter_app/test/pdf_toolbox_bridge_test.dart"
+      ],
+      "implemented_scope": "Bridge PDFBox nativo e UI per merge/rotate; gate manuale di esportazione.",
+      "remaining_delta": "DARK-LAUNCH: funzionalità di editing PDF nascosta nell'app normale; protezione password e hardware da verificare.",
+      "id": "A42-007",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0075",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/obsidian_migration.dart",
+        "flutter_app/lib/src/domain/markdown_interop.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/interoperability_research_test.dart"
+      ],
+      "implemented_scope": "Migrazione Obsidian/Markdown con provenienza e confronto modifiche.",
+      "remaining_delta": "Non copre tutte le migrazioni possibili, diritti allegati e ripristini cross-platform.",
+      "id": "A42-008",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0076",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/smart_capture.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/smart_capture_test.dart"
+      ],
+      "implemented_scope": "Web clipping da URL HTTP(S) con normalizzazione e sanitizzazione.",
+      "remaining_delta": "Verificare controllo reti private, provider web e passaggio UI sul dispositivo.",
+      "id": "A42-009",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0092",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/natural_language_task.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/natural_language_task_test.dart"
+      ],
+      "implemented_scope": "Parser locale IT/EN per bozza attività da frase con date e priorità esplicite.",
+      "remaining_delta": "Ambiguità restano da revisionare: no promessa di comprensione universale.",
+      "id": "A42-010",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0097",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/intelligence.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/intelligence_derivatives_test.dart"
+      ],
+      "implemented_scope": "Recupero lessicale locale con citazioni delle note e suggerimenti correlati.",
+      "remaining_delta": "Non è Q&A semantico su progetti/documenti con prove complete di provenance.",
+      "id": "A42-011",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0099",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/study_sprint_draft.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/study_sprint_draft_plan_test.dart"
+      ],
+      "implemented_scope": "Bozza progetto/studio da argomenti espliciti, senza scritture automatiche.",
+      "remaining_delta": "Non è un pianificatore autonomo con checklist e date confermate.",
+      "id": "A42-012",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0100",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_workspace.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_workspace_test.dart"
+      ],
+      "implemented_scope": "Viste board/list/table per task canoniche e collegamenti progetto.",
+      "remaining_delta": "Non prova Kanban collaborativa con permessi condivisi effettivi.",
+      "id": "A42-013",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0101",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/planner_insights.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/planner_insights_test.dart"
+      ],
+      "implemented_scope": "Conteggi settimanali/del lavoro su attività canoniche.",
+      "remaining_delta": "Manca dashboard prodotto completa e accettazione visiva.",
+      "id": "A42-014",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0104",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_goal_timeline.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_goal_timeline_test.dart"
+      ],
+      "implemented_scope": "Pianificazione a ritroso deterministica con stime/dipendenze dichiarate.",
+      "remaining_delta": "Nessuna pretesa di agenda esterna, calendario festività o durata stimata automaticamente.",
+      "id": "A42-015",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0105",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/planner_insights.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/planner_insights_test.dart"
+      ],
+      "implemented_scope": "Proiezione Eisenhower da priorità/scadenze reali, senza punteggio opaco.",
+      "remaining_delta": "Non prova drag-and-drop quadranti e regole utente configurabili.",
+      "id": "A42-016",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0108",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/focus.dart",
+        "flutter_app/lib/src/domain/planner.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/focus_productivity_test.dart"
+      ],
+      "implemented_scope": "Tempi pianificati e ricevute Focus/cronologia già nel modello task.",
+      "remaining_delta": "Non prova un report completo durata prevista-vs-reale.",
+      "id": "A42-017",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0109",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/focus.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/focus_productivity_test.dart"
+      ],
+      "implemented_scope": "Timer Focus/Pomodoro, pause/ripresa e storico legati a task canoniche.",
+      "remaining_delta": "Manca prova fisica lifecycle/background e protezione opzionale da distrazioni.",
+      "id": "A42-018",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0110",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/study_sprint_draft.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/study_sprint_draft_plan_test.dart"
+      ],
+      "implemented_scope": "Bozza breve di studio/avvio da tema esplicito.",
+      "remaining_delta": "Non è motore generale di micro-passi e sessioni Focus collegate.",
+      "id": "A42-019",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0111",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/planner_insights.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/planner_insights_test.dart"
+      ],
+      "implemented_scope": "Weekly Review da timestamps di completamento e attività attive.",
+      "remaining_delta": "Non prova flusso di pulizia/ripianificazione assistita completo.",
+      "id": "A42-020",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0114",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/privacy_copy.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/privacy_copy_test.dart"
+      ],
+      "implemented_scope": "Copia testo oscurabile con email, IBAN verificato e numeri probabili, senza scrittura originale.",
+      "remaining_delta": "Non è redazione sicura PDF né rilevamento universale PII.",
+      "id": "A42-021",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0118",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/document_delta.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/document_delta_test.dart"
+      ],
+      "implemented_scope": "Diff lineare bounded e fingerprint dei documenti, senza sovrascrittura.",
+      "remaining_delta": "Diff semantico/editoriale e allegati visuali non inclusi.",
+      "id": "A42-022",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0119",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/research.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/interoperability_research_test.dart"
+      ],
+      "implemented_scope": "Citazioni bibliografiche, footnote e fonti sorgenti conservate.",
+      "remaining_delta": "Non è un audit DOI/ISBN/Crossref affidabile.",
+      "id": "A42-023",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0147",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/home_ui5_projection.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/home_ui5_projection_test.dart"
+      ],
+      "implemented_scope": "Proiezione read-only della Home UI5 su note e task.",
+      "remaining_delta": "Non prova modulo riordinabile né preferenze utente di ordine.",
+      "id": "A42-024",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0148",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/smart_inbox_source_preview.dart",
+        "flutter_app/lib/src/domain/smart_inbox_project_action.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/smart_inbox_project_commit_guard_test.dart"
+      ],
+      "implemented_scope": "Anteprima fonte→azione con controlli revisioni e guardie su project link.",
+      "remaining_delta": "Commit multi-store non atomico: flag produzione OFF; non certificare writer end-to-end.",
+      "id": "A42-025",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0149",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/visual_documents.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/whiteboard_viewport_test.dart"
+      ],
+      "implemented_scope": "Whiteboard nativa con nodi, archi e JSON interno.",
+      "remaining_delta": "Non è JSON Canvas v1 interoperabile; import/export lossless non implementato da questa prova.",
+      "id": "A42-026",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0150",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/workday.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/workday_quick_switcher_test.dart"
+      ],
+      "implemented_scope": "Briefing quotidiano derivato da note/task esistenti, senza altro DB.",
+      "remaining_delta": "Non implica Daily Note persistita o cross-source universale.",
+      "id": "A42-027",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0151",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/derivatives.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/intelligence_derivatives_test.dart"
+      ],
+      "implemented_scope": "Estratti di sintesi da frasi sorgente, bounded.",
+      "remaining_delta": "Non TextRank completo né citazioni verificabili per tutte le fonti.",
+      "id": "A42-028",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0161",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/blocks.dart",
+        "flutter_app/lib/src/widgets/universal_block_editor.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/visual_blocks_compatibility_test.dart"
+      ],
+      "implemented_scope": "Editor a blocchi tipizzati con roundtrip Markdown e preservazione ID.",
+      "remaining_delta": "Lossless non garantito per ogni elemento media, complesso o esterno.",
+      "id": "A42-029",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0162",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/stable_links.dart",
+        "flutter_app/lib/src/domain/reference_lifecycle.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/reference_lifecycle_test.dart"
+      ],
+      "implemented_scope": "Link stabili basati su ID e backlink derivati.",
+      "remaining_delta": "Non prova wikilink parser/rename riparazione in tutti i formati.",
+      "id": "A42-030",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0163",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/research.dart",
+        "flutter_app/lib/src/domain/obsidian_migration.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/interoperability_research_test.dart"
+      ],
+      "implemented_scope": "Synced blocks/relazioni e import gerarchie Markdown.",
+      "remaining_delta": "Non prova alias/transclusione gerarchica editor completa.",
+      "id": "A42-031",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0165",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/properties.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/properties_adaptive_test.dart"
+      ],
+      "implemented_scope": "Proprietà tipizzate (testo/numero/data/selector/etc.).",
+      "remaining_delta": "Non esiste prova del motore formule e tabelle relazionali calcolate.",
+      "id": "A42-032",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0166",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/library.dart",
+        "flutter_app/lib/src/domain/project_workspace.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/library_organization_test.dart"
+      ],
+      "implemented_scope": "Ricerche salvate, filtri e viste proiettate su dati canonici.",
+      "remaining_delta": "Gruppi permessi e viste condivise per workspace non certificati.",
+      "id": "A42-033",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0171",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/planner.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/planner_diary_compatibility_test.dart"
+      ],
+      "implemented_scope": "Ricorrenza task DAILY/WEEKLY/MONTHLY e aggiornamento alla completion.",
+      "remaining_delta": "Confronto due politiche scadenza vs completamento e DST avanzato non dimostrati.",
+      "id": "A42-034",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0173",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/project_workspace.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/project_workspace_test.dart"
+      ],
+      "implemented_scope": "Workspace progetto e viste status.",
+      "remaining_delta": "Sprint/cicli/retrospettive tipizzate non dimostrate.",
+      "id": "A42-035",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0174",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/contextual_work_insights.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/contextual_work_insights_test.dart"
+      ],
+      "implemented_scope": "Indicatore excessiveWip advisory.",
+      "remaining_delta": "Non prova limiti WIP configurabili, enforcement e swimlane Kanban.",
+      "id": "A42-036",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0175",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/planner.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/planner_diary_compatibility_test.dart"
+      ],
+      "implemented_scope": "Task con blocchi pianificati e overlap detection.",
+      "remaining_delta": "Non prova drag-and-drop sul calendario con conferma esplicita.",
+      "id": "A42-037",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0190",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/documents.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/document_workspace_test.dart"
+      ],
+      "implemented_scope": "Annotazioni PDF con page/region/quote e testo OCR derivato.",
+      "remaining_delta": "Non prova pipeline completa evidenziazione→nota/storyline bidirezionale.",
+      "id": "A42-038",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0194",
+      "grade": "SCOPED_IMPLEMENTATION",
+      "source_paths": [
+        "flutter_app/lib/src/domain/quick_switcher.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/workday_quick_switcher_test.dart"
+      ],
+      "implemented_scope": "Ricerca rapida di note/task/progetti e comandi contestuali.",
+      "remaining_delta": "Validare scorciatoie tastiera fisiche e ACL durante cambio workspace.",
+      "id": "A42-039",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Notes-Ecosistema",
+      "cap_id": "CAP-0196",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "flutter_app/lib/src/domain/unified_retrieval.dart",
+        "flutter_app/lib/src/domain/documents.dart"
+      ],
+      "test_paths": [
+        "flutter_app/test/document_workspace_test.dart"
+      ],
+      "implemented_scope": "Ricerca unificata indicizzabile su note/derivati/documenti.",
+      "remaining_delta": "Non prova classificazione documentale con retention automatica e policy.",
+      "id": "A42-040",
+      "repository": "riccardopinato/Notes-Ecosistema",
+      "source_head_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+      "ci_run_url": "https://github.com/riccardopinato/Notes-Ecosistema/actions/runs/48748263612",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0063",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/calendar_free_slots.dart"
+      ],
+      "test_paths": [
+        "test/v107_b2_calendar_free_slots_test.dart"
+      ],
+      "implemented_scope": "Slot liberi derivati dal calendario autorizzato.",
+      "remaining_delta": "Non è suggeritore predittivo di momenti Focus basato su sensori.",
+      "id": "A42-041",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0096",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "lib/src/recurring_life_domain.dart"
+      ],
+      "test_paths": [
+        "test/v053_recurring_life_engine_test.dart"
+      ],
+      "implemented_scope": "Ricorrenze agenda con serie/edizione singola/futura e lifecycle Trash.",
+      "remaining_delta": "Non dimostra gerarchia task/dipendenze e ricorrenza da completamento.",
+      "id": "A42-042",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0105",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/today_quick_wins.dart"
+      ],
+      "test_paths": [
+        "test/v107_quick_wins_test.dart"
+      ],
+      "implemented_scope": "Suggerimenti quotidiani e segnali di conflitto nell'agenda.",
+      "remaining_delta": "Non è matrice Eisenhower né quadranti drag.",
+      "id": "A42-043",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0106",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/calendar_free_slots.dart"
+      ],
+      "test_paths": [
+        "test/v107_b2_calendar_free_slots_test.dart"
+      ],
+      "implemented_scope": "Disponibilità locale e conflitti degli appuntamenti.",
+      "remaining_delta": "Non è heatmap carico riunioni con soglie e attributi.",
+      "id": "A42-044",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0141",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/daily_rituals.dart"
+      ],
+      "test_paths": [
+        "test/v104_daily_rituals_test.dart"
+      ],
+      "implemented_scope": "Rituali personali mattina/sera già esistenti.",
+      "remaining_delta": "Non prova rituali collaborativi con rivelazione reciproca o controllo disclosure.",
+      "id": "A42-045",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0143",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/shared_invite_qr.dart"
+      ],
+      "test_paths": [
+        "test/shared_invite_qr_test.dart"
+      ],
+      "implemented_scope": "QR per inviti e spazi condivisi con identità propria.",
+      "remaining_delta": "Non equivale a biglietti ricordo QR pubblicabili con revoca del singolo contenuto.",
+      "id": "A42-046",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0159",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "lib/src/diary/diary_memories.dart"
+      ],
+      "test_paths": [
+        "test/v105b1_memory_map_then_now_test.dart"
+      ],
+      "implemented_scope": "Clustering e mappe luoghi dei ricordi derivati dal diario.",
+      "remaining_delta": "Sicurezza coordinate estreme, ACL e performance spaziale non certificati per CAP piena.",
+      "id": "A42-047",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0170",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/unified_capture.dart"
+      ],
+      "test_paths": [
+        "test/cap0092_0093_local_capture_test.dart"
+      ],
+      "implemented_scope": "Bozza task/evento nel medesimo editor canonico.",
+      "remaining_delta": "Nessuna prova della conversione bidirezionale evento↔task senza duplicati.",
+      "id": "A42-048",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0171",
+      "grade": "PARTIAL_IMPLEMENTATION",
+      "source_paths": [
+        "lib/src/recurring_life_domain.dart"
+      ],
+      "test_paths": [
+        "test/v053_recurring_life_engine_test.dart"
+      ],
+      "implemented_scope": "Regole ricorrenza calendario, edit serie e gestione fusi civili.",
+      "remaining_delta": "Non dimostra scelta ricorrenza da completamento o scadenza attività in ogni caso.",
+      "id": "A42-049",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0175",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/calendar_free_slots.dart"
+      ],
+      "test_paths": [
+        "test/v107_b2_calendar_free_slots_test.dart"
+      ],
+      "implemented_scope": "Disponibilità per proposta di slot nel calendario.",
+      "remaining_delta": "Non è timeboxing drag-drop con gesture/persistenza e conferma.",
+      "id": "A42-050",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    },
+    {
+      "app": "Agenda-per-Anna",
+      "cap_id": "CAP-0184",
+      "grade": "ADJACENT_NOT_EQUIVALENT",
+      "source_paths": [
+        "lib/src/daily_rituals.dart"
+      ],
+      "test_paths": [
+        "test/v104_daily_rituals_test.dart"
+      ],
+      "implemented_scope": "Rituali quotidiani volontari con memo e date.",
+      "remaining_delta": "Non è motore completo streak/obiettivi storico con pause, freeze e ripristino.",
+      "id": "A42-051",
+      "repository": "riccardopinato/Agenda-per-Anna",
+      "source_head_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+      "ci_run_url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/48316381340",
+      "registry_state": "PROPOSTA"
+    }
+  ]
+}

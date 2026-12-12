@@ -575,6 +575,44 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/calendar_locale.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -713,6 +751,44 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/planner_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -3799,6 +3875,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "ROADMAP_STORICA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "ROADMAP_STORICA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "ROADMAP_STORICA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/properties.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -5362,6 +5476,25 @@
           "remaining_gate": "Riusare pattern non mescolare dati editoriali di prodotti differenti",
           "origin": "partial_source_evidence_v28; no new runtime certification"
         }
+      },
+      "a6_artdrift_research_crosswalk": {
+        "date": "2026-12-11",
+        "repository": "riccardopinato/ArtDrift-Infinite-Art-Gallery",
+        "source_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+        "source_paths": [
+          "lib/museums/museum_catalog.dart",
+          "lib/services/artwork_editorial_catalog.dart"
+        ],
+        "test_paths": [
+          "test/artwork_editorial_catalog_test.dart",
+          "test/fasttrack4_walters_editorial_runtime_test.dart"
+        ],
+        "grade": "PARTIAL_SOURCE_RESEARCH_ONLY",
+        "admission_to_app_states": false,
+        "capability_complete": false,
+        "rights_or_store_certified": false,
+        "action": "NEEDS_PRODUCT_ROADMAP_APPROVAL_BEFORE_CONSUMER_ADMISSION",
+        "ledger": "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
       }
     },
     {
@@ -7593,6 +7726,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/daily_rituals.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -8029,6 +8200,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/platform/quick_sync_bridge.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -9787,6 +9996,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -10408,6 +10655,44 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -10541,6 +10826,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/pubspec.yaml"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -14039,6 +14362,44 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/data_safety_domain.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -14806,6 +15167,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/document_delta.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -14916,6 +15315,44 @@
         "decision": "MATCH_TEMATICO_PER_DEDUP_NON_STATO_IMPLEMENTAZIONE",
         "products_unchanged": true,
         "readme_evidence_index": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/platform/pdf_toolbox_bridge.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15028,6 +15465,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/pdf_workspace_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15217,6 +15692,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/smart_capture_sheet.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15299,6 +15812,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/knowledge_tools.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15398,6 +15949,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15497,6 +16086,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/structured_intelligence.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15790,6 +16417,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/widgets/smart_capture_sheet.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -15927,6 +16592,44 @@
           "rationale": "No licensed, benchmarked offline audio classifier model and microphone/privacy permission validation.",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16387,6 +17090,44 @@
           "certified_golden": false,
           "source_evidence": "REPOSITORY_SHA_README_TARGETED_SOURCE_OR_TOPIC_E0_RESEARCH_ONLY"
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16486,6 +17227,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16577,6 +17356,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/visual_documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16676,6 +17493,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/attachments.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -16775,6 +17630,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/documents.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -18632,6 +19525,44 @@
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
         }
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/contextual_work_insights.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -19691,6 +20622,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/knowledge_graph.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -21350,6 +22319,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/workflow_automation.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -21614,6 +22621,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/sync.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -21695,6 +22740,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/blocks.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22004,6 +23087,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22581,6 +23702,62 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Agenda-per-Anna": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "4194babc9aa0d331ec7d09fb2f178764d6871b78",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          },
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Agenda-per-Anna",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          },
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Agenda-per-Anna",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "lib/src/organization_domain.dart"
+          },
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/domain/planner.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22661,6 +23838,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/lib/src/screens/editor_screen.dart"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     },
     {
@@ -22754,6 +23969,44 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "a51_proof_review": {
+        "date": "2026-12-11",
+        "by_app": {
+          "Notes-Ecosistema": {
+            "grade": "NOT_VERIFIED_AFTER_TARGETED_SEARCH",
+            "source_sha": "e14627db10199a40c9c15d50df84cb4f1277cace",
+            "evidence_file": "A51_DIRECT_PROOF_REVIEW_2026-12-11.json",
+            "ui_test_pr": "NOT_VERIFIED",
+            "retains_state": "PROPOSTA"
+          }
+        },
+        "semantics": "Targeted code-search screening only; not exhaustive source/UI/test/PR audit; no admission, absence, device or Play claims."
+      },
+      "a52_proof_gate": {
+        "date": "2026-12-11",
+        "ledger": "A52_FEATURE_PROOF_GATES_2026-12-11.json",
+        "app_pairs": [
+          {
+            "app": "Notes-Ecosistema",
+            "state_kept": "PROPOSTA",
+            "proof": "DIRECT_FEATURE_PROOF_STILL_OPEN"
+          }
+        ],
+        "semantics": "Proof-gate refinement only, not a feature verification or status promotion."
+      },
+      "a53_source_decision": {
+        "date": "2026-12-11",
+        "ledger": "A53_DIRECT_SOURCE_DECISIONS_2026-12-11.json",
+        "by_app": [
+          {
+            "app": "Notes-Ecosistema",
+            "canonical_state": "PROPOSTA",
+            "decision": "KEEP_PRIOR_STATUS_NOT_IMPLEMENTATION_CERTIFIED",
+            "source_path": "flutter_app/android_overrides/MainActivity.kt"
+          }
+        ],
+        "effect": "NONE_ON_CANONICAL_STATE_OR_RELEASE"
       }
     }
   ],
@@ -23627,5 +24880,15 @@
     "product_decisions_changed": 0,
     "app_code_changed": false,
     "source_inventory_used": "2026-12-10 HEAD_ONLY_NOT_RUNTIME_CERTIFICATION"
+  },
+  "a6_cross_repo_audit": {
+    "date": "2026-12-11",
+    "art_sha": "55e847a9fc2da8c65597e4bcc0003312f03875d4",
+    "gallery_sha": "a55e315a45e266caeec100d505a8005a545171c9",
+    "findings": 10,
+    "cap_crosswalks": 1,
+    "new_cap_app_associations": 0,
+    "new_implementation_certifications": 0,
+    "report": "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
   }
 }
