@@ -24,6 +24,7 @@ class A64Privacy(unittest.TestCase):
         self.assertEqual(a["consent"],"USER_CONFIRMED_SETTINGS_DIALOG_6_LANGUAGES_PLUS_VERSIONED_CONSENT_V1")
         self.assertEqual(a["consent_key"],"gallerydrift.autotag.consent.v1")
         self.assertEqual(a["legacy_true_behavior"],"NOT_TRUSTED_RECONFIRM_REQUIRED")
+        self.assertEqual(a["worker_cache"],"RELOAD_SHARED_PREFERENCES_BEFORE_EACH_AUTOMATIC_JOB")
         self.assertEqual(a["legacy_jobs"],"CANCEL_IF_ENABLED_PREF_OR_CONSENT_V1_MISSING")
         self.assertEqual(a["disable_behavior"],"SAVE_FALSE_BEFORE_CANCEL_TAG")
         self.assertEqual(a["enable_failure"],"ROLLBACK_TO_FALSE")
