@@ -19,9 +19,9 @@ class DashboardAudit20261129Tests(unittest.TestCase):
     def test_exact_canonical_registry_counts(self):
         data = self.snapshot["data"]
         audit = self.snapshot["auditProvenance"]
-        self.assertEqual(len(data["goldens"]), 63)
-        self.assertEqual(len(set(x["registry_id"] for x in data["goldens"])), 63)
-        self.assertEqual(audit["goldenAdded"], 2)
+        self.assertEqual(len(data["goldens"]), 64)
+        self.assertEqual(len(set(x["registry_id"] for x in data["goldens"])), 64)
+        self.assertEqual(audit["goldenAdded"], 1)
         self.assertEqual(len(data["capabilities"]), 441)
         self.assertEqual(audit["capRows"], 199)
         self.assertEqual(audit["capDifferences"], 0)

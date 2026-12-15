@@ -69,3 +69,6 @@ La dashboard è client-side e rilegge i JSON GitHub, ma **il browser non esegue 
 Il **font globale** ha un selettore in alto e in Impostazioni: 100%, 115% predefinito, 130%, 145%, applicato con custom property CSS e preferenza persistente nella vecchia chiave di `localStorage`. Il cambio è reversibile, non reinizializza il database e non sposta automaticamente gli stati delle attività.
 
 Il registro `data/dashboard_sync_status.json` marca l'operazione **PARTIAL**: tutte le sezioni sono state ispezionate e riconciliate con le relative fonti pubbliche, ma il catalogo CAP conserva le prove dell'08/11, i Passport le prove originali, e Context Fleet non ha nuovi run attestati oltre l'11/11. Lo snapshot di oggi non certifica test di dispositivo, Store Ready o l'esecuzione di una schedulazione automatica. Il deploy Vercel sul dominio di produzione richiede un passaggio separato e verifica finale.
+
+## Delta 15/12/2026
+Golden registry reconciled to v32 (64 entries); CAP/Passport/HEAD dates unchanged. Context Fleet remains 35 observed slots, with dynamic validation for future verified scope changes. Deploy Hub retains expired links as historical and records two replacement CI artifacts, not equivalent signed releases. No live deploy or fleet runtime certification.

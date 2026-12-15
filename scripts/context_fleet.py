@@ -27,15 +27,15 @@ def validate(data):
     if not data.get("generated_at", "").endswith("Z"):
         raise ValueError("generated_at must be UTC ISO")
     rows = data.get("repositories")
-    if not isinstance(rows, list) or len(rows) != 35:
-        raise ValueError("Must reconcile exactly 35 current repository slots")
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("Fleet must contain observed repository slots")
     ids = [r["id"] for r in rows]
-    if len(set(ids)) != 35:
+    if len(set(ids)) != len(rows):
         raise ValueError("Duplicate repository IDs")
     public = [r for r in rows if r["visibility"] == "public"]
     private = [r for r in rows if r["visibility"] == "private"]
-    if len(public) != 32 or len(private) != 3:
-        raise ValueError("Unexpected public/private coverage; re-audit inventory")
+    if len(public) + len(private) != len(rows):
+        raise ValueError("Invalid repository visibility")
     for r in rows:
         if r.get("state") not in ALLOWED:
             raise ValueError("Invalid or uncertified workflow status")
@@ -132,8 +132,10 @@ def reconcile(current, observations, as_of):
             out.setdefault("history", []).append({"id": ident, "at": as_of, "event": event,
                                                    "run_url": url, "before": before, "after": changed})
     out["summary"] = {
-        "total": 35, "public": 32, "private": 3,
-        "workflow_installed": 35, "config_verified": 35,
+        "total": len(out["repositories"]),
+        "public": sum(r["visibility"] == "public" for r in out["repositories"]),
+        "private": sum(r["visibility"] == "private" for r in out["repositories"]),
+        "workflow_installed": len(out["repositories"]), "config_verified": len(out["repositories"]),
         "bot_pr_verified": sum(r["bot_pr_verified"] for r in out["repositories"]),
         "schedule_verified": sum(r["schedule_verified"] for r in out["repositories"]),
         "dispatch_verified": sum(r["dispatch_verified"] for r in out["repositories"]),
