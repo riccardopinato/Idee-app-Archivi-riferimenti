@@ -19,6 +19,16 @@ class ContextFleetTests(unittest.TestCase):
         self.assertEqual(s["bot_pr_verified"], 1)
         self.assertEqual(s["schedule_verified"], 0)
 
+    def test_dynamic_scope_and_invalid_visibility(self):
+        d = copy.deepcopy(self.data)
+        d["repositories"].pop(next(i for i, r in enumerate(d["repositories"]) if r["visibility"] == "private"))
+        for k in ("total", "private", "workflow_installed", "config_verified", "runtime_not_verified"):
+            d["summary"][k] -= 1
+        self.assertEqual(validate(d)["total"], 34)
+        d["repositories"][0]["visibility"] = "unknown"
+        with self.assertRaises(ValueError):
+            validate(d)
+
     def test_private_references_redacted(self):
         for record in self.data["repositories"]:
             if record["visibility"] == "private":
