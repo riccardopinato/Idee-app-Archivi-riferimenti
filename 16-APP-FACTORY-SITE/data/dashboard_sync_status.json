@@ -46,17 +46,18 @@
     },
     "deploy": {
       "label": "Deploy Web e APK",
-      "state": "OBSERVED",
+      "state": "PARTIAL",
       "source_as_of": "2026-11-29",
-      "last_verified_at": "2026-11-29T16:59:14.130Z",
-      "source_sha": "0a28815f88dc886e885fbce2b7f855f8c259ba7a",
+      "last_verified_at": "2026-12-15",
+      "source_sha": "61dd57015797b3f0584f7cf6fe922db9c0f4b31e",
       "record_counts": {
         "public_repos": 37,
         "web_urls": 14,
-        "package_links": 10
+        "package_links": 12,
+        "reconciled_repositories": 2
       },
-      "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/deploy_hub.json",
-      "note": "Deploy registry re-read; Vercel READY/Pages/GitHub assets reflect separate evidence, not proof of HTTP/browser reachability or APK installation."
+      "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/9c61f77a5b3e81f4bea71d52f3419ff4e7fd9057/16-APP-FACTORY-SITE/data/deploy_hub.json",
+      "note": "15 Dec delta only: two expired links retained and two CI artifacts recorded. Other link evidence remains 29 Nov; signature and binary/install/live availability not verified."
     },
     "portfolio": {
       "label": "Progetti e stato app",
@@ -75,29 +76,29 @@
     "capabilities": {
       "label": "Capability e associazioni",
       "state": "OBSERVED",
-      "source_as_of": "2026-11-08",
-      "last_verified_at": "2026-11-29T16:59:14.130Z",
-      "source_sha": "53054c9246e163f41d0d8b9d2f4dc015dea8b01b",
+      "source_as_of": "2026-12-10",
+      "last_verified_at": "2026-12-15",
+      "source_sha": "a3ec5c764cb7929d6f1e22d055835b362f767088",
       "record_counts": {
         "capabilities": 199,
         "associations": 441,
         "differences": 0
       },
-      "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY.json",
-      "note": "All 441 associations compared to unchanged canonical REGISTRO_CAPABILITY at 29 Nov. Original source state/evidence dates remain 8 Nov; no source-specific feature tests."
+      "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/9c61f77a5b3e81f4bea71d52f3419ff4e7fd9057/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY.json",
+      "note": "441/441 association keys and projected fields matched against the pinned registry updated 10 Dec; consumer evidence not revalidated, historical evidence dates retained."
     },
     "goldens": {
       "label": "Golden Factory",
       "state": "OBSERVED",
       "source_as_of": "2026-11-27",
-      "last_verified_at": "2026-11-29T16:59:14.130Z",
-      "source_sha": "079147d492b07b575a69113792077776af81a160",
+      "last_verified_at": "2026-12-15",
+      "source_sha": "6ea6c65d30e9c09688013436a57ed1a87969255e",
       "record_counts": {
-        "goldens": 63,
-        "new_from_previous": 2
+        "goldens": 64,
+        "new_from_previous": 1
       },
-      "source_url": "https://github.com/riccardopinato/App-Factory-Core/blob/main/golden/GOLDEN_REGISTRY.yaml",
-      "note": "All 63 Golden Registry entries reconciled at 29 Nov; added REA CLI process and Product-Owned Design System (Draft). Registry v31; no promotion."
+      "source_url": "https://github.com/riccardopinato/App-Factory-Core/blob/f8324930727ccd5481754eb91f3ee369bf349ffa/golden/GOLDEN_REGISTRY.yaml",
+      "note": "All 64 registry records reconciled at v32 on 15 Dec; no promotion. Registry header date retained; no provider freshness check."
     },
     "donor": {
       "label": "Donor e riuso",
@@ -165,8 +166,9 @@
         "private_anonymized": 3
       },
       "source_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/16-APP-FACTORY-SITE/data/context_fleet.json",
-      "note": "Context Fleet source unchanged since 11 Nov; no new workflow-schedule runs or branch permissions audited here. Historical, not real-time."
+      "note": "Context Fleet source unchanged since 11 Nov; no new workflow-schedule runs or branch permissions audited here. Historical, not real-time. 15 Dec: eight priority workflow definitions confirmed active; run history endpoint unavailable. No runtime promotion."
     }
   },
-  "last_manual_audit_at": "2026-11-29T16:59:14.130Z"
+  "last_manual_audit_at": "2026-12-15",
+  "last_manual_audit_scope": "PARTIAL: CAP projection, Golden registry and two package links; not full audit or automatic run"
 }

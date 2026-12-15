@@ -75,3 +75,6 @@ Golden registry reconciled to v32 (64 entries); CAP/Passport/HEAD dates unchange
 
 ## CI consolidation — 15/12/2026
 The existing Site snapshot validation workflow (`.github/workflows/site-snapshot.yml`) now owns both previous suites, including JSON provenance, Deploy Hub, browser JS syntax, site regression tests and Context Fleet validation. Path filters include both root regression files and the fleet validator. The former app-factory-site-snapshot workflow is retired. Historical CI links remain valid. No change to deployment or fleet runtime authority.
+
+## Provenienza CAP / Dashboard Sync Health — 15/12/2026
+Registro CAP aggiornato al 2026-12-10, pin `9c61f77a5b3e81f4bea71d52f3419ff4e7fd9057`; 199 CAP, 441/441 associazioni e campi proiettati identici. Aggiornati i riferimenti di provenienza, non le evidenze consumer. `catalogAsOf` conserva la fotografia storica delle evidenze (08/11), `catalogRegistryUpdatedAt` e `catalogCheckedOn` distinguono data del registro e confronto. Sync Health allineato al delta Golden/Deploy/CAP; nessun audit completo o esecuzione automatica dichiarati. Context Fleet runtime e protezione main restano in manutenzione, bloccati rispettivamente da accesso cronologia e permessi amministrativi.
