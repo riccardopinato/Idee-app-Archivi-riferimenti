@@ -21,9 +21,13 @@ class ContextFleetTests(unittest.TestCase):
 
     def test_dynamic_scope_and_invalid_visibility(self):
         d = copy.deepcopy(self.data)
-        d["repositories"].pop(next(i for i, r in enumerate(d["repositories"]) if r["visibility"] == "private"))
-        for k in ("total", "private", "workflow_installed", "config_verified", "runtime_not_verified"):
+        removed = d["repositories"].pop(next(i for i, r in enumerate(d["repositories"]) if r["visibility"] == "private"))
+        for k in ("total", "private", "workflow_installed", "config_verified"):
             d["summary"][k] -= 1
+        for key in ("bot_pr_verified", "schedule_verified", "dispatch_verified"):
+            d["summary"][key] -= int(removed[key])
+        d["summary"]["known_create_pr_blocked"] -= int(removed["state"] == "BLOCKED_PR_PERMISSION")
+        d["summary"]["runtime_not_verified"] -= int(removed["last_snapshot_event"] is None)
         self.assertEqual(validate(d)["total"], 34)
         d["repositories"][0]["visibility"] = "unknown"
         with self.assertRaises(ValueError):
