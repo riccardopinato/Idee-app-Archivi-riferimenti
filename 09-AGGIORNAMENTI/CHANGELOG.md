@@ -1,3 +1,8 @@
+## 2026-12-15 — Provenienza Control Center, riconciliazione CAP
+- 199 CAP / 441 associazioni: confronto completo dei campi proiettati senza differenze; pin del registro aggiornato, nessun cambio delle evidenze consumer.
+- Sync Health allineato a Golden v32, delta artifact e verifica parziale; storico e date di evidenza conservati.
+- Context Fleet runtime e protezione main restano bloccati, nessuna promozione o modifica amministrativa.
+
 ## 2026-12-15 — Consolidamento CI Control Center
 - Un solo workflow Site snapshot validation mantiene tutti i controlli precedenti, con trigger estesi ai test e al validator Context Fleet. Nessuna riduzione della copertura; merge subordinato a CI exact-head.
 - Cronologia runtime Context Fleet non accessibile dal connettore; nessuna promozione di stato.
