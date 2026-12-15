@@ -1,3 +1,7 @@
+## 2026-12-15 — Consolidamento CI Control Center
+- Un solo workflow Site snapshot validation mantiene tutti i controlli precedenti, con trigger estesi ai test e al validator Context Fleet. Nessuna riduzione della copertura; merge subordinato a CI exact-head.
+- Cronologia runtime Context Fleet non accessibile dal connettore; nessuna promozione di stato.
+
 ## 2026-12-15 — Governance & Data Reliability (delta)
 - Golden registry v32: 64 records, pinned Core f8324930727ccd5481754eb91f3ee369bf349ffa. Historical CAP, Passport and repository observations unchanged.
 - Context Fleet validator accepts variable observed scope; existing 35 slots unchanged; no runtime claims added.

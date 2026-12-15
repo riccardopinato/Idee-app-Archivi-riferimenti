@@ -5,11 +5,17 @@ on:
     paths:
       - "16-APP-FACTORY-SITE/**"
       - ".github/workflows/site-snapshot.yml"
+      - "tests/site_snapshot_test.py"
+      - "tests/context_fleet_test.py"
+      - "scripts/context_fleet.py"
   push:
     branches: [main]
     paths:
       - "16-APP-FACTORY-SITE/**"
       - ".github/workflows/site-snapshot.yml"
+      - "tests/site_snapshot_test.py"
+      - "tests/context_fleet_test.py"
+      - "scripts/context_fleet.py"
   workflow_dispatch:
 
 permissions:
@@ -63,6 +69,12 @@ jobs:
 
       - name: Validate public Deploy Hub registry and dashboard integration
         run: python3 -m unittest discover -s 16-APP-FACTORY-SITE/tests -p 'test_*.py' -v
+
+      - name: Validate site and fleet regression suites
+        run: |
+          python3 -m unittest discover -s tests -p 'site_snapshot_test.py' -v
+          python3 -m unittest discover -s tests -p 'context_fleet_test.py' -v
+          python3 scripts/context_fleet.py --check
 
       - name: Validate dashboard inline JavaScript syntax
         shell: bash

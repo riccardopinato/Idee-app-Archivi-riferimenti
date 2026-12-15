@@ -72,3 +72,6 @@ Il registro `data/dashboard_sync_status.json` marca l'operazione **PARTIAL**: tu
 
 ## Delta 15/12/2026
 Golden registry reconciled to v32 (64 entries); CAP/Passport/HEAD dates unchanged. Context Fleet remains 35 observed slots, with dynamic validation for future verified scope changes. Deploy Hub retains expired links as historical and records two replacement CI artifacts, not equivalent signed releases. No live deploy or fleet runtime certification.
+
+## CI consolidation — 15/12/2026
+The existing Site snapshot validation workflow (`.github/workflows/site-snapshot.yml`) now owns both previous suites, including JSON provenance, Deploy Hub, browser JS syntax, site regression tests and Context Fleet validation. Path filters include both root regression files and the fleet validator. The former app-factory-site-snapshot workflow is retired. Historical CI links remain valid. No change to deployment or fleet runtime authority.
