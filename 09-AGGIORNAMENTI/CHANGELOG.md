@@ -1,3 +1,7 @@
+## 2026-12-15 — X10-035: confronto commerciale incrementale
+- Proposta per due corsie di validazione: Rotate 180° e Android Omni Cleaner; Battery Guard terzo condizionale. Nessun go/no-go approvato. Tetto 100 EUR già confermato, spesa autorizzata 0 EUR.
+- Evidenze source pin e gate aggiornati; nessuna pubblicazione, SDK, prezzo o app modificati.
+
 ## 2026-12-15 — Provenienza Control Center, riconciliazione CAP
 - 199 CAP / 441 associazioni: confronto completo dei campi proiettati senza differenze; pin del registro aggiornato, nessun cambio delle evidenze consumer.
 - Sync Health allineato a Golden v32, delta artifact e verifica parziale; storico e date di evidenza conservati.

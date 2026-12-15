@@ -75,5 +75,18 @@
     "TrailPath",
     "Wonderlog",
     "WEB-012 Sun & Moon"
-  ]
+  ],
+  "latest_comparison": {
+    "reviewed_on": "2026-12-15",
+    "factory_baseline": "d6b081c3ba374a580bd25248e6e9efe72f5a318f",
+    "status": "RECOMMENDATION_ONLY_PENDING_EXPLICIT_OWNER_GO_NO_GO",
+    "recommended_first_wave": [
+      "180FlipCharge",
+      "Android-Omni-Cleaner"
+    ],
+    "conditional_third": "Battery_Guard",
+    "authorized_spend_eur": 0,
+    "source": "X10-035_PORTFOLIO_COMMERCIAL_COMPARISON_2026-11-12.md",
+    "evidence_scope": "PINNED_README_AND_RELEASE_CONTRACTS_NOT_DEVICE_STORE_OR_DEMAND_VERIFICATION"
+  }
 }
