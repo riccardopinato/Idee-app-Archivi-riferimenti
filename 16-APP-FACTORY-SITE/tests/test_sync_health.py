@@ -39,7 +39,10 @@ class SyncHealthTests(unittest.TestCase):
                 self.assertRegex(item["source_sha"], r"^[a-f0-9]{40}$")
                 if item["last_verified_at"] is not None:
                     datetime.datetime.fromisoformat(item["last_verified_at"].replace("Z","+00:00"))
-        self.assertEqual(s["sections"]["capabilities"]["source_as_of"], "2026-11-08")
+        snapshot = json.loads((SITE / "data/snapshot.json").read_text(encoding="utf-8"))
+        self.assertEqual(s["sections"]["capabilities"]["source_as_of"], snapshot["catalogRegistryUpdatedAt"])
+        self.assertEqual(snapshot["catalogAsOf"], "2026-11-08")
+        self.assertEqual(s["sections"]["capabilities"]["source_sha"], snapshot["auditProvenance"]["canonicalCapBlob"])
         self.assertEqual(s["sections"]["fleet"]["source_as_of"], "2026-11-11")
         self.assertEqual(s["sections"]["repositories"]["source_as_of"], "2026-11-29")
 

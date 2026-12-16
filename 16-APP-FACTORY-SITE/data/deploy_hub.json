@@ -4,7 +4,7 @@
   "sourceRepository": "riccardopinato/Idee-app-Archivi-riferimenti",
   "factoryBaselineSha": "0d4e260924b6529be0f4fd87f1fa619c64c52049",
   "sourceMainSha": "559a13508558948ce57e91fe14df492328bdeb0d",
-  "scope": "Only public repository metadata. No private repository names, credentials or sensitive content.",
+  "scope": "Only public repository metadata. No private repository names, credentials or sensitive content.; partial 2026-12-15 reconciliation of two expired packages, other observations retain prior date.",
   "evidenceLegend": {
     "VERCEL_READY": "Vercel reports deployment READY; browser access not certified",
     "DOCUMENTED_CANONICAL": "Canonical GitHub Pages URL documented in repository",
@@ -38,11 +38,18 @@
       ],
       "packages": [
         {
-          "label": "APK firmato internal",
+          "label": "APK firmato internal (scaduto)",
           "url": "https://github.com/riccardopinato/180FlipCharge/actions/runs/43255813788",
           "kind": "ACTIONS_ARTIFACT",
-          "evidence": "ARTIFACT_EXISTS",
+          "evidence": "HISTORICAL_LINK_UNVERIFIED",
           "expiresOn": "2026-12-12"
+        },
+        {
+          "label": "Build unsigned — artifact CI",
+          "url": "https://github.com/riccardopinato/180FlipCharge/actions/runs/48968848430",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2026-12-26"
         }
       ]
     },
@@ -247,11 +254,18 @@
       ],
       "packages": [
         {
-          "label": "APK ARM64 internal",
+          "label": "APK ARM64 internal (scaduto)",
           "url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/actions/runs/42935125711",
           "kind": "ACTIONS_ARTIFACT",
-          "evidence": "ARTIFACT_EXISTS",
+          "evidence": "HISTORICAL_LINK_UNVERIFIED",
           "expiresOn": "2026-12-11"
+        },
+        {
+          "label": "Build internal ottimizzata — NOT PLAY SIGNED",
+          "url": "https://github.com/riccardopinato/Adaptive-Landscape-Android/actions/runs/48988482918",
+          "kind": "ACTIONS_ARTIFACT",
+          "evidence": "ARTIFACT_EXISTS",
+          "expiresOn": "2027-01-11"
         }
       ]
     },
@@ -587,5 +601,13 @@
       "web": [],
       "packages": []
     }
-  ]
+  ],
+  "packageReconciliation": {
+    "observedOn": "2026-12-15",
+    "repositories": [
+      "180FlipCharge",
+      "Adaptive-Landscape-Android"
+    ],
+    "factoryBaselineSha": "f8324930727ccd5481754eb91f3ee369bf349ffa"
+  }
 }

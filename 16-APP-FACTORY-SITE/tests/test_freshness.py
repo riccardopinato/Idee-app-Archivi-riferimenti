@@ -26,7 +26,7 @@ class SiteFreshnessTests(unittest.TestCase):
         self.assertLessEqual(observed, date)
         self.assertEqual(item["catalogAsOf"], "2026-11-08")
         self.assertIn("HISTORICAL_CATALOG_EVIDENCE_UNCHANGED", item["catalogSourceStatus"])
-        self.assertEqual(item["factoryBaseline"]["goldenIndex"], "31")
+        self.assertEqual(item["factoryBaseline"]["goldenIndex"], "32")
         self.assertIn("PARTIAL SOURCE AUDIT", item["completeness"])
 
     def test_public_repo_heads_have_evidence_without_private_names(self):

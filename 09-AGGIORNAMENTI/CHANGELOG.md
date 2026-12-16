@@ -1,3 +1,18 @@
+## 2026-12-15 — Provenienza Control Center, riconciliazione CAP
+- 199 CAP / 441 associazioni: confronto completo dei campi proiettati senza differenze; pin del registro aggiornato, nessun cambio delle evidenze consumer.
+- Sync Health allineato a Golden v32, delta artifact e verifica parziale; storico e date di evidenza conservati.
+- Context Fleet runtime e protezione main restano bloccati, nessuna promozione o modifica amministrativa.
+
+## 2026-12-15 — Consolidamento CI Control Center
+- Un solo workflow Site snapshot validation mantiene tutti i controlli precedenti, con trigger estesi ai test e al validator Context Fleet. Nessuna riduzione della copertura; merge subordinato a CI exact-head.
+- Cronologia runtime Context Fleet non accessibile dal connettore; nessuna promozione di stato.
+
+## 2026-12-15 — Governance & Data Reliability (delta)
+- Golden registry v32: 64 records, pinned Core f8324930727ccd5481754eb91f3ee369bf349ffa. Historical CAP, Passport and repository observations unchanged.
+- Context Fleet validator accepts variable observed scope; existing 35 slots unchanged; no runtime claims added.
+- Deploy Hub: two expired links retained as historical, two newer artifacts recorded with signature limitations. No binary or device verification.
+- Queue README aligned to 35/57; no new task completion claimed.
+
 ## 2026-12-12 — A6.4: blocco privacy GalleryDrift auto-tag corretto sul ramo, QA fisica aperta
 - [Report A6.4](../12-CAPABILITY-E-IMPLEMENTAZIONI/A64_GALLERY_OPTIN_PRIVACY_2026-12-12.md) e [G-23/G-24 aggiornati](../12-CAPABILITY-E-IMPLEMENTAZIONI/A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json): WorkManager default OFF se preferenza mancante, conferma esplicita tradotta in 6 lingue, cancel dei job non autorizzati; manuale one-shot massimo 48 foto senza subscription periodica e comando di eliminazione indice locale con conferma.
 - Codice soltanto sulla [PR GalleryDrift #12](https://github.com/riccardopinato/GalleryDrift/pull/12), ancora Draft; QA Android WorkManager e installazione a firma stabile non eseguite. Tutti **48 test fisici NOT_RUN**; 199 CAP/441 associazioni e app main invariati.
