@@ -37,3 +37,12 @@ Motivo score: Anna private home-widget masking/source tested, OEM physical pendi
 Facilita Agenda-per-Anna: 70% -> 73%. Anna/World-Days widget source and privacy gating, device QA pending.
 Facilita World-Days: 45% -> 47%. Anna/World-Days widget source and privacy gating, device QA pending.
 Riferimento: audit globale Factory Golden v28 nella cartella 12-CAPABILITY-E-IMPLEMENTAZIONI.
+
+## Proposta — Widget Android per Anna’s Diary e Notes (21/12/2026)
+
+**DA VALUTARE / NON IN ROADMAP.** Proposta di prodotto del 21/12/2026. Riusa la capability esistente; nessun nuovo ID CAP, cambiamento di stato o sviluppo autorizzato.
+
+- **Anna’s Diary:** partire dal widget già riportato nella CAP. Valutare «Oggi» (prossimo impegno o promemoria) e «Nuovo evento». Nascondere i dettagli per impostazione predefinita e verificare blocco, cambio account e dati condivisi.
+- **Notes-Ecosistema:** valutare «Nuova nota» e, su scelta esplicita, il collegamento a una nota o checklist fissata. Non mostrare anteprime di note riservate; l’apertura deve rispettare il blocco dell’app.
+- **Tabletop Motion Alarm, ipotesi:** scorciatoia alla schermata allarme. Uno stato sul widget è opzionale e va valutato solo se verificabile: non confondere uno stato obsoleto con «allarme attivo». Nessuna attivazione, disattivazione o aggiramento del PIN dal widget nel primo perimetro.
+- **Altre app:** da decidere dopo una prova d’uso su Anna e Notes. Prima di ampliare il perimetro verificare widget esistenti, aggiornamenti sul launcher e privacy; nessuna modifica alle app ora.
