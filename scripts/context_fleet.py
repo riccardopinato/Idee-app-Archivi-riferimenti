@@ -21,6 +21,40 @@ ALLOWED = {"CONTRACT_CI_VERIFIED", "BLOCKED_PR_PERMISSION",
 GITHUB = "https://github.com/"
 
 
+def successful_event_receipt(row, history, event):
+    """Distinguish a historical successful event from the latest attempt.
+
+    Receipt URLs remain structural provenance; this offline helper does not
+    verify them against GitHub or attest workflow execution independently.
+    """
+    repo = row.get("repository")
+    if row.get("visibility") != "public" or not isinstance(repo, str):
+        return False
+
+    def success(snapshot):
+        return (isinstance(snapshot, dict)
+                and snapshot.get("last_snapshot_event") == event
+                and snapshot.get("last_snapshot_result") == "success"
+                and isinstance(snapshot.get("last_snapshot_run"), str)
+                and re.fullmatch(re.escape(GITHUB + repo + "/actions/runs/") + r"[0-9]+",
+                                 snapshot["last_snapshot_run"]) is not None)
+
+    if success(row):
+        return True
+    for entry in history:
+        if not isinstance(entry, dict) or entry.get("id") != row.get("id"):
+            continue
+        after = entry.get("after")
+        if (success(after) and entry.get("event") == event
+                and entry.get("run_url") == after["last_snapshot_run"]):
+            return True
+        # A legacy snapshot may have proved its last run before a history
+        # ledger existed. Reconcile records that exact prior row in "before".
+        if success(entry.get("before")):
+            return True
+    return False
+
+
 def validate(data):
     if data.get("schema_version") != 1 or not SHA.fullmatch(str(data.get("factory_baseline_sha", ""))):
         raise ValueError("Invalid schema or Factory baseline")
@@ -29,6 +63,9 @@ def validate(data):
     rows = data.get("repositories")
     if not isinstance(rows, list) or not rows:
         raise ValueError("Fleet must contain observed repository slots")
+    history = data.get("history", [])
+    if not isinstance(history, list):
+        raise ValueError("Invalid history")
     ids = [r["id"] for r in rows]
     if len(set(ids)) != len(rows):
         raise ValueError("Duplicate repository IDs")
@@ -58,18 +95,22 @@ def validate(data):
                 raise ValueError("Source provenance does not pin exact repo commit")
             if not r.get("schedule_cron_utc") or not r.get("workflow_file"):
                 raise ValueError("Workflow source missing")
-            for field in ("last_snapshot_run", "open_snapshot_pr", "evidence_url"):
+            for field in ("last_snapshot_run", "last_successful_snapshot_run", "open_snapshot_pr", "evidence_url"):
                 value = r.get(field)
                 if value is not None and not value.startswith(GITHUB + repo + "/"):
                     raise ValueError("Cross-repository evidence URL: " + field)
         if r["bot_pr_verified"]:
-            if r["state"] not in ("PR_FLOW_VERIFIED", "SCHEDULE_VERIFIED") or not r.get("open_snapshot_pr") or not r.get("last_successful_snapshot_run"):
-                raise ValueError("Bot PR state requires live run + bot-created PR")
-        if r["schedule_verified"]:
-            if r.get("last_snapshot_event") != "schedule" or r.get("last_snapshot_result") != "success":
-                raise ValueError("Schedule claim without schedule success")
-        if r["dispatch_verified"] and r.get("last_snapshot_event") != "workflow_dispatch":
-            raise ValueError("Dispatch claim without manual event")
+            # A currently blocked PR flow may still have prior verified bot PR
+            # evidence; preserve the historical claim without hiding the blocker.
+            prior_success_state = r["state"] in ("PR_FLOW_VERIFIED", "SCHEDULE_VERIFIED")
+            current_permission_block = (r["state"] == "BLOCKED_PR_PERMISSION"
+                                        and r.get("error") == "GITHUB_ACTIONS_CREATE_PR_NOT_ALLOWED")
+            if not (prior_success_state or current_permission_block) or not r.get("open_snapshot_pr") or not r.get("last_successful_snapshot_run"):
+                raise ValueError("Bot PR state requires successful run + bot-created PR")
+        if r["schedule_verified"] and not successful_event_receipt(r, history, "schedule"):
+            raise ValueError("Schedule claim without successful schedule receipt")
+        if r["dispatch_verified"] and not successful_event_receipt(r, history, "workflow_dispatch"):
+            raise ValueError("Dispatch claim without successful manual receipt")
     summary = data.get("summary", {})
     expected = {"total": len(rows), "public": len(public), "private": len(private),
                 "workflow_installed": len(rows), "config_verified": len(rows),
