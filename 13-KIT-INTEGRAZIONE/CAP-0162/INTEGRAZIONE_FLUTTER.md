@@ -9,3 +9,10 @@
 7. Misurare differenza dimensione APK, RAM, batteria e latenza prima di adottare dipendenze.
 
 Gate: Riconciliare con Knowledge Graph e link stabili già implementati
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Notes-Ecosistema: 70% → 78%.
+- Motivazione: StableLinks e KnowledgeGraph sono fondazioni verificabili; delta è UX wikilink e rename/repair atomica, non nuovo grafo. Incremento ease moderato, senza provare backlink completi.
+- Evidenze: https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0162.md · https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/domain/stable_links.dart · https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/domain/knowledge_graph.dart
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

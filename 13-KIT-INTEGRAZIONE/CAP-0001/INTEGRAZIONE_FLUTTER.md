@@ -14,3 +14,10 @@
 Verificare conflitti e non spostare eventi fissi
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): FocuSense: 95% → 60%.
+- Motivazione: Anna già CI_VERIFIED; per FocuSense slot liberi hanno valore secondario rispetto a stabilità/privacy, e manca un calendario canonico: proposta non immediata.
+- Evidenze: https://github.com/riccardopinato/Agenda-per-Anna/commit/427306b2637f040dd343b56d9ae738a6a15bb5e8 · https://github.com/riccardopinato/FocuSense/commit/859542aec524a059a8df3dad6078874d65bfad96 · https://github.com/riccardopinato/Agenda-per-Anna/blob/fb476545426fb6bf290e74f53e735fa13616e4e9/lib/src/calendar_free_slots.dart
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

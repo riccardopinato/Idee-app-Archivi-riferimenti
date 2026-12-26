@@ -14,3 +14,10 @@
 Artifact build non e device certification
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Battery_Guard: 83% → 60%.
+- Motivazione: Firma/artifact provenance massimo valore publication, ma D5 Battery Guard e protezioni vault privato non applicabili nel piano attuale; evidence source non basta a certificare distribuzione. Separare le build QA già isolate dal commercial signing, abbassare fattibilità e ease Battery Guard; nessun costo.
+- Evidenze: https://github.com/riccardopinato/Battery_Guard/commit/ea92ff874210239c69417ec9e0f6a91673092f47 · https://github.com/riccardopinato/AppLab/blob/422f70976c2003467feabbef8797ec5e44014e12/scripts/x10_signed_release_provenance.py · https://github.com/riccardopinato/FocuSense/pull/13
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

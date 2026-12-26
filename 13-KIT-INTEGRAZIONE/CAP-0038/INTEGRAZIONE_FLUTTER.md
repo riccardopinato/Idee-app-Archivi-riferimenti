@@ -14,3 +14,10 @@
 Non creare secondo motore per packaging
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): PDF-Pocket-Tools: 80% → 70%.
+- Motivazione: PDF Pocket Tools standalone sovrappone PDF Unifier già avanzato e vicino alla pubblicazione; rinviare packaging, riutilizzare motore senza fork. Fonte esatta live non accessibile / repository alias non risolto: PDF-Pocket-Tools. Stato canonico mantenuto.
+- Evidenze: https://github.com/riccardopinato/PDF-Unifier/commit/4e070adcc8c72bd681c6090cd577755e09d3233a · https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.
