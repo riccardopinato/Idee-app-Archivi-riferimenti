@@ -1,5 +1,11 @@
 # Inbox nuove idee — da valutare e conservare
 
+## WALL-20261221-01 — Luci per le tue foto (21/12/2026)
+
+**IDEA / DA_VALUTARE · non avviare lo sviluppo.** Riferimento pubblico: [Festivitas per iPhone e iPad](https://festivitas.app/), solo come ispirazione. Proposta Android: sfondo animato con una foto scelta dall’utente, lucine lungo i bordi e palette per feste, compleanni e anniversari. Nome provvisorio; codice, grafica e marchio originali.
+
+**Se rivalutata:** primo prototipo con una foto locale, due effetti e anteprima «Imposta sfondo»; verificare resa dietro le icone, comportamento sulla schermata di blocco e consumo su dispositivi reali. Widget foto/conto alla rovescia opzionale: non promettere animazione continua nel widget. Confrontare il possibile riuso di `AL-ANDROID-2026-001` (Adaptive Landscape) prima di aprire un progetto separato. Nessun account o caricamento di foto proposto; nessuna roadmap, implementazione o pubblicazione autorizzata.
+
 ## AUDMAIL-20261126-01…08 — Audit email: otto opportunità registrate (26/11/2026)
 
 **Decisione utente:** registrare tutte le opportunità dell'audit e, dove utile, i miglioramenti nei repository delle app. **IDEA / DA_VALUTARE / NON APPROVATA**; le priorità sotto sono *di ricerca*, non di sviluppo. Le email private **non** sono state pubblicate. [Dossier approfondito con MVP, differenziale, privacy e gate](AUDIT_EMAIL_PROFONDO_8_OPPORTUNITA_2026-11-26.md) · [crosswalk CAP e issues](../12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_EMAIL_8_CAP_CROSSWALK_20261126.md).
