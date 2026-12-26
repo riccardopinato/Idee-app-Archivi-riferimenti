@@ -26,7 +26,7 @@ Questa cartella contiene schede storiche e, per ogni app, tre viste operative di
 | [Downloads-Butler](Downloads-Butler.md) | 1 | [1](Downloads-Butler/DA_VALUTARE.md) | [0](Downloads-Butler/GIA_INTEGRATI.md) | [0](Downloads-Butler/DA_VERIFICARE.md) | [CSV](Downloads-Butler/TABELLA.csv) |
 | [Easy-Debloat](Easy-Debloat.md) | 1 | [1](Easy-Debloat/DA_VALUTARE.md) | [0](Easy-Debloat/GIA_INTEGRATI.md) | [0](Easy-Debloat/DA_VERIFICARE.md) | [CSV](Easy-Debloat/TABELLA.csv) |
 | [EdgeDock](EdgeDock.md) | 1 | [1](EdgeDock/DA_VALUTARE.md) | [0](EdgeDock/GIA_INTEGRATI.md) | [0](EdgeDock/DA_VERIFICARE.md) | [CSV](EdgeDock/TABELLA.csv) |
-| [FocuSense](FocuSense.md) | 16 | [15](FocuSense/DA_VALUTARE.md) | [0](FocuSense/GIA_INTEGRATI.md) | [1](FocuSense/DA_VERIFICARE.md) | [CSV](FocuSense/TABELLA.csv) |
+| [FocuSense](FocuSense.md) | 16 | [14](FocuSense/DA_VALUTARE.md) | [0](FocuSense/GIA_INTEGRATI.md) | [2](FocuSense/DA_VERIFICARE.md) | [CSV](FocuSense/TABELLA.csv) |
 | [GrillBoss](GrillBoss.md) | 1 | [1](GrillBoss/DA_VALUTARE.md) | [0](GrillBoss/GIA_INTEGRATI.md) | [0](GrillBoss/DA_VERIFICARE.md) | [CSV](GrillBoss/TABELLA.csv) |
 | [Home-Assets-Passport](Home-Assets-Passport.md) | 1 | [1](Home-Assets-Passport/DA_VALUTARE.md) | [0](Home-Assets-Passport/GIA_INTEGRATI.md) | [0](Home-Assets-Passport/DA_VERIFICARE.md) | [CSV](Home-Assets-Passport/TABELLA.csv) |
 | [Idee-app-Archivi-riferimenti](Idee-app-Archivi-riferimenti.md) | 2 | [2](Idee-app-Archivi-riferimenti/DA_VALUTARE.md) | [0](Idee-app-Archivi-riferimenti/GIA_INTEGRATI.md) | [0](Idee-app-Archivi-riferimenti/DA_VERIFICARE.md) | [CSV](Idee-app-Archivi-riferimenti/TABELLA.csv) |
@@ -43,7 +43,7 @@ Questa cartella contiene schede storiche e, per ogni app, tre viste operative di
 | [SleepMax-Coach](SleepMax-Coach.md) | 3 | [3](SleepMax-Coach/DA_VALUTARE.md) | [0](SleepMax-Coach/GIA_INTEGRATI.md) | [0](SleepMax-Coach/DA_VERIFICARE.md) | [CSV](SleepMax-Coach/TABELLA.csv) |
 | [Tabletop-Motion-Alarm](Tabletop-Motion-Alarm.md) | 3 | [2](Tabletop-Motion-Alarm/DA_VALUTARE.md) | [0](Tabletop-Motion-Alarm/GIA_INTEGRATI.md) | [1](Tabletop-Motion-Alarm/DA_VERIFICARE.md) | [CSV](Tabletop-Motion-Alarm/TABELLA.csv) |
 | [TasteAI](TasteAI.md) | 9 | [7](TasteAI/DA_VALUTARE.md) | [0](TasteAI/GIA_INTEGRATI.md) | [2](TasteAI/DA_VERIFICARE.md) | [CSV](TasteAI/TABELLA.csv) |
-| [TrailPath](TrailPath.md) | 14 | [12](TrailPath/DA_VALUTARE.md) | [0](TrailPath/GIA_INTEGRATI.md) | [2](TrailPath/DA_VERIFICARE.md) | [CSV](TrailPath/TABELLA.csv) |
+| [TrailPath](TrailPath.md) | 14 | [11](TrailPath/DA_VALUTARE.md) | [0](TrailPath/GIA_INTEGRATI.md) | [3](TrailPath/DA_VERIFICARE.md) | [CSV](TrailPath/TABELLA.csv) |
 | [WEB-002](WEB-002.md) | 1 | [1](WEB-002/DA_VALUTARE.md) | [0](WEB-002/GIA_INTEGRATI.md) | [0](WEB-002/DA_VERIFICARE.md) | [CSV](WEB-002/TABELLA.csv) |
 | [WEB-004](WEB-004.md) | 1 | [1](WEB-004/DA_VALUTARE.md) | [0](WEB-004/GIA_INTEGRATI.md) | [0](WEB-004/DA_VERIFICARE.md) | [CSV](WEB-004/TABELLA.csv) |
 | [WEB-008](WEB-008.md) | 1 | [1](WEB-008/DA_VALUTARE.md) | [0](WEB-008/GIA_INTEGRATI.md) | [0](WEB-008/DA_VERIFICARE.md) | [CSV](WEB-008/TABELLA.csv) |
@@ -51,7 +51,7 @@ Questa cartella contiene schede storiche e, per ogni app, tre viste operative di
 | [WEB-012](WEB-012.md) | 2 | [2](WEB-012/DA_VALUTARE.md) | [0](WEB-012/GIA_INTEGRATI.md) | [0](WEB-012/DA_VERIFICARE.md) | [CSV](WEB-012/TABELLA.csv) |
 | [WEB-014](WEB-014.md) | 2 | [2](WEB-014/DA_VALUTARE.md) | [0](WEB-014/GIA_INTEGRATI.md) | [0](WEB-014/DA_VERIFICARE.md) | [CSV](WEB-014/TABELLA.csv) |
 | [WEB-UTILITY](WEB-UTILITY.md) | 1 | [1](WEB-UTILITY/DA_VALUTARE.md) | [0](WEB-UTILITY/GIA_INTEGRATI.md) | [0](WEB-UTILITY/DA_VERIFICARE.md) | [CSV](WEB-UTILITY/TABELLA.csv) |
-| [Wonderlog](Wonderlog.md) | 35 | [31](Wonderlog/DA_VALUTARE.md) | [0](Wonderlog/GIA_INTEGRATI.md) | [4](Wonderlog/DA_VERIFICARE.md) | [CSV](Wonderlog/TABELLA.csv) |
+| [Wonderlog](Wonderlog.md) | 35 | [30](Wonderlog/DA_VALUTARE.md) | [0](Wonderlog/GIA_INTEGRATI.md) | [5](Wonderlog/DA_VERIFICARE.md) | [CSV](Wonderlog/TABELLA.csv) |
 | [Work-Time-Keeper](Work-Time-Keeper.md) | 4 | [4](Work-Time-Keeper/DA_VALUTARE.md) | [0](Work-Time-Keeper/GIA_INTEGRATI.md) | [0](Work-Time-Keeper/DA_VERIFICARE.md) | [CSV](Work-Time-Keeper/TABELLA.csv) |
 | [World-Days](World-Days.md) | 10 | [3](World-Days/DA_VALUTARE.md) | [0](World-Days/GIA_INTEGRATI.md) | [7](World-Days/DA_VERIFICARE.md) | [CSV](World-Days/TABELLA.csv) |
 

@@ -1,4 +1,4 @@
-# FocuSense — Da valutare (15)
+# FocuSense — Da valutare (14)
 
 Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, senza soglie di score. Non comprende integrazioni parziali, dichiarate o verificate.
 
@@ -10,7 +10,6 @@ Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, 
 | [CAP-0109](../../REGISTRO_CAPABILITY/CAP-0109.md) | Sessioni Focus/Pomodoro collegate a note e protezione opzionale | 91 | 70% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0109/README.md) | Riutilizzare eventuali timer FocusSense prima del codice; persistenza dopo app pause, gestione lifecycle e background Android, DND soltanto con permesso/azione esplicita; non promettere blocco siti. |
 | [CAP-0065](../../REGISTRO_CAPABILITY/CAP-0065.md) | Routine wearable e battery optimization audit | 90 | 70% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0065/README.md) | Test OEM reale multi dispositivo e Doze |
 | [CAP-0001](../../REGISTRO_CAPABILITY/CAP-0001.md) | Pianificazione di slot liberi | 86 | 60% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0001/README.md) | Anna: test fisici suggerimenti slot e avvisi sovrapposizione; dati esterni solo se autorizzati, nessuna scrittura automatica. Altre app: integrazione ancora proposta. |
-| [CAP-0184](../../REGISTRO_CAPABILITY/CAP-0184.md) | Serie abitudini e obiettivi di continuità con storico | 83 | 82% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0184/README.md) | Distinguere dalla heatmap CAP-0145 |
 | [CAP-0145](../../REGISTRO_CAPABILITY/CAP-0145.md) | Heatmap locale di ricordi, attività e abitudini volontarie | 83 | 65% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0145/README.md) | No health/diagnostic claims, no dati ciclo/Vault in UI ordinaria, no esempi +40% spacciati per risultati; test missingness e permessi. |
 | [CAP-0063](../../REGISTRO_CAPABILITY/CAP-0063.md) | Momenti ideali per focus in calendario | 80 | 90% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0063/README.md) | Consenso e niente spostamento eventi involontario |
 | [CAP-0153](../../REGISTRO_CAPABILITY/CAP-0153.md) | Previsione prudente di completamento studio e progetti | 80 | 67% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0153/README.md) | Minimo storico, anomalie, weekend e pause, intervallo di confidenza onesto, mai date certe da campioni scarsi. |

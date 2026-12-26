@@ -9512,7 +9512,7 @@
       "description": "Diagnosi degli stati di sensori accessi e notifiche",
       "app_states": {
         "Phone-Guard": "SOURCE_REPORTED",
-        "TrailPath": "PROPOSTA",
+        "TrailPath": "SOURCE_REPORTED",
         "Battery_Guard": "SOURCE_REPORTED",
         "Agenda-per-Anna": "CI_VERIFIED"
       },
@@ -9659,6 +9659,36 @@
           "after_state": "CI_VERIFIED",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "TrailPath": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/TrailPath",
+          "source_sha": "a771554248723f934b76ca74860855e38e538c91",
+          "source_path": "lib/infrastructure/safety/device_safety_service.dart",
+          "source_blob": "3f7c798c50298afdc02b72a2bce3c9222f50adb5",
+          "test_path": "test/infrastructure/permissions/runtime_permission_diagnostics_test.dart",
+          "test_blob": "d8cc167c1079ff7028102b6e73e4b397a165b0a4",
+          "source_url": "https://github.com/riccardopinato/TrailPath/blob/a771554248723f934b76ca74860855e38e538c91/lib/infrastructure/safety/device_safety_service.dart",
+          "test_url": "https://github.com/riccardopinato/TrailPath/blob/a771554248723f934b76ca74860855e38e538c91/test/infrastructure/permissions/runtime_permission_diagnostics_test.dart",
+          "pr": "https://github.com/riccardopinato/TrailPath/pull/54",
+          "ci_exact_head_sha": "a771554248723f934b76ca74860855e38e538c91",
+          "ci_runs": [
+            {
+              "name": "TrailPath CI",
+              "url": "https://github.com/riccardopinato/TrailPath/actions/runs/51952696456",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Safety Check read-only: stati espliciti non verificati/indisponibili per batteria, mappa offline, localizzazione, risparmio, permesso foreground e notifiche; gestione contraddizioni fail-closed, impostazioni solo su tap.",
+          "remaining_contract": "Revoca OEM, consegna reale notifiche, funzionamento sensori/engine e QA fisica. AppLab emulatore non prova dispositivo/OEM.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -10277,7 +10307,7 @@
         "type": "EXTERNAL_REPO_RESEARCH",
         "ref": "https://github.com/tobi/disktree/tree/9b18b272ca3c5a145f6ff58eaf89dc4d311eeaea"
       },
-      "next_gate": "Scansione progressiva read-only, treemap per dimensione, selezione esplicita, conferma eliminazione o esportazione e rollback ove disponibile. Non replicare accesso MFT/NTFS nel sandbox Android.",
+      "next_gate": "Omni #106: treemap read-only già integrata; solo delta residuo, non duplicarla. Scansione progressiva read-only, treemap per dimensione, selezione esplicita, conferma eliminazione o esportazione e rollback ove disponibile. Non replicare accesso MFT/NTFS nel sandbox Android.",
       "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
@@ -10367,6 +10397,36 @@
           "after_state": "PROPOSTA",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Android-Omni-Cleaner": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Android-Omni-Cleaner",
+          "source_sha": "a8cbf6804b1003542ef4867a5216856272fcda80",
+          "source_path": "app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemap.kt",
+          "source_blob": "fc97ad6042d42887081fba6e4b9391c1540796d0",
+          "test_path": "app/src/test/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemapLayoutTest.kt",
+          "test_blob": "78367b45098e51bfee55b7d89ac5dd20b664541a",
+          "source_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/a8cbf6804b1003542ef4867a5216856272fcda80/app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemap.kt",
+          "test_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/a8cbf6804b1003542ef4867a5216856272fcda80/app/src/test/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemapLayoutTest.kt",
+          "pr": "https://github.com/riccardopinato/Android-Omni-Cleaner/pull/106",
+          "ci_exact_head_sha": "a8cbf6804b1003542ef4867a5216856272fcda80",
+          "ci_runs": [
+            {
+              "name": "Android CI",
+              "url": "https://github.com/riccardopinato/Android-Omni-Cleaner/actions/runs/51953747162",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Treemap proporzionale read-only sull'inventario già presente, dieci categorie + aggregato, filtro e lista accessibile; snapshot obsoleto disabilita interazione.",
+          "remaining_contract": "Non introduce scansione progressiva, eliminazione/export/rollback; prove fisiche accessibilità e volume reale. Stato PROPOSTA mantenuto per il vincolo storico A4-016 (script confronta stato canonico con snapshot 10 dicembre). Non reimplementare treemap.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -19160,7 +19220,7 @@
       "app_states": {
         "Notes-Ecosistema": "SOURCE_REPORTED",
         "Agenda-per-Anna": "PROPOSTA",
-        "Wonderlog": "PROPOSTA",
+        "Wonderlog": "SOURCE_REPORTED",
         "PDF-Unifier": "PROPOSTA"
       },
       "source": {
@@ -19314,6 +19374,46 @@
           "android_device_qa": "NOT_VERIFIED",
           "certified_golden": false,
           "audit_report": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/e15ecc5f4c24a0aa6eeaed9d5659797275cb7052/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_ANNA_STEP3_RECONCILIAZIONE_2026-11-07.md"
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Wonderlog": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Wonderlog",
+          "source_sha": "f47533a1aec452138c44fcdbd7b88455cf49a0c4",
+          "source_path": "flutter/lib/features/search/domain/search_engine.dart",
+          "source_blob": "698edbeacd63603bc4410762f18a2d13f3600567",
+          "test_path": "flutter/test/search_engine_test.dart",
+          "test_blob": "ed59461ea750725f10b4cb056f7180111909e974",
+          "source_url": "https://github.com/riccardopinato/Wonderlog/blob/f47533a1aec452138c44fcdbd7b88455cf49a0c4/flutter/lib/features/search/domain/search_engine.dart",
+          "test_url": "https://github.com/riccardopinato/Wonderlog/blob/f47533a1aec452138c44fcdbd7b88455cf49a0c4/flutter/test/search_engine_test.dart",
+          "pr": "https://github.com/riccardopinato/Wonderlog/pull/46",
+          "ci_exact_head_sha": "f47533a1aec452138c44fcdbd7b88455cf49a0c4",
+          "ci_runs": [
+            {
+              "name": "Wonderlog Stable Web Preview",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549303",
+              "conclusion": "success"
+            },
+            {
+              "name": "Wonderlog Flutter Foundation",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549309",
+              "conclusion": "success"
+            },
+            {
+              "name": "Wonderlog Apple Build Gate",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549284",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Fallback volontario dopo zero risultati letterali, una sola parola latina 4–24 caratteri, un edit, massimo 5000 candidati e 80 risultati, stesso scope di visibilità; sei lingue UI.",
+          "remaining_contract": "Alias, Unicode/grapheme generale, qualità e prestazioni misurate su corpus reali, ACL/cambio account e QA fisica; non duplicare il fallback già in main.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -22374,7 +22474,7 @@
       },
       "description": "Contratto E0 di ricerca: Serie abitudini e obiettivi di continuità con storico. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
       "app_states": {
-        "FocuSense": "PROPOSTA",
+        "FocuSense": "SOURCE_REPORTED",
         "Agenda-per-Anna": "PROPOSTA"
       },
       "source": {
@@ -22456,6 +22556,36 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "FocuSense": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/FocuSense",
+          "source_sha": "cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08",
+          "source_path": "app/src/main/java/com/utilitylab/focussense/domain/GamificationEngine.kt",
+          "source_blob": "7ed7b8ece07028316048ea9825a270bb9dafe525",
+          "test_path": "app/src/test/java/com/utilitylab/focussense/domain/GamificationEngineTest.kt",
+          "test_blob": "d98adf10e239888c41290a87859edab342990efd",
+          "source_url": "https://github.com/riccardopinato/FocuSense/blob/cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08/app/src/main/java/com/utilitylab/focussense/domain/GamificationEngine.kt",
+          "test_url": "https://github.com/riccardopinato/FocuSense/blob/cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08/app/src/test/java/com/utilitylab/focussense/domain/GamificationEngineTest.kt",
+          "pr": "https://github.com/riccardopinato/FocuSense/pull/14",
+          "ci_exact_head_sha": "cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08",
+          "ci_runs": [
+            {
+              "name": "Android CI & Signed Release",
+              "url": "https://github.com/riccardopinato/FocuSense/actions/runs/51943022737",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Continuità focus opt-in OFF di default, obiettivi settimanali tramite GamificationEngine già presente; date/fusi, attività futura esclusa, XP invariati.",
+          "remaining_contract": "Non è motore generale di abitudini: storico completo, pause/freeze/ripristino, confini CAP-0112/0145/0101 e QA fisica da verificare; decisione prodotto DA_VALUTARE invariata.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
+        }
       }
     },
     {

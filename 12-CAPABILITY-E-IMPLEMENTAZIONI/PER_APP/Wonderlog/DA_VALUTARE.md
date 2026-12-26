@@ -1,4 +1,4 @@
-# Wonderlog — Da valutare (31)
+# Wonderlog — Da valutare (30)
 
 Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, senza soglie di score. Non comprende integrazioni parziali, dichiarate o verificate.
 
@@ -6,7 +6,6 @@ Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, 
 
 | CAP ID | Capability | Priorità | Facilità | Stato per app | Fonte / prova | Prossimo controllo |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CAP-0152](../../REGISTRO_CAPABILITY/CAP-0152.md) | Ricerca fuzzy offline per refusi e alias | 96 | 90% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0152/README.md) | Top-K bounded, grapheme, token di 1 carattere, soglie false-match, 500/5000 record e nessuna fuga da Shared Spaces. |
 | [CAP-0017](../../REGISTRO_CAPABILITY/CAP-0017.md) | Universal Delete Trash e lifecycle audit | 94 | 80% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0017/README.md) | Regression entita-per-entita e file orfani; niente duplicazione lifecycle |
 | [CAP-0160](../../REGISTRO_CAPABILITY/CAP-0160.md) | Estrazione TF-IDF di parole chiave e tag suggeriti | 91 | 84% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0160/README.md) | Tokenizzazione IT/EN/ES/FR/DE/PT, stopwords, IDF stabile, shared ACL, gestione corpus piccolo, preview prima di tag writer. |
 | [CAP-0027](../../REGISTRO_CAPABILITY/CAP-0027.md) | Cattura universale condividi link testo immagine | 90 | 80% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0027/README.md) | Android share intent e consenso senza import occulto |
