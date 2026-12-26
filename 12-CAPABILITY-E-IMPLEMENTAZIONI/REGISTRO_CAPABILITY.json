@@ -3531,6 +3531,36 @@
           "certified_golden": false,
           "source_evidence": "REPOSITORY_SHA_README_TARGETED_SOURCE_OR_TOPIC_E0_RESEARCH_ONLY"
         }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Agenda-per-Anna": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Agenda-per-Anna",
+          "source_sha": "2be2963025f621ef60b326c04d23b72fe54c4ac5",
+          "source_path": "lib/src/unified_capture.dart",
+          "source_blob": "d792c06d395050f9435de7f678f02e60b9ec088e",
+          "test_path": "test/cap0027_external_capture_scope_test.dart",
+          "test_blob": "0f67a53972093ce7a7557524742449a7bd8f6500",
+          "source_url": "https://github.com/riccardopinato/Agenda-per-Anna/blob/2be2963025f621ef60b326c04d23b72fe54c4ac5/lib/src/unified_capture.dart",
+          "test_url": "https://github.com/riccardopinato/Agenda-per-Anna/blob/2be2963025f621ef60b326c04d23b72fe54c4ac5/test/cap0027_external_capture_scope_test.dart",
+          "pr": "https://github.com/riccardopinato/Agenda-per-Anna/pull/399",
+          "ci_exact_head_sha": "2be2963025f621ef60b326c04d23b72fe54c4ac5",
+          "ci_runs": [
+            {
+              "name": "Development checks",
+              "url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/51962577185",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Cattura esterna testo/foto e salvataggio Inbox/diario accodato restano vincolati ad account+epoch originali; rollback limitato alla proiezione ottimistica esatta, cleanup media temporanei conservativo. 8 test CAP0027 e 7 regressioni P0, 1049 test passati / 11 skipped.",
+          "remaining_contract": "Preservare SOURCE_CONFIRMED; QA share target Android reale, consensi, media grandi/corrotti, revoca e cambio account su dispositivi/PWA. Non e nuova feature o certificazione end-to-end, ne include i file editor obsoleto; nessuna duplicazione del core esistente.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
+        }
       }
     },
     {
@@ -19777,7 +19807,7 @@
       },
       "description": "Ramer–Douglas–Peucker parametrizzato in metri, originale immutato",
       "app_states": {
-        "TrailPath": "PROPOSTA",
+        "TrailPath": "SOURCE_REPORTED",
         "Wonderlog": "PROPOSTA",
         "CamperBoss": "PROPOSTA"
       },
@@ -19857,6 +19887,36 @@
           "after_state": "PROPOSTA",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "TrailPath": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/TrailPath",
+          "source_sha": "bbeb4a537046907134c0206cfde8989cd835d949",
+          "source_path": "lib/core/domain/geo_math.dart",
+          "source_blob": "3599e1caa447c0947580821ab126e57c55a94704",
+          "test_path": "test/core/domain/geo_math_test.dart",
+          "test_blob": "7d738bd0350f3e244999c632f1d9e526b6c15791",
+          "source_url": "https://github.com/riccardopinato/TrailPath/blob/bbeb4a537046907134c0206cfde8989cd835d949/lib/core/domain/geo_math.dart",
+          "test_url": "https://github.com/riccardopinato/TrailPath/blob/bbeb4a537046907134c0206cfde8989cd835d949/test/core/domain/geo_math_test.dart",
+          "pr": "https://github.com/riccardopinato/TrailPath/pull/55",
+          "ci_exact_head_sha": "bbeb4a537046907134c0206cfde8989cd835d949",
+          "ci_runs": [
+            {
+              "name": "TrailPath CI",
+              "url": "https://github.com/riccardopinato/TrailPath/actions/runs/51960429719",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Anteprima planner nativa e web: semplificazione EPSG:3857 limitata a 1,5 m proiettati; endpoint, waypoint e giunzioni originali esatti, fallback conservativo per coordinate non finite, poli, antimeridiano e budget; originale immutato. 93 test e AppLab PASS.",
+          "remaining_contract": "Nessuna semplificazione di registrazione, navigazione, esportazione GPX o storico; prestazioni e precisione percettiva su dispositivi/corpora reali ancora da verificare. Non duplicare il core planner gia in main; 1,5 m proiettati non e garanzia geodetica.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },

@@ -4,7 +4,7 @@
 
 **Nessuna soglia numerica predefinita:** tutte le opportunità non confermate integrate restano visibili, anche con punteggi sbilanciati (es. priorità 90 e facilità 82). Le soglie come 85/85 sono soltanto filtri facoltativi, se richiesti esplicitamente, mai criteri di esclusione dal catalogo. Le due dimensioni restano indipendenti e per singola app. Ordine: priorità decrescente; facilità decrescente a parità di priorità. Le voci con codice non provato, parziale o già riportato in audit rimangono in **Verifica stato**, non nella coda delle nuove implementazioni.
 
-## Tutte le capability ancora da valutare (304)
+## Tutte le capability ancora da valutare (303)
 
 | App | Capability | Priorità | Facilità | Stato | Prossimo gate |
 | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,6 @@
 | CamperBoss | [CAP-0156](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0156.md) Semplificazione reversibile di tracce e polilinee GPX | 89 | 86% | PROPOSTA | Lat/lon finiti, antimeridiano e poli, endpoint/waypoint protetti, errore massimo verificato, nessuna mutazione dello storico. |
 | TasteAI | [CAP-0155](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0155.md) Associazioni ingredienti e ricette offline con Apriori | 89 | 84% | PROPOSTA | Corpus minimo, support/confidence/lift, ingredienti canonici, lingua, allergeni, nessuna aggiunta automatica a spesa. |
 | In-Cucina-con-gli-Anime | [CAP-0155](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0155.md) Associazioni ingredienti e ricette offline con Apriori | 89 | 82% | PROPOSTA | Corpus minimo, support/confidence/lift, ingredienti canonici, lingua, allergeni, nessuna aggiunta automatica a spesa. |
-| TrailPath | [CAP-0156](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0156.md) Semplificazione reversibile di tracce e polilinee GPX | 89 | 82% | PROPOSTA | Lat/lon finiti, antimeridiano e poli, endpoint/waypoint protetti, errore massimo verificato, nessuna mutazione dello storico. |
 | MealMate | [CAP-0155](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0155.md) Associazioni ingredienti e ricette offline con Apriori | 89 | 77% | PROPOSTA | Corpus minimo, support/confidence/lift, ingredienti canonici, lingua, allergeni, nessuna aggiunta automatica a spesa. |
 | Notes-Ecosistema | [CAP-0002](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0002.md) Creazione eventi da linguaggio naturale | 88 | 95% | PROPOSTA | Anna: QA fisico parser locale EN/IT/ES/FR/PT, preview, fusi orari ambigui e conferma prima della scrittura; altri consumer no |
 | Notes-Ecosistema | [CAP-0013](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0013.md) Collection e ricerca locale | 88 | 95% | PROPOSTA | Verificare performance e origine dei risultati |
@@ -313,7 +312,7 @@
 | DeskPilot | [CAP-0088](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0088.md) Workspace Android desktop virtuale con capability probe | 45 | 26% | PROPOSTA | Rimandato: Dextop GPLv3, usa hidden API e runtime privilegiati; Samsung OneUI moderno prevalente, Xiaomi/HyperOS disabilitato |
 | EdgeDock | [CAP-0088](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0088.md) Workspace Android desktop virtuale con capability probe | 45 | 26% | PROPOSTA | Rimandato: Dextop GPLv3, usa hidden API e runtime privilegiati; Samsung OneUI moderno prevalente, Xiaomi/HyperOS disabilitato |
 
-## Verificare lo stato prima di proporre sviluppo (129)
+## Verificare lo stato prima di proporre sviluppo (130)
 
 Queste voci potrebbero essere **già in codice**. Non proporle come nuove feature finché non si controllano app, codice, SHA e test.
 
@@ -362,6 +361,7 @@ Queste voci potrebbero essere **già in codice**. Non proporle come nuove featur
 | Agenda-per-Anna | [CAP-0068](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0068.md) AppLab evidence ladder exact SHA | 90 | 65% | SOURCE_REPORTED / INFRA_SOURCE | Mai inferire device PASS da CI |
 | AppLab | [CAP-0068](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0068.md) AppLab evidence ladder exact SHA | 90 | 65% | SOURCE_REPORTED | Mai inferire device PASS da CI |
 | Battery_Guard | [CAP-0067](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0067.md) Release Android firmato artifact provenance | 90 | 60% | SOURCE_REPORTED | Artifact build non e device certification |
+| TrailPath | [CAP-0156](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0156.md) Semplificazione reversibile di tracce e polilinee GPX | 89 | 82% | SOURCE_REPORTED | Lat/lon finiti, antimeridiano e poli, endpoint/waypoint protetti, errore massimo verificato, nessuna mutazione dello storico. |
 | Agenda-per-Anna | [CAP-0023](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0023.md) Design System Flutter token-first | 89 | 80% | SOURCE_REPORTED / EXISTING_SOURCE | Riuso pattern non diventa Golden automaticamente |
 | Design-App | [CAP-0023](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0023.md) Design System Flutter token-first | 89 | 80% | SOURCE_REPORTED | Riuso pattern non diventa Golden automaticamente |
 | Wonderlog | [CAP-0023](12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0023.md) Design System Flutter token-first | 89 | 80% | SOURCE_REPORTED | Riuso pattern non diventa Golden automaticamente |

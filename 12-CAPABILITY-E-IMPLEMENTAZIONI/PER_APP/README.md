@@ -43,7 +43,7 @@ Questa cartella contiene schede storiche e, per ogni app, tre viste operative di
 | [SleepMax-Coach](SleepMax-Coach.md) | 3 | [3](SleepMax-Coach/DA_VALUTARE.md) | [0](SleepMax-Coach/GIA_INTEGRATI.md) | [0](SleepMax-Coach/DA_VERIFICARE.md) | [CSV](SleepMax-Coach/TABELLA.csv) |
 | [Tabletop-Motion-Alarm](Tabletop-Motion-Alarm.md) | 3 | [2](Tabletop-Motion-Alarm/DA_VALUTARE.md) | [0](Tabletop-Motion-Alarm/GIA_INTEGRATI.md) | [1](Tabletop-Motion-Alarm/DA_VERIFICARE.md) | [CSV](Tabletop-Motion-Alarm/TABELLA.csv) |
 | [TasteAI](TasteAI.md) | 9 | [7](TasteAI/DA_VALUTARE.md) | [0](TasteAI/GIA_INTEGRATI.md) | [2](TasteAI/DA_VERIFICARE.md) | [CSV](TasteAI/TABELLA.csv) |
-| [TrailPath](TrailPath.md) | 14 | [11](TrailPath/DA_VALUTARE.md) | [0](TrailPath/GIA_INTEGRATI.md) | [3](TrailPath/DA_VERIFICARE.md) | [CSV](TrailPath/TABELLA.csv) |
+| [TrailPath](TrailPath.md) | 14 | [10](TrailPath/DA_VALUTARE.md) | [0](TrailPath/GIA_INTEGRATI.md) | [4](TrailPath/DA_VERIFICARE.md) | [CSV](TrailPath/TABELLA.csv) |
 | [WEB-002](WEB-002.md) | 1 | [1](WEB-002/DA_VALUTARE.md) | [0](WEB-002/GIA_INTEGRATI.md) | [0](WEB-002/DA_VERIFICARE.md) | [CSV](WEB-002/TABELLA.csv) |
 | [WEB-004](WEB-004.md) | 1 | [1](WEB-004/DA_VALUTARE.md) | [0](WEB-004/GIA_INTEGRATI.md) | [0](WEB-004/DA_VERIFICARE.md) | [CSV](WEB-004/TABELLA.csv) |
 | [WEB-008](WEB-008.md) | 1 | [1](WEB-008/DA_VALUTARE.md) | [0](WEB-008/GIA_INTEGRATI.md) | [0](WEB-008/DA_VERIFICARE.md) | [CSV](WEB-008/TABELLA.csv) |
