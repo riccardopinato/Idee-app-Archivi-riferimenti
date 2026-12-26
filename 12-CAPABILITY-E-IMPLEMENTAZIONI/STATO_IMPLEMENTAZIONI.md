@@ -1,12 +1,12 @@
-# Stato delle implementazioni — audit 2026-12-10
+# Stato delle implementazioni — audit 2026-12-26
 
 Gli stati sono **per app**, non globali. `SOURCE_REPORTED` indica fonte repo/audit consultata, non esecuzione del codice ne CI/DEVICE PASS verificati in questa sessione.
 
 | Stato | Associamenti app-capability | Interpretazione |
 | --- | --- | --- |
-| PROPOSTA | 314 | Idea non approvata / nessun codice verificato qui |
+| PROPOSTA | 310 | Idea non approvata / nessun codice verificato qui |
 | ROADMAP_STORICA | 15 | Indicata in roadmap o decisione storica; richiede verifica live |
-| SOURCE_REPORTED | 98 | Roadmap/audit dichiara sorgente presente; non provato runtime in questo audit |
+| SOURCE_REPORTED | 102 | Roadmap/audit dichiara sorgente presente; non provato runtime in questo audit |
 | DONOR_REPORTED | 2 | Repo donor documentato; riuso non ancora validato |
 | SOURCE_CONFIRMED | 2 | Implementazione verificata con riferimento puntuale a codice e commit |
 | CI_VERIFIED | 10 | CI exact-head verde per questa capability nel repository autorevole |
@@ -72,7 +72,7 @@ Gli stati sono **per app**, non globali. `SOURCE_REPORTED` indica fonte repo/aud
 | CAP-0071 Offline content packs incremental sync | World-Days (SOURCE_REPORTED), CamperBoss (SOURCE_REPORTED), Notes-Ecosistema (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/06-SINERGIE-E-INTEGRAZIONI/OPPORTUNITA_RIUSO_2026-10-30.md |
 | CAP-0072 Entitlement RevenueCat provider truth | Agenda-per-Anna (SOURCE_REPORTED), TasteAI (SOURCE_REPORTED) | https://github.com/riccardopinato/Agenda-per-Anna/blob/main/docs/ROADMAP.md |
 | CAP-0073 AdMob UMP consent gating | World-Days (SOURCE_REPORTED), In-Cucina-con-gli-Anime (SOURCE_REPORTED), Battery_Guard (SOURCE_REPORTED) | https://github.com/riccardopinato/World-Days/blob/main/ROADMAP.md |
-| CAP-0077 Health check permessi nativi per-capability | Phone-Guard (SOURCE_REPORTED), Battery_Guard (SOURCE_REPORTED), Agenda-per-Anna (CI_VERIFIED) | https://github.com/riccardopinato/Agenda-per-Anna/blob/fb476545426fb6bf290e74f53e735fa13616e4e9/lib/src/capability_health.dart |
+| CAP-0077 Health check permessi nativi per-capability | Phone-Guard (SOURCE_REPORTED), TrailPath (SOURCE_REPORTED), Battery_Guard (SOURCE_REPORTED), Agenda-per-Anna (CI_VERIFIED) | https://github.com/riccardopinato/Agenda-per-Anna/blob/fb476545426fb6bf290e74f53e735fa13616e4e9/lib/src/capability_health.dart |
 | CAP-0080 Document expiry and asset passport | CamperBoss (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md |
 | CAP-0081 Phone protection sensitivity adviser | Phone-Guard (SOURCE_REPORTED) | https://github.com/riccardopinato/Phone-Guard/blob/main/ROADMAP.md |
 | CAP-0082 Deterministic UI design artwork | World-Days (SOURCE_REPORTED) | https://github.com/riccardopinato/Design-App/blob/main/registry/DESIGN_REGISTRY.yaml |
@@ -88,8 +88,10 @@ Gli stati sono **per app**, non globali. `SOURCE_REPORTED` indica fonte repo/aud
 | CAP-0116 Deduplicazione semantica note con merge reversibile | Notes-Ecosistema (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md |
 | CAP-0142 Capsule e lettere a apertura programmata | Agenda-per-Anna (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/ANNA_NOTEBOOKLM_2026-11-02.md |
 | CAP-0144 Widget contestuali privacy-safe per agenda e contenuti condivisi | Agenda-per-Anna (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/ANNA_NOTEBOOKLM_2026-11-02.md |
-| CAP-0152 Ricerca fuzzy offline per refusi e alias | Notes-Ecosistema (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md |
+| CAP-0152 Ricerca fuzzy offline per refusi e alias | Notes-Ecosistema (SOURCE_REPORTED), Wonderlog (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md |
+| CAP-0156 Semplificazione reversibile di tracce e polilinee GPX | TrailPath (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md |
 | CAP-0158 Soglie adattive con isteresi per luce e prossimità | Pocket-Guard (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md |
 | CAP-0160 Estrazione TF-IDF di parole chiave e tag suggeriti | Notes-Ecosistema (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md |
+| CAP-0184 Serie abitudini e obiettivi di continuità con storico | FocuSense (SOURCE_REPORTED) | https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json |
 
 Non promuovere a `CI_VERIFIED`, `DEVICE_VERIFIED` o `RELEASE` senza evidence esatta del repo e della build pertinente.

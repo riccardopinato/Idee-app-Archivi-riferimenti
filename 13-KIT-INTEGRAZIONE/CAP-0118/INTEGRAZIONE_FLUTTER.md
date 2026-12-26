@@ -14,3 +14,10 @@
 Il thread spiega diff testuale/semantico, non fornisce un'app donor: pattern di riferimento; attenzione a OCR e riconciliazione pagine. Verificare architettura e licensing nel Product Bible prima di integrare.
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): PDF-Unifier: 85% → 90%.
+- Motivazione: PDF Unifier ha estrazione testo bounded e salvataggio verificato: confronto testuale estratto è fattibile senza cloud, ma OCR/scansioni e confronto visuale restano distinti. Notes HOLD; proposta per PDF dopo release freeze.
+- Evidenze: https://github.com/riccardopinato/PDF-Unifier/blob/4e070adcc8c72bd681c6090cd577755e09d3233a/app/src/main/java/com/example/PdfTextExtraction.kt · https://github.com/riccardopinato/PDF-Unifier/blob/4e070adcc8c72bd681c6090cd577755e09d3233a/app/src/main/java/com/example/PdfEngine.kt · https://github.com/riccardopinato/PDF-Unifier/actions/runs/51935070308 · https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0118.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

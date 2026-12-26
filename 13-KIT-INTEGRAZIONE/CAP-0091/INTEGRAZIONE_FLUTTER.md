@@ -14,3 +14,10 @@
 Distinguere view state (camera, zoom, layers) da percorso/ricordi privati; share URL/file su azione volontaria, nessuna chiave API, token o posizione personale inclusa.
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Wonderlog: 80% → 85%.
+- Motivazione: Wonderlog ha map view e filtri: esportazione camera/layer senza ricordi privati fattibile come delta. TrailPath e CamperBoss solo dopo verifica oscuramento percorsi/posizioni; fotografia proposta.
+- Evidenze: https://github.com/riccardopinato/Wonderlog/blob/4d507d298c187fa35e223c498f70db37a0abf189/flutter/lib/features/map_memories/presentation/journey_map_page.dart · https://github.com/riccardopinato/TrailPath/blob/ab46b2738623f525d94a46f8cb51c313c43df196/lib/features/planner/presentation/planner_map_toolbar.dart · https://github.com/riccardopinato/CamperBoss/blob/fe3b10d435e120cc952a90cd6bc06c66b6b2521a/lib/core/config/map_engine_v2_config.dart · https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0091.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

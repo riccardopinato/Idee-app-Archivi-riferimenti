@@ -14,3 +14,10 @@
 API gratuita meteo non commerciale non usare con Ads
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): CamperBoss: 75% → 60%.
+- Motivazione: CamperBoss WeatherService richiede coordinate reali ed endpoint commerciale configurato; senza provider fallisce esplicitamente. Abbassare fattibilità CAP e facilità CamperBoss, nessuna stima di licenza per TrailPath/foto/GrillBoss.
+- Evidenze: https://github.com/riccardopinato/CamperBoss/blob/fe3b10d435e120cc952a90cd6bc06c66b6b2521a/lib/core/services/weather_service.dart
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

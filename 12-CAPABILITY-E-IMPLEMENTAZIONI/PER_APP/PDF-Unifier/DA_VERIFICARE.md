@@ -8,7 +8,7 @@ Derivato dal registro canonico per la **singola app**. Riuso parziale, sorgente 
 | --- | --- | --- | --- | --- | --- | --- |
 | [CAP-0037](../../REGISTRO_CAPABILITY/CAP-0037.md) | Operazioni PDF split merge rotate lock | 98 | 95% | SOURCE_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0037/README.md) | Verificare motore originale licenza e compatibilita Flutter |
 | [CAP-0035](../../REGISTRO_CAPABILITY/CAP-0035.md) | OCR immagini e documenti on device | 92 | 75% | SOURCE_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0035/README.md) | Audit licenza ML Kit e processi media originali |
-| [CAP-0008](../../REGISTRO_CAPABILITY/CAP-0008.md) | Import foto PDF delle schede workout | 75 | 85% | DONOR_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0008/README.md) | Verificare parser e conservazione file originale |
-| [CAP-0038](../../REGISTRO_CAPABILITY/CAP-0038.md) | PDF Pocket Tools packaging standalone | 75 | 85% | DONOR_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0038/README.md) | Non creare secondo motore per packaging |
+| [CAP-0008](../../REGISTRO_CAPABILITY/CAP-0008.md) | Import foto PDF delle schede workout | 71 | 85% | DONOR_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0008/README.md) | Verificare parser e conservazione file originale |
+| [CAP-0038](../../REGISTRO_CAPABILITY/CAP-0038.md) | PDF Pocket Tools packaging standalone | 56 | 85% | DONOR_REPORTED | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0038/README.md) | Non creare secondo motore per packaging |
 
 **Totale associazioni app:** 16. Nessuna modifica alla roadmap o al codice dell'app.

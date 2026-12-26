@@ -1,3 +1,8 @@
+
+## 2026-12-26 — Evidenze delivery parziali CAP
+- CAP-0152 Wonderlog #46, CAP-0083 Omni #106, CAP-0077 TrailPath #54, CAP-0184 FocuSense #14: quattro scope source-only mergiati e CI post-main esatte verdi. Wonderlog, TrailPath e FocuSense in SOURCE_REPORTED (verifica stato); Omni conserva PROPOSTA per vincolo storico A4-016, ma treemap esplicitamente già integrata da non duplicare. Nessuna promozione full, device, release, Golden o decisione prodotto; ranking e 199 CAP / 441 associazioni invariati. Evidenze e gate residui nel registro unico.
+## 2026-12-26 — Rivalutazione priorità CAP
+- [Audit portfolio](../12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.md): 199 CAP / 441 associazioni; 46 record aggiornati, 26 score, 44 ease, 0 promozioni canoniche, 7 prove CI/PR conservate. Nessuna nuova release, device proof, HOLD o roadmap.
 ## 2026-12-15 — Provenienza Control Center, riconciliazione CAP
 - 199 CAP / 441 associazioni: confronto completo dei campi proiettati senza differenze; pin del registro aggiornato, nessun cambio delle evidenze consumer.
 - Sync Health allineato a Golden v32, delta artifact e verifica parziale; storico e date di evidenza conservati.

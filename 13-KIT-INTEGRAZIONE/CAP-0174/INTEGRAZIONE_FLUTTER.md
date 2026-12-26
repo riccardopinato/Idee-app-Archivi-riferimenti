@@ -9,3 +9,10 @@
 7. Misurare differenza dimensione APK, RAM, batteria e latenza prima di adottare dipendenze.
 
 Gate: Prima confrontare CAP-0103, -0105, -0096
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Notes-Ecosistema: 70% → 78%.
+- Motivazione: ProjectWorkViews ha boardLanes TODO/DOING/DONE/REFERENCE e proiezioni; limiti WIP e swimlane sono delta circoscritto, non nuova board. Task readiness e workload sono basi da riusare.
+- Evidenze: https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0174.md · https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/domain/project_workspace.dart · https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/domain/project_workload_guard.dart
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

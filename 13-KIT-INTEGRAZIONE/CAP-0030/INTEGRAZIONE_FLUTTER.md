@@ -14,3 +14,10 @@
 Integrare Document Workspace senza wallet parallelo
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): PDF-Unifier: 85% → 60%.
+- Motivazione: Wallet documentale comporta classificazione e dati sensibili. PDF Unifier app utility focalizzata; non diluire MVP con archivio wallet parallelo.
+- Evidenze: https://github.com/riccardopinato/Notes-Ecosistema/commit/0e201bd7ddbd36bfd13af9f23734dff5d2046370 · https://github.com/riccardopinato/PDF-Unifier/commit/4e070adcc8c72bd681c6090cd577755e09d3233a · Idee che mi vengono in mente per le app.txt
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

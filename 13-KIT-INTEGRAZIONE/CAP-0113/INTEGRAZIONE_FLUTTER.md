@@ -14,3 +14,10 @@
 Collaudo fisico APK +116 V116-03…V116-05: annulla senza scrivere, anti-duplicato, Trash/restore e privacy; valutare riuso Wonderlog senza duplicare il diario.
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Wonderlog: 95% → 78%.
+- Motivazione: Anna evento→ricordo CI_VERIFIED da conservare. Wonderlog ha modello capture con data/posizione ma import da agenda non autorizzato: collegamento esplicito e anti-duplicati abbassano facilità.
+- Evidenze: https://github.com/riccardopinato/Wonderlog/blob/4d507d298c187fa35e223c498f70db37a0abf189/flutter/lib/features/capture/domain/capture_models.dart · https://github.com/riccardopinato/Agenda-per-Anna/blob/427306b2637f040dd343b56d9ae738a6a15bb5e8/lib/src/event_memory_capture.dart · https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0113.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

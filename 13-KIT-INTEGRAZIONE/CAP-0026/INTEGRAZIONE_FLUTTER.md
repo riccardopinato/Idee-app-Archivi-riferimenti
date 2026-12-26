@@ -14,3 +14,10 @@
 Controllare silent mode e opzioni accessibilita
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): FocuSense: 80% → 70%.
+- Motivazione: Feedback sonoro opzionale non blocca release; Design sound pack esiste; FocuSense può aggiungere suoni solo con controllo accessibilità e silent mode; Battery Guard HOLD.
+- Evidenze: https://github.com/riccardopinato/Design-App/commit/898096fc952cfaa5cfa450f9c844ef9fe48ed864 · https://github.com/riccardopinato/FocuSense/commit/859542aec524a059a8df3dad6078874d65bfad96 · https://github.com/riccardopinato/Battery_Guard/commit/ea92ff874210239c69417ec9e0f6a91673092f47 · https://github.com/riccardopinato/Design-App/blob/898096fc952cfaa5cfa450f9c844ef9fe48ed864/packs/sound/adapters/flutter/lib/src/semantic_sound.dart · https://github.com/riccardopinato/Design-App/blob/main/registry/DESIGN_REGISTRY.yaml
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

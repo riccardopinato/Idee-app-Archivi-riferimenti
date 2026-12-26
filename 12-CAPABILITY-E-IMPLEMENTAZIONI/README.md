@@ -1,5 +1,13 @@
 # Catalogo centrale capability — App Factory
 
+## 26/12/2026 — Riconciliazione scope consegnati
+
+[Registro unico](REGISTRO_CAPABILITY.json): evidenze scope parziali exact post-main per Wonderlog #46, Omni #106, TrailPath #54 e FocuSense #14. Tre associazioni SOURCE_REPORTED passano a verifica stato, Omni conserva lo stato storico A4 con gate delta esplicito; non duplicare i nuclei già implementati. Nessun CAP completo, device, rilascio o punteggio promosso.
+
+## 26/12/2026 — Fattibilità e utilità riequilibrate
+
+[Audit e delta](AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.md) · [Ledger di 199 CAP](AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.json) · [Classifica aggiornata](CLASSIFICA_PRIORITA.md). Tutte le 441 associazioni sono state riesaminate; le prove parziali restano distinte da integrazione e collaudo. Nessuna nuova approvazione di prodotto.
+
 ## 12/12/2026 — Wave A6.4: GalleryDrift privacy opt-in (solo ramo Draft)
 
 [**Audit default-off e collaudo privacy su Android**](A64_GALLERY_OPTIN_PRIVACY_2026-12-12.md) · [Matrice fisica 48 casi aggiornata](A63_ART_GALLERY_PHYSICAL_QA_MATRIX_2026-12-12.json). Nella PR Gallery [#12](https://github.com/riccardopinato/GalleryDrift/pull/12) il default implicito ON è sostituito da **OFF fino a consenso esplicito** (6 lingue), job preesistenti cancellati se non autorizzati, analisi manuale in primo piano e cancellazione effettiva delle etichette locali. **CI exact-head della PR Gallery #12 PASS** ([run Android 48975435408](https://github.com/riccardopinato/GalleryDrift/actions/runs/48975435408), APK ARM64 interno, firma di test); **test device 48 NOT_RUN, Play e release non approvati.**

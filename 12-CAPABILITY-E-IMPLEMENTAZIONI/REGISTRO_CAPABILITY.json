@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-26",
   "authority": "Research/portfolio only. Product Bible/roadmap/code/tests/real-device evidence live in app repositories.",
-  "factory_baseline": "riccardopinato/App-Factory-Core@1229d8c4d411fda76ccc58a6ed0118da1f7245e4",
+  "factory_baseline": "riccardopinato/App-Factory-Core@dbace365d12d14be880b5c526bf2b8728e133dac",
   "score_explanation": "Relative 0-100 opportunity estimate: value 35%, cross-app reuse 25%, feasibility 20%, evidence 10%, low risk 10%. Each factor 1-5. P1>=92; P2>=79; otherwise P3. Not an implementation authorization or revenue projection.",
   "statuses": {
     "PROPOSTA": "Idea non approvata / nessun codice verificato qui",
@@ -20,10 +20,10 @@
       "id": "CAP-0001",
       "title": "Pianificazione di slot liberi",
       "domain": "agenda",
-      "score": 93,
-      "priority": "P1",
+      "score": 86,
+      "priority": "P2",
       "scores": {
-        "user_value": 5,
+        "user_value": 4,
         "cross_app_reuse": 4,
         "feasibility": 5,
         "evidence_strength": 4,
@@ -39,14 +39,14 @@
         "ref": "https://github.com/riccardopinato/Agenda-per-Anna/blob/fb476545426fb6bf290e74f53e735fa13616e4e9/lib/src/calendar_free_slots.dart"
       },
       "next_gate": "Anna: test fisici suggerimenti slot e avvisi sovrapposizione; dati esterni solo se autorizzati, nessuna scrittura automatica. Altre app: integrazione ancora proposta.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "CI_EXACT_HEAD_VERIFIED_DEVICE_PENDING",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_SECONDA_RICERCA_2026-11-01.md"
       ],
       "integration_ease_percent": {
         "Agenda-per-Anna": 95,
-        "FocuSense": 95
+        "FocuSense": 60
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -902,11 +902,11 @@
       "id": "CAP-0007",
       "title": "Scheda workout e storico multisport",
       "domain": "agenda",
-      "score": 77,
+      "score": 72,
       "priority": "P3",
       "scores": {
         "user_value": 4,
-        "cross_app_reuse": 3,
+        "cross_app_reuse": 2,
         "feasibility": 4,
         "evidence_strength": 4,
         "risk_control": 5
@@ -921,11 +921,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Non creare doppio diario allenamenti",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Agenda-per-Anna": 85,
-        "FocuSense": 80
+        "FocuSense": 55
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -1009,12 +1009,12 @@
       "id": "CAP-0008",
       "title": "Import foto PDF delle schede workout",
       "domain": "documenti",
-      "score": 75,
+      "score": 71,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 4,
         "risk_control": 4
       },
@@ -1028,10 +1028,10 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Verificare parser e conservazione file originale",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
-        "Agenda-per-Anna": 55,
+        "Agenda-per-Anna": 50,
         "PDF-Unifier": 85
       },
       "anna_full_source_audit": {
@@ -1242,11 +1242,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Usare media canonici e consenso foto",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Agenda-per-Anna": 95,
-        "Wonderlog": 95
+        "Wonderlog": 80
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -1456,11 +1456,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Non ricostruire funzione gia integrata",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Agenda-per-Anna": 85,
-        "Wonderlog": 85
+        "Wonderlog": 90
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -2605,12 +2605,12 @@
       "id": "CAP-0021",
       "title": "QR inviti condivisi 24 ore",
       "domain": "condivisione",
-      "score": 75,
+      "score": 71,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 5,
         "risk_control": 3
       },
@@ -2624,11 +2624,11 @@
         "ref": "https://github.com/riccardopinato/Agenda-per-Anna/blob/main/docs/ROADMAP.md"
       },
       "next_gate": "Serve prova camera e 2 account su device distinti",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Agenda-per-Anna": 75,
-        "Wonderlog": 75
+        "Wonderlog": 55
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -3272,10 +3272,10 @@
       "id": "CAP-0026",
       "title": "Sound feedback semantico opzionale",
       "domain": "design",
-      "score": 78,
+      "score": 71,
       "priority": "P3",
       "scores": {
-        "user_value": 3,
+        "user_value": 2,
         "cross_app_reuse": 5,
         "feasibility": 4,
         "evidence_strength": 4,
@@ -3292,11 +3292,11 @@
         "ref": "https://github.com/riccardopinato/Design-App/blob/main/registry/DESIGN_REGISTRY.yaml"
       },
       "next_gate": "Controllare silent mode e opzioni accessibilita",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Design-App": 80,
-        "FocuSense": 80,
+        "FocuSense": 70,
         "Battery_Guard": 80
       },
       "original_reviewed_at": "2026-11-01",
@@ -3530,6 +3530,36 @@
           "certified_donor": false,
           "certified_golden": false,
           "source_evidence": "REPOSITORY_SHA_README_TARGETED_SOURCE_OR_TOPIC_E0_RESEARCH_ONLY"
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Agenda-per-Anna": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Agenda-per-Anna",
+          "source_sha": "2be2963025f621ef60b326c04d23b72fe54c4ac5",
+          "source_path": "lib/src/unified_capture.dart",
+          "source_blob": "d792c06d395050f9435de7f678f02e60b9ec088e",
+          "test_path": "test/cap0027_external_capture_scope_test.dart",
+          "test_blob": "0f67a53972093ce7a7557524742449a7bd8f6500",
+          "source_url": "https://github.com/riccardopinato/Agenda-per-Anna/blob/2be2963025f621ef60b326c04d23b72fe54c4ac5/lib/src/unified_capture.dart",
+          "test_url": "https://github.com/riccardopinato/Agenda-per-Anna/blob/2be2963025f621ef60b326c04d23b72fe54c4ac5/test/cap0027_external_capture_scope_test.dart",
+          "pr": "https://github.com/riccardopinato/Agenda-per-Anna/pull/399",
+          "ci_exact_head_sha": "2be2963025f621ef60b326c04d23b72fe54c4ac5",
+          "ci_runs": [
+            {
+              "name": "Development checks",
+              "url": "https://github.com/riccardopinato/Agenda-per-Anna/actions/runs/51962577185",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Cattura esterna testo/foto e salvataggio Inbox/diario accodato restano vincolati ad account+epoch originali; rollback limitato alla proiezione ottimistica esatta, cleanup media temporanei conservativo. 8 test CAP0027 e 7 regressioni P0, 1049 test passati / 11 skipped.",
+          "remaining_contract": "Preservare SOURCE_CONFIRMED; QA share target Android reale, consensi, media grandi/corrotti, revoca e cambio account su dispositivi/PWA. Non e nuova feature o certificazione end-to-end, ne include i file editor obsoleto; nessuna duplicazione del core esistente.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -3787,12 +3817,12 @@
       "id": "CAP-0030",
       "title": "Professional Wallet CV attestati QR vCard",
       "domain": "documenti",
-      "score": 75,
+      "score": 64,
       "priority": "P3",
       "scores": {
-        "user_value": 4,
+        "user_value": 3,
         "cross_app_reuse": 3,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 4,
         "risk_control": 4
       },
@@ -3806,11 +3836,11 @@
         "ref": "Idee che mi vengono in mente per le app.txt"
       },
       "next_gate": "Integrare Document Workspace senza wallet parallelo",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Notes-Ecosistema": 85,
-        "PDF-Unifier": 85
+        "PDF-Unifier": 60
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -4373,12 +4403,12 @@
       "id": "CAP-0034",
       "title": "OCR scontrino e parsing spese",
       "domain": "ocr",
-      "score": 90,
+      "score": 86,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 5,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 3,
         "risk_control": 4
       },
@@ -4393,7 +4423,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/06-SINERGIE-E-INTEGRAZIONI/OPPORTUNITA_RIUSO_2026-10-30.md"
       },
       "next_gate": "OCR locale poi conferma prima di transazione",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "CashMate-AI": 76,
@@ -4754,7 +4784,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/06-SINERGIE-E-INTEGRAZIONI/OPPORTUNITA_RIUSO_2026-10-30.md"
       },
       "next_gate": "Verificare motore originale licenza e compatibilita Flutter",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md",
@@ -4762,7 +4792,7 @@
       ],
       "integration_ease_percent": {
         "PDF-Unifier": 95,
-        "Notes-Ecosistema": 90,
+        "Notes-Ecosistema": 75,
         "PDF-Pocket-Tools": 86
       },
       "original_reviewed_at": "2026-11-01",
@@ -4860,11 +4890,11 @@
       "id": "CAP-0038",
       "title": "PDF Pocket Tools packaging standalone",
       "domain": "pdf",
-      "score": 75,
+      "score": 56,
       "priority": "P3",
       "scores": {
-        "user_value": 4,
-        "cross_app_reuse": 3,
+        "user_value": 2,
+        "cross_app_reuse": 2,
         "feasibility": 4,
         "evidence_strength": 4,
         "risk_control": 4
@@ -4879,10 +4909,10 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Non creare secondo motore per packaging",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
-        "PDF-Pocket-Tools": 80,
+        "PDF-Pocket-Tools": 70,
         "PDF-Unifier": 85
       },
       "original_reviewed_at": "2026-11-01",
@@ -4975,7 +5005,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/06-SINERGIE-E-INTEGRAZIONI/OPPORTUNITA_RIUSO_2026-10-30.md"
       },
       "next_gate": "Niente modifica di originali e UI attributi rimossi",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md",
@@ -4984,7 +5014,7 @@
       "integration_ease_percent": {
         "Android-Omni-Cleaner": 90,
         "app-fotografia": 95,
-        "Send-to-pc": 90,
+        "Send-to-pc": 75,
         "SafeShare": 86
       },
       "original_reviewed_at": "2026-11-01",
@@ -5086,13 +5116,13 @@
       "id": "CAP-0040",
       "title": "Deduplicazione foto per hash percettivo",
       "domain": "foto",
-      "score": 87,
+      "score": 85,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 4,
         "feasibility": 4,
-        "evidence_strength": 4,
+        "evidence_strength": 3,
         "risk_control": 4
       },
       "description": "Raggruppare file media simili senza cancellazione automatica",
@@ -5106,11 +5136,11 @@
         "ref": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/main/ROADMAP.md"
       },
       "next_gate": "Verificare algoritmo reale e precisione duplicati quasi identici",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Android-Omni-Cleaner": 77,
-        "Wonderlog": 77,
+        "Wonderlog": 65,
         "app-fotografia": 77
       },
       "original_reviewed_at": "2026-11-01",
@@ -5983,10 +6013,10 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/06-SINERGIE-E-INTEGRAZIONI/OPPORTUNITA_RIUSO_2026-10-30.md"
       },
       "next_gate": "Licenze ODbL provider e freshness; non scaricare tile pubblici",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
-        "CamperBoss": 60,
+        "CamperBoss": 70,
         "TrailPath": 60,
         "Wonderlog": 60
       },
@@ -6521,12 +6551,12 @@
       "id": "CAP-0052",
       "title": "Meteo contestuale finestre outdoor",
       "domain": "geografia",
-      "score": 85,
+      "score": 81,
       "priority": "P2",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 5,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 5,
         "risk_control": 3
       },
@@ -6542,10 +6572,10 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "API gratuita meteo non commerciale non usare con Ads",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
-        "CamperBoss": 75,
+        "CamperBoss": 60,
         "TrailPath": 75,
         "app-fotografia": 75,
         "GrillBoss": 71
@@ -7440,11 +7470,11 @@
         "ref": "https://github.com/riccardopinato/Battery_Guard/blob/main/ROADMAP.md"
       },
       "next_gate": "Distingue salute stimata da misure disponibili",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Battery_Guard": 80,
-        "CamperBoss": 80
+        "CamperBoss": 55
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -7984,12 +8014,12 @@
       "id": "CAP-0065",
       "title": "Routine wearable e battery optimization audit",
       "domain": "qualita",
-      "score": 94,
-      "priority": "P1",
+      "score": 90,
+      "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 5,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 5,
         "risk_control": 4
       },
@@ -8004,12 +8034,12 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Test OEM reale multi dispositivo e Doze",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Phone-Guard": 80,
-        "Battery_Guard": 80,
-        "FocuSense": 80
+        "Battery_Guard": 65,
+        "FocuSense": 70
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -8244,12 +8274,12 @@
       "id": "CAP-0067",
       "title": "Release Android firmato artifact provenance",
       "domain": "devops",
-      "score": 94,
-      "priority": "P1",
+      "score": 90,
+      "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 5,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 5,
         "risk_control": 4
       },
@@ -8264,12 +8294,12 @@
         "ref": "https://github.com/riccardopinato/Agenda-per-Anna/blob/main/docs/ROADMAP.md"
       },
       "next_gate": "Artifact build non e device certification",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Agenda-per-Anna": 80,
         "AppLab": 82,
-        "Battery_Guard": 83
+        "Battery_Guard": 60
       },
       "anna_full_source_audit": {
         "classification": "INFRA_SOURCE",
@@ -8518,10 +8548,10 @@
       "id": "CAP-0069",
       "title": "Automated screenshot visual regression",
       "domain": "devops",
-      "score": 81,
+      "score": 88,
       "priority": "P2",
       "scores": {
-        "user_value": 4,
+        "user_value": 5,
         "cross_app_reuse": 5,
         "feasibility": 3,
         "evidence_strength": 4,
@@ -8538,7 +8568,7 @@
         "ref": "https://github.com/riccardopinato/Agenda-per-Anna/blob/fb476545426fb6bf290e74f53e735fa13616e4e9/tool/compare_visual_baselines.py"
       },
       "next_gate": "Anna: acquisire e approvare 70 coppie screenshot e verificare il comparatore su baseline reali; CI del tool non equivale a visual/device PASS.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "CI_EXACT_HEAD_VERIFIED_DEVICE_PENDING",
       "integration_ease_percent": {
         "Design-App": 65,
@@ -9245,7 +9275,7 @@
         "ref": "Anna's Diary.txt"
       },
       "next_gate": "Import validato e non perdere storico",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_NOTE_2026-11-01.md",
@@ -9255,7 +9285,7 @@
       ],
       "integration_ease_percent": {
         "Agenda-per-Anna": 55,
-        "Notes-Ecosistema": 65
+        "Notes-Ecosistema": 80
       },
       "anna_full_source_audit": {
         "classification": "PARTIAL_REUSE",
@@ -9512,7 +9542,7 @@
       "description": "Diagnosi degli stati di sensori accessi e notifiche",
       "app_states": {
         "Phone-Guard": "SOURCE_REPORTED",
-        "TrailPath": "PROPOSTA",
+        "TrailPath": "SOURCE_REPORTED",
         "Battery_Guard": "SOURCE_REPORTED",
         "Agenda-per-Anna": "CI_VERIFIED"
       },
@@ -9659,6 +9689,36 @@
           "after_state": "CI_VERIFIED",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "TrailPath": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/TrailPath",
+          "source_sha": "a771554248723f934b76ca74860855e38e538c91",
+          "source_path": "lib/infrastructure/safety/device_safety_service.dart",
+          "source_blob": "3f7c798c50298afdc02b72a2bce3c9222f50adb5",
+          "test_path": "test/infrastructure/permissions/runtime_permission_diagnostics_test.dart",
+          "test_blob": "d8cc167c1079ff7028102b6e73e4b397a165b0a4",
+          "source_url": "https://github.com/riccardopinato/TrailPath/blob/a771554248723f934b76ca74860855e38e538c91/lib/infrastructure/safety/device_safety_service.dart",
+          "test_url": "https://github.com/riccardopinato/TrailPath/blob/a771554248723f934b76ca74860855e38e538c91/test/infrastructure/permissions/runtime_permission_diagnostics_test.dart",
+          "pr": "https://github.com/riccardopinato/TrailPath/pull/54",
+          "ci_exact_head_sha": "a771554248723f934b76ca74860855e38e538c91",
+          "ci_runs": [
+            {
+              "name": "TrailPath CI",
+              "url": "https://github.com/riccardopinato/TrailPath/actions/runs/51952696456",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Safety Check read-only: stati espliciti non verificati/indisponibili per batteria, mappa offline, localizzazione, risparmio, permesso foreground e notifiche; gestione contraddizioni fail-closed, impostazioni solo su tap.",
+          "remaining_contract": "Revoca OEM, consegna reale notifiche, funzionamento sensori/engine e QA fisica. AppLab emulatore non prova dispositivo/OEM.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -9911,10 +9971,10 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/01-PORTAFOGLIO/AUDIT_OPPORTUNITA_2026-10-30.md"
       },
       "next_gate": "Non includere segreti/identita in archivio condiviso",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
-        "CamperBoss": 80,
+        "CamperBoss": 85,
         "Notes-Ecosistema": 85,
         "Home-Assets-Passport": 76
       },
@@ -10059,11 +10119,11 @@
         "ref": "https://github.com/riccardopinato/Phone-Guard/blob/main/ROADMAP.md"
       },
       "next_gate": "False-positive risk e test sensori reali",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Phone-Guard": 75,
-        "Pocket-Guard": 75
+        "Pocket-Guard": 80
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -10277,8 +10337,8 @@
         "type": "EXTERNAL_REPO_RESEARCH",
         "ref": "https://github.com/tobi/disktree/tree/9b18b272ca3c5a145f6ff58eaf89dc4d311eeaea"
       },
-      "next_gate": "Scansione progressiva read-only, treemap per dimensione, selezione esplicita, conferma eliminazione o esportazione e rollback ove disponibile. Non replicare accesso MFT/NTFS nel sandbox Android.",
-      "reviewed_at": "2026-11-04",
+      "next_gate": "Omni #106: treemap read-only già integrata; solo delta residuo, non duplicarla. Scansione progressiva read-only, treemap per dimensione, selezione esplicita, conferma eliminazione o esportazione e rollback ove disponibile. Non replicare accesso MFT/NTFS nel sandbox Android.",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://www.reddit.com/r/BestGitHubRepos/comments/1wud3go/disktree_shows_you_exactly_whats_eating_your_disk/",
@@ -10286,9 +10346,9 @@
       ],
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
-        "Android-Omni-Cleaner": 80,
+        "Android-Omni-Cleaner": 90,
         "Downloads-Butler": 76,
-        "Send-to-pc": 80
+        "Send-to-pc": 50
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -10367,6 +10427,36 @@
           "after_state": "PROPOSTA",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Android-Omni-Cleaner": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Android-Omni-Cleaner",
+          "source_sha": "a8cbf6804b1003542ef4867a5216856272fcda80",
+          "source_path": "app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemap.kt",
+          "source_blob": "fc97ad6042d42887081fba6e4b9391c1540796d0",
+          "test_path": "app/src/test/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemapLayoutTest.kt",
+          "test_blob": "78367b45098e51bfee55b7d89ac5dd20b664541a",
+          "source_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/a8cbf6804b1003542ef4867a5216856272fcda80/app/src/main/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemap.kt",
+          "test_url": "https://github.com/riccardopinato/Android-Omni-Cleaner/blob/a8cbf6804b1003542ef4867a5216856272fcda80/app/src/test/java/com/riccardopinato/omnicleaner/ui/redesign/StorageTreemapLayoutTest.kt",
+          "pr": "https://github.com/riccardopinato/Android-Omni-Cleaner/pull/106",
+          "ci_exact_head_sha": "a8cbf6804b1003542ef4867a5216856272fcda80",
+          "ci_runs": [
+            {
+              "name": "Android CI",
+              "url": "https://github.com/riccardopinato/Android-Omni-Cleaner/actions/runs/51953747162",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Treemap proporzionale read-only sull'inventario già presente, dieci categorie + aggregato, filtro e lista accessibile; snapshot obsoleto disabilita interazione.",
+          "remaining_contract": "Non introduce scansione progressiva, eliminazione/export/rollback; prove fisiche accessibilità e volume reale. Stato PROPOSTA mantenuto per il vincolo storico A4-016 (script confronta stato canonico con snapshot 10 dicembre). Non reimplementare treemap.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -10518,10 +10608,10 @@
       "id": "CAP-0085",
       "title": "Diarizzazione vocale locale per appunti riunioni",
       "domain": "voce",
-      "score": 70,
+      "score": 63,
       "priority": "P3",
       "scores": {
-        "user_value": 4,
+        "user_value": 3,
         "cross_app_reuse": 4,
         "feasibility": 2,
         "evidence_strength": 4,
@@ -10538,7 +10628,7 @@
         "ref": "https://github.com/OpenWhispr/openwhispr/tree/b9e9ebefac4b961456c269164a93ddfdd53438b9"
       },
       "next_gate": "Benchmark sherpa-onnx o modello compatibile su smartphone; opt-in microfono, indicatori recording, segmenti speaker non affidabili senza validazione; non aggiungere modello grande all'APK base.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://www.reddit.com/r/BestGitHubRepos/comments/1wqltx4/openwhispr_press_a_hotkey_speak_and_your_words/",
@@ -11235,12 +11325,12 @@
       "id": "CAP-0090",
       "title": "Controllo scope creep e dipendenze nelle PR",
       "domain": "devops",
-      "score": 92,
+      "score": 96,
       "priority": "P1",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 5,
-        "feasibility": 4,
+        "feasibility": 5,
         "evidence_strength": 4,
         "risk_control": 4
       },
@@ -11255,7 +11345,7 @@
         "ref": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/6c16b23f1bacd0fdf240bb5141ef45e59e82c306"
       },
       "next_gate": "Verificare se AppLab copre gia la stessa responsabilita: solo gate advisory a diff bounded confrontato con PR scope, niente agente ulteriore o trigger duplicati. Controllare licenza di ogni skill e le sue dipendenze.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://www.reddit.com/r/BestGitHubRepos/comments/1x1jike/6_github_repos_that_take_you_from_zero_to/",
@@ -11263,7 +11353,7 @@
       ],
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
-        "AppLab": 80,
+        "AppLab": 90,
         "Idee-app-Archivi-riferimenti": 80,
         "App-Factory-Core": 80
       },
@@ -11372,7 +11462,7 @@
         "ref": "https://github.com/bilawalsidhu/gods-eye-view/tree/8978801dfd2a88368074883a87bcd05ffb57ef92"
       },
       "next_gate": "Distinguere view state (camera, zoom, layers) da percorso/ricordi privati; share URL/file su azione volontaria, nessuna chiave API, token o posizione personale inclusa.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://www.reddit.com/r/BestGitHubRepos/comments/1wkt8qz/gods_eye_view_a_spysatellite_simulator_in_your/",
@@ -11380,7 +11470,7 @@
       ],
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
-        "Wonderlog": 80,
+        "Wonderlog": 85,
         "TrailPath": 80,
         "CamperBoss": 80,
         "app-fotografia": 80
@@ -11503,7 +11593,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_NOTE_2026-11-01.md"
       },
       "next_gate": "Verificare capture/task canonici prima di aggiungere parser IT/EN locale; preview, timezone, consenso prima di scheduler, AI solo pack opzionale e niente download automatici.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_NOTE_2026-11-01.md",
@@ -11512,7 +11602,7 @@
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
         "Notes-Ecosistema": 85,
-        "Agenda-per-Anna": 55
+        "Agenda-per-Anna": 80
       },
       "anna_full_source_audit": {
         "classification": "PARTIAL_REUSE",
@@ -11648,7 +11738,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_NOTE_2026-11-01.md"
       },
       "next_gate": "Audit note/task esistenti, implementare parsing deterministico e preview multi-selezione; dataset NC reference only, test su ambiguita e nessuna creazione implicita.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_NOTE_2026-11-01.md",
@@ -11658,7 +11748,7 @@
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
         "Notes-Ecosistema": 97,
-        "Agenda-per-Anna": 60
+        "Agenda-per-Anna": 76
       },
       "anna_full_source_audit": {
         "classification": "PARTIAL_REUSE",
@@ -13628,7 +13718,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_SECONDA_RICERCA_2026-11-01.md"
       },
       "next_gate": "Riutilizzare eventuali timer FocusSense prima del codice; persistenza dopo app pause, gestione lifecycle e background Android, DND soltanto con permesso/azione esplicita; non promettere blocco siti.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_TODO_SECONDA_RICERCA_2026-11-01.md",
@@ -13636,8 +13726,8 @@
       ],
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
-        "Notes-Ecosistema": 95,
-        "FocuSense": 95
+        "Notes-Ecosistema": 90,
+        "FocuSense": 70
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -14101,7 +14191,7 @@
         "ref": "https://github.com/riccardopinato/Agenda-per-Anna/blob/88efdfa9a688f35585cf2760d131f7a6b0b9deb2/lib/src/event_memory_capture.dart"
       },
       "next_gate": "Anna: QA fisico su APK esatto, annullamento senza scrittura, anti-duplicati, Trash/restore e privacy; Wonderlog resta proposta di riuso.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "CI_EXACT_HEAD_VERIFIED_DEVICE_PENDING",
       "evidence": {
         "code_sha": "88efdfa9a688f35585cf2760d131f7a6b0b9deb2",
@@ -14112,7 +14202,7 @@
       },
       "integration_ease_percent": {
         "Agenda-per-Anna": 95,
-        "Wonderlog": 95
+        "Wonderlog": 78
       },
       "anna_full_source_audit": {
         "classification": "EXISTING_SOURCE",
@@ -14211,12 +14301,12 @@
       "id": "CAP-0114",
       "title": "Redazione PII e privacy copy di note e PDF",
       "domain": "privacy",
-      "score": 85,
+      "score": 81,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 4,
-        "feasibility": 4,
+        "feasibility": 3,
         "evidence_strength": 3,
         "risk_control": 4
       },
@@ -14231,7 +14321,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md"
       },
       "next_gate": "Non certifica copertura IBAN/credenziali o privacy su tutte le lingue; regex locali e NER opzionale, redaction irreversibile sul file esportato. Verificare architettura e licensing nel Product Bible prima di integrare.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md",
@@ -14241,7 +14331,7 @@
       "integration_ease_percent": {
         "Notes-Ecosistema": 55,
         "Agenda-per-Anna": 40,
-        "PDF-Unifier": 40
+        "PDF-Unifier": 35
       },
       "kit_research": {
         "status": "CONTRACT_PROTOTYPE: email+validated IBAN text, not full PII/PDF redaction",
@@ -14705,7 +14795,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md"
       },
       "next_gate": "Il thread spiega diff testuale/semantico, non fornisce un'app donor: pattern di riferimento; attenzione a OCR e riconciliazione pagine. Verificare architettura e licensing nel Product Bible prima di integrare.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/RICERCA_HUGGINGFACE_NOTE_IDEE_29_44_2026-11-01.md",
@@ -14714,7 +14804,7 @@
       "reuse_decision": "CANDIDATE_REFERENCE_ONLY",
       "integration_ease_percent": {
         "Notes-Ecosistema": 85,
-        "PDF-Unifier": 85
+        "PDF-Unifier": 90
       },
       "original_reviewed_at": "2026-11-01",
       "priority_audit_v28": {
@@ -18240,13 +18330,13 @@
       "id": "CAP-0145",
       "title": "Heatmap locale di ricordi, attività e abitudini volontarie",
       "domain": "analytics",
-      "score": 81,
+      "score": 83,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 4,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Vista aggregata calendar-heatmap delle attività realmente annotate, con dati mancanti distinti da zeri e senza inferenze psicologiche.",
@@ -18260,7 +18350,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/ANNA_NOTEBOOKLM_2026-11-02.md"
       },
       "next_gate": "No health/diagnostic claims, no dati ciclo/Vault in UI ordinaria, no esempi +40% spacciati per risultati; test missingness e permessi.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "research_refs": [
         "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/ANNA_NOTEBOOKLM_2026-11-02.md",
@@ -18273,7 +18363,7 @@
       "integration_ease_percent": {
         "Agenda-per-Anna": 70,
         "Notes-Ecosistema": 65,
-        "FocuSense": 55
+        "FocuSense": 65
       },
       "anna_full_source_audit": {
         "classification": "PARTIAL_REUSE",
@@ -19044,13 +19134,13 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md"
       },
       "next_gate": "Segmentazione multilingua, citazioni/negazioni, source-revision, test di frasi non inventate, fallback a estratto lineare.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Notes-Ecosistema": 84,
         "Agenda-per-Anna": 72,
         "Wonderlog": 73,
-        "PDF-Unifier": 64
+        "PDF-Unifier": 68
       },
       "algorithm_intake_id": "ML26-004",
       "golden_candidate_family": "LEXICAL_TEXT",
@@ -19160,7 +19250,7 @@
       "app_states": {
         "Notes-Ecosistema": "SOURCE_REPORTED",
         "Agenda-per-Anna": "PROPOSTA",
-        "Wonderlog": "PROPOSTA",
+        "Wonderlog": "SOURCE_REPORTED",
         "PDF-Unifier": "PROPOSTA"
       },
       "source": {
@@ -19168,12 +19258,12 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md"
       },
       "next_gate": "Top-K bounded, grapheme, token di 1 carattere, soglie false-match, 500/5000 record e nessuna fuga da Shared Spaces.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Notes-Ecosistema": 95,
         "Agenda-per-Anna": 89,
-        "Wonderlog": 88,
+        "Wonderlog": 90,
         "PDF-Unifier": 83
       },
       "algorithm_intake_id": "ML26-001",
@@ -19314,6 +19404,46 @@
           "android_device_qa": "NOT_VERIFIED",
           "certified_golden": false,
           "audit_report": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/e15ecc5f4c24a0aa6eeaed9d5659797275cb7052/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_ANNA_STEP3_RECONCILIAZIONE_2026-11-07.md"
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "Wonderlog": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/Wonderlog",
+          "source_sha": "f47533a1aec452138c44fcdbd7b88455cf49a0c4",
+          "source_path": "flutter/lib/features/search/domain/search_engine.dart",
+          "source_blob": "698edbeacd63603bc4410762f18a2d13f3600567",
+          "test_path": "flutter/test/search_engine_test.dart",
+          "test_blob": "ed59461ea750725f10b4cb056f7180111909e974",
+          "source_url": "https://github.com/riccardopinato/Wonderlog/blob/f47533a1aec452138c44fcdbd7b88455cf49a0c4/flutter/lib/features/search/domain/search_engine.dart",
+          "test_url": "https://github.com/riccardopinato/Wonderlog/blob/f47533a1aec452138c44fcdbd7b88455cf49a0c4/flutter/test/search_engine_test.dart",
+          "pr": "https://github.com/riccardopinato/Wonderlog/pull/46",
+          "ci_exact_head_sha": "f47533a1aec452138c44fcdbd7b88455cf49a0c4",
+          "ci_runs": [
+            {
+              "name": "Wonderlog Stable Web Preview",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549303",
+              "conclusion": "success"
+            },
+            {
+              "name": "Wonderlog Flutter Foundation",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549309",
+              "conclusion": "success"
+            },
+            {
+              "name": "Wonderlog Apple Build Gate",
+              "url": "https://github.com/riccardopinato/Wonderlog/actions/runs/51947549284",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Fallback volontario dopo zero risultati letterali, una sola parola latina 4–24 caratteri, un edit, massimo 5000 candidati e 80 risultati, stesso scope di visibilità; sei lingue UI.",
+          "remaining_contract": "Alias, Unicode/grapheme generale, qualità e prestazioni misurate su corpus reali, ACL/cambio account e QA fisica; non duplicare il fallback già in main.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -19677,7 +19807,7 @@
       },
       "description": "Ramer–Douglas–Peucker parametrizzato in metri, originale immutato",
       "app_states": {
-        "TrailPath": "PROPOSTA",
+        "TrailPath": "SOURCE_REPORTED",
         "Wonderlog": "PROPOSTA",
         "CamperBoss": "PROPOSTA"
       },
@@ -19757,6 +19887,36 @@
           "after_state": "PROPOSTA",
           "rationale": "RETAIN: no new verified app-source/adaptation evidence",
           "measured": false
+        }
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "TrailPath": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/TrailPath",
+          "source_sha": "bbeb4a537046907134c0206cfde8989cd835d949",
+          "source_path": "lib/core/domain/geo_math.dart",
+          "source_blob": "3599e1caa447c0947580821ab126e57c55a94704",
+          "test_path": "test/core/domain/geo_math_test.dart",
+          "test_blob": "7d738bd0350f3e244999c632f1d9e526b6c15791",
+          "source_url": "https://github.com/riccardopinato/TrailPath/blob/bbeb4a537046907134c0206cfde8989cd835d949/lib/core/domain/geo_math.dart",
+          "test_url": "https://github.com/riccardopinato/TrailPath/blob/bbeb4a537046907134c0206cfde8989cd835d949/test/core/domain/geo_math_test.dart",
+          "pr": "https://github.com/riccardopinato/TrailPath/pull/55",
+          "ci_exact_head_sha": "bbeb4a537046907134c0206cfde8989cd835d949",
+          "ci_runs": [
+            {
+              "name": "TrailPath CI",
+              "url": "https://github.com/riccardopinato/TrailPath/actions/runs/51960429719",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Anteprima planner nativa e web: semplificazione EPSG:3857 limitata a 1,5 m proiettati; endpoint, waypoint e giunzioni originali esatti, fallback conservativo per coordinate non finite, poli, antimeridiano e budget; originale immutato. 93 test e AppLab PASS.",
+          "remaining_contract": "Nessuna semplificazione di registrazione, navigazione, esportazione GPX o storico; prestazioni e precisione percettiva su dispositivi/corpora reali ancora da verificare. Non duplicare il core planner gia in main; 1,5 m proiettati non e garanzia geodetica.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
         }
       }
     },
@@ -20038,12 +20198,12 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md"
       },
       "next_gate": "Antimeridiano/poli, GPS nullo/non finito, raggio geodesico, permesso luoghi condivisi, dati privati non esportabili per default.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Wonderlog": 89,
         "TrailPath": 79,
-        "CamperBoss": 82,
+        "CamperBoss": 86,
         "Agenda-per-Anna": 70
       },
       "algorithm_intake_id": "ML26-015",
@@ -20151,13 +20311,13 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/11-NUOVE-IDEE/CATALOGO_ALGORITMI_ON_DEVICE_2026-11-04.md"
       },
       "next_gate": "Tokenizzazione IT/EN/ES/FR/DE/PT, stopwords, IDF stabile, shared ACL, gestione corpus piccolo, preview prima di tag writer.",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_BY_THIS_AUDIT",
       "integration_ease_percent": {
         "Notes-Ecosistema": 93,
         "Agenda-per-Anna": 80,
         "Wonderlog": 84,
-        "PDF-Unifier": 74
+        "PDF-Unifier": 78
       },
       "algorithm_intake_id": "ML26-002",
       "golden_candidate_family": "LEXICAL_TEXT",
@@ -20304,13 +20464,13 @@
       "id": "CAP-0161",
       "title": "Editor ricco a blocchi con round-trip Markdown reversibile",
       "domain": "editor",
-      "score": 76,
+      "score": 78,
       "priority": "P3",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 3,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Editor ricco a blocchi con round-trip Markdown reversibile. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -20322,7 +20482,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Mantenere una sola sorgente canonica e regression sui blocchi non serializzabili",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
@@ -20387,13 +20547,13 @@
       "id": "CAP-0162",
       "title": "Wikilink, backlink e rinomina dei link con riparazione",
       "domain": "ricerca",
-      "score": 76,
+      "score": 78,
       "priority": "P3",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 3,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Wikilink, backlink e rinomina dei link con riparazione. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -20405,11 +20565,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Riconciliare con Knowledge Graph e link stabili già implementati",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "Notes-Ecosistema": 70
+        "Notes-Ecosistema": 78
       },
       "app_product_decisions": {
         "Notes-Ecosistema": {
@@ -20751,13 +20911,13 @@
       "id": "CAP-0166",
       "title": "Viste salvate con filtri, raggruppamenti e permessi",
       "domain": "organizzazione",
-      "score": 69,
+      "score": 71,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Viste salvate con filtri, raggruppamenti e permessi. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -20769,7 +20929,7 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Usare ProjectWorkspace canonico, mai duplicare Note/Task",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
@@ -21178,13 +21338,13 @@
       "id": "CAP-0171",
       "title": "Ricorrenza calcolata da scadenza o completamento",
       "domain": "agenda",
-      "score": 81,
+      "score": 83,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 4,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Ricorrenza calcolata da scadenza o completamento. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -21197,11 +21357,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "DST e salti calendario; nessun reminder doppio",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "Agenda-per-Anna": 70,
+        "Agenda-per-Anna": 80,
         "Notes-Ecosistema": 70
       },
       "app_product_decisions": {
@@ -21443,13 +21603,13 @@
       "id": "CAP-0174",
       "title": "Limiti WIP e swimlane Kanban configurabili",
       "domain": "organizzazione",
-      "score": 69,
+      "score": 71,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Limiti WIP e swimlane Kanban configurabili. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -21461,11 +21621,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Prima confrontare CAP-0103, -0105, -0096",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "Notes-Ecosistema": 70
+        "Notes-Ecosistema": 78
       },
       "app_product_decisions": {
         "Notes-Ecosistema": {
@@ -22228,13 +22388,13 @@
       "id": "CAP-0183",
       "title": "Punti, ricompense e progressione volontaria delle task",
       "domain": "gamification",
-      "score": 74,
+      "score": 76,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 4,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Punti, ricompense e progressione volontaria delle task. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -22247,11 +22407,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Opt-in, nessuna pressione/comportamento patologizzante",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "FocuSense": 70,
+        "FocuSense": 80,
         "Notes-Ecosistema": 70
       },
       "app_product_decisions": {
@@ -22363,18 +22523,18 @@
       "id": "CAP-0184",
       "title": "Serie abitudini e obiettivi di continuità con storico",
       "domain": "benessere",
-      "score": 81,
+      "score": 83,
       "priority": "P2",
       "scores": {
         "user_value": 5,
         "cross_app_reuse": 4,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Serie abitudini e obiettivi di continuità con storico. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
       "app_states": {
-        "FocuSense": "PROPOSTA",
+        "FocuSense": "SOURCE_REPORTED",
         "Agenda-per-Anna": "PROPOSTA"
       },
       "source": {
@@ -22382,11 +22542,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Distinguere dalla heatmap CAP-0145",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "FocuSense": 70,
+        "FocuSense": 82,
         "Agenda-per-Anna": 70
       },
       "app_product_decisions": {
@@ -22456,19 +22616,49 @@
         "report_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_AMMISSIONE_PRODOTTO_OSS95_39_CAP_2026-11-08.md",
         "factory_sha": "c709e483d40424c88b6ba316d0c8352eec5370fe",
         "source_snapshot_url": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/OSS95_SOURCE_SNAPSHOT_2026-11-08.json"
+      },
+      "partial_source_evidence_delivery_20261226": {
+        "FocuSense": {
+          "observed_at": "2026-12-26",
+          "evidence_grade": "SCOPED_SOURCE_AND_EXACT_POST_MERGE_CI_NO_DEVICE",
+          "source_repo": "riccardopinato/FocuSense",
+          "source_sha": "cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08",
+          "source_path": "app/src/main/java/com/utilitylab/focussense/domain/GamificationEngine.kt",
+          "source_blob": "7ed7b8ece07028316048ea9825a270bb9dafe525",
+          "test_path": "app/src/test/java/com/utilitylab/focussense/domain/GamificationEngineTest.kt",
+          "test_blob": "d98adf10e239888c41290a87859edab342990efd",
+          "source_url": "https://github.com/riccardopinato/FocuSense/blob/cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08/app/src/main/java/com/utilitylab/focussense/domain/GamificationEngine.kt",
+          "test_url": "https://github.com/riccardopinato/FocuSense/blob/cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08/app/src/test/java/com/utilitylab/focussense/domain/GamificationEngineTest.kt",
+          "pr": "https://github.com/riccardopinato/FocuSense/pull/14",
+          "ci_exact_head_sha": "cbdfdc62b21be9ab34d80ae070d2a95d95b2ab08",
+          "ci_runs": [
+            {
+              "name": "Android CI & Signed Release",
+              "url": "https://github.com/riccardopinato/FocuSense/actions/runs/51943022737",
+              "conclusion": "success"
+            }
+          ],
+          "source_state": "MERGED_ON_MAIN",
+          "partial_scope": "Continuità focus opt-in OFF di default, obiettivi settimanali tramite GamificationEngine già presente; date/fusi, attività futura esclusa, XP invariati.",
+          "remaining_contract": "Non è motore generale di abitudini: storico completo, pause/freeze/ripristino, confini CAP-0112/0145/0101 e QA fisica da verificare; decisione prodotto DA_VALUTARE invariata.",
+          "full_capability_complete": false,
+          "device_pass": false,
+          "release_verified": false,
+          "golden_e5": false
+        }
       }
     },
     {
       "id": "CAP-0185",
       "title": "Regole di automazione tipizzate trigger→azione con preview",
       "domain": "automazioni",
-      "score": 63,
+      "score": 65,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
         "feasibility": 3,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 3
       },
       "description": "Contratto E0 di ricerca: Regole di automazione tipizzate trigger→azione con preview. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -22480,11 +22670,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Notes 0.54 ha Workflow Automations; evitare doppio motore",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "Notes-Ecosistema": 67
+        "Notes-Ecosistema": 80
       },
       "app_product_decisions": {
         "Notes-Ecosistema": {
@@ -22941,13 +23131,13 @@
       "id": "CAP-0190",
       "title": "Da evidenziazioni PDF a note collegate e storylines",
       "domain": "documenti",
-      "score": 69,
+      "score": 71,
       "priority": "P3",
       "scores": {
         "user_value": 4,
         "cross_app_reuse": 3,
         "feasibility": 4,
-        "evidence_strength": 1,
+        "evidence_strength": 2,
         "risk_control": 4
       },
       "description": "Contratto E0 di ricerca: Da evidenziazioni PDF a note collegate e storylines. Input solo consentiti, preview e writer canonico dopo conferma; nessun motore parallelo.",
@@ -22959,11 +23149,11 @@
         "ref": "https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/main/12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_OSS95_CAPABILITY_ATLAS_2026-11-08.json"
       },
       "next_gate": "Riusare CAP-0035/0098/0119; preservare pagina e provenance",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-12-26",
       "certification": "NOT_VERIFIED_IN_APP_E0",
       "source_evidence_grade": "E0_SPEC_ONLY",
       "integration_ease_percent": {
-        "Notes-Ecosistema": 70
+        "Notes-Ecosistema": 80
       },
       "app_product_decisions": {
         "Notes-Ecosistema": {
@@ -24890,5 +25080,18 @@
     "new_cap_app_associations": 0,
     "new_implementation_certifications": 0,
     "report": "A6_ART_GALLERY_CROSS_AUDIT_2026-12-11.json"
+  },
+  "portfolio_reassessment_20261226": {
+    "source_catalog_sha": "d60c2e37b051bbb0846f0e438d937ff99a850de1",
+    "previous_factory_baseline": "riccardopinato/App-Factory-Core@1229d8c4d411fda76ccc58a6ed0118da1f7245e4",
+    "report": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.md",
+    "ledger": "12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.json",
+    "caps_reviewed": 199,
+    "associations_reviewed": 441,
+    "records_changed": 46,
+    "score_deltas": 26,
+    "ease_deltas": 44,
+    "ci_promotions": 0,
+    "scope": "Heuristic reassessment and exact scoped proof; no product approvals, new release, device certification or HOLD changes."
   }
 }
