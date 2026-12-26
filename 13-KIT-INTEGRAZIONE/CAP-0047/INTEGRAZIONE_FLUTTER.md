@@ -14,3 +14,10 @@
 Licenze ODbL provider e freshness; non scaricare tile pubblici
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): CamperBoss: 60% → 70%.
+- Motivazione: CamperBoss ha catalogo con manifest remoto/cache, stato pacchetti e metadati obbligatori region/license/attribution. Integrazione incrementale più semplice, ma provider/licenze e dati reali restano blocchi, TrailPath/Wonderlog non verificati per questa feature.
+- Evidenze: https://github.com/riccardopinato/CamperBoss/blob/fe3b10d435e120cc952a90cd6bc06c66b6b2521a/lib/core/services/poi_catalog_service.dart
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

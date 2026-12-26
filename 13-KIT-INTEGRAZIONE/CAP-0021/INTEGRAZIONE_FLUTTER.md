@@ -14,3 +14,10 @@
 Serve prova camera e 2 account su device distinti
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): Wonderlog: 75% → 55%.
+- Motivazione: Invito QR richiede autenticazione, TTL, revoca e due account; Wonderlog local-first e dopo HOLD sync non conviene accelerare rispetto a release.
+- Evidenze: https://github.com/riccardopinato/Agenda-per-Anna/commit/427306b2637f040dd343b56d9ae738a6a15bb5e8 · https://github.com/riccardopinato/Wonderlog/commit/4d507d298c187fa35e223c498f70db37a0abf189 · https://github.com/riccardopinato/Agenda-per-Anna/blob/main/docs/ROADMAP.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

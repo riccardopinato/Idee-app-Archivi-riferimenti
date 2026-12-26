@@ -14,3 +14,10 @@
 Riutilizzare eventuali timer FocusSense prima del codice; persistenza dopo app pause, gestione lifecycle e background Android, DND soltanto con permesso/azione esplicita; non promettere blocco siti.
 
 **Non dichiarare codice pronto o piattaforma supportata senza sorgente e test.**
+
+## Rivalutazione 2026-12-26
+
+- Facilità stimata (non misura né probabilità): FocuSense: 95% → 70%; Notes-Ecosistema: 95% → 90%.
+- Motivazione: Notes FocusSessionScreen già persiste timer per note ID, non duplicare; FocuSense ha session service, non link note esterne: focus/pausa + collegamento esplicito richiede integrazione e prova lifecycle. Priorità solo delta FocuSense post-release gate, Notes HOLD.
+- Evidenze: https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/screens/focus_screen.dart · https://github.com/riccardopinato/Notes-Ecosistema/blob/0e201bd7ddbd36bfd13af9f23734dff5d2046370/flutter_app/lib/src/domain/focus.dart · https://github.com/riccardopinato/FocuSense/blob/859542aec524a059a8df3dad6078874d65bfad96/app/src/main/java/com/utilitylab/focussense/service/FocusSessionService.kt · https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/blob/d60c2e37b051bbb0846f0e438d937ff99a850de1/12-CAPABILITY-E-IMPLEMENTAZIONI/REGISTRO_CAPABILITY/CAP-0109.md
+- Nessuna modifica alle roadmap, ai gate o ai diritti di riuso.

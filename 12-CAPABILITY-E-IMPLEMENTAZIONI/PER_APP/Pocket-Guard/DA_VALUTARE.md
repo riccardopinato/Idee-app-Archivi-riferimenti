@@ -6,7 +6,7 @@ Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, 
 
 | CAP ID | Capability | Priorità | Facilità | Stato per app | Fonte / prova | Prossimo controllo |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CAP-0081](../../REGISTRO_CAPABILITY/CAP-0081.md) | Phone protection sensitivity adviser | 73 | 75% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0081/README.md) | False-positive risk e test sensori reali |
+| [CAP-0081](../../REGISTRO_CAPABILITY/CAP-0081.md) | Phone protection sensitivity adviser | 73 | 80% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0081/README.md) | False-positive risk e test sensori reali |
 | [CAP-0157](../../REGISTRO_CAPABILITY/CAP-0157.md) | Gesti volontari locali tramite Dynamic Time Warping | 72 | 72% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0157/README.md) | Template locali e soglia calibrata, bounded samples, falso positivo sui device, Android background/permission, no cattura audio implicita. |
 
 **Totale associazioni app:** 4. Nessuna modifica alla roadmap o al codice dell'app.

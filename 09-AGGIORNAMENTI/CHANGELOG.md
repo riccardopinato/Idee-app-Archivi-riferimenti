@@ -1,3 +1,6 @@
+
+## 2026-12-26 — Rivalutazione priorità CAP
+- [Audit portfolio](../12-CAPABILITY-E-IMPLEMENTAZIONI/AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.md): 199 CAP / 441 associazioni; 46 record aggiornati, 26 score, 44 ease, 0 promozioni canoniche, 7 prove CI/PR conservate. Nessuna nuova release, device proof, HOLD o roadmap.
 ## 2026-12-15 — Provenienza Control Center, riconciliazione CAP
 - 199 CAP / 441 associazioni: confronto completo dei campi proiettati senza differenze; pin del registro aggiornato, nessun cambio delle evidenze consumer.
 - Sync Health allineato a Golden v32, delta artifact e verifica parziale; storico e date di evidenza conservati.
