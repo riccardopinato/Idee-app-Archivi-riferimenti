@@ -1,4 +1,4 @@
-# TrailPath — Da valutare (12)
+# TrailPath — Da valutare (11)
 
 Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, senza soglie di score. Non comprende integrazioni parziali, dichiarate o verificate.
 
@@ -6,7 +6,6 @@ Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, 
 
 | CAP ID | Capability | Priorità | Facilità | Stato per app | Fonte / prova | Prossimo controllo |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CAP-0077](../../REGISTRO_CAPABILITY/CAP-0077.md) | Health check permessi nativi per-capability | 94 | 80% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0077/README.md) | Anna: QA Android reale per revoca permessi, canali, OEM exact alarm, calendario e push; stato AVAILABLE non dimostra consegna. |
 | [CAP-0053](../../REGISTRO_CAPABILITY/CAP-0053.md) | Sun Moon calcolo locale | 93 | 95% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0053/README.md) | Calcolo locale SunCalc con timezone corretto |
 | [CAP-0156](../../REGISTRO_CAPABILITY/CAP-0156.md) | Semplificazione reversibile di tracce e polilinee GPX | 89 | 82% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0156/README.md) | Lat/lon finiti, antimeridiano e poli, endpoint/waypoint protetti, errore massimo verificato, nessuna mutazione dello storico. |
 | [CAP-0047](../../REGISTRO_CAPABILITY/CAP-0047.md) | POI offline versionati e provenienza | 88 | 60% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0047/README.md) | Licenze ODbL provider e freshness; non scaricare tile pubblici |

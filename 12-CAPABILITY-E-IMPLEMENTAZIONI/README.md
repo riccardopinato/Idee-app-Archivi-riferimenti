@@ -1,5 +1,9 @@
 # Catalogo centrale capability — App Factory
 
+## 26/12/2026 — Riconciliazione scope consegnati
+
+[Registro unico](REGISTRO_CAPABILITY.json): evidenze scope parziali exact post-main per Wonderlog #46, Omni #106, TrailPath #54 e FocuSense #14. Tre associazioni SOURCE_REPORTED passano a verifica stato, Omni conserva lo stato storico A4 con gate delta esplicito; non duplicare i nuclei già implementati. Nessun CAP completo, device, rilascio o punteggio promosso.
+
 ## 26/12/2026 — Fattibilità e utilità riequilibrate
 
 [Audit e delta](AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.md) · [Ledger di 199 CAP](AUDIT_PRIORITA_PORTAFOGLIO_2026-12-26.json) · [Classifica aggiornata](CLASSIFICA_PRIORITA.md). Tutte le 441 associazioni sono state riesaminate; le prove parziali restano distinte da integrazione e collaudo. Nessuna nuova approvazione di prodotto.
