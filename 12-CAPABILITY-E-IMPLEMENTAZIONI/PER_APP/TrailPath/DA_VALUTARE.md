@@ -1,4 +1,4 @@
-# TrailPath — Da valutare (11)
+# TrailPath — Da valutare (10)
 
 Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, senza soglie di score. Non comprende integrazioni parziali, dichiarate o verificate.
 
@@ -7,7 +7,6 @@ Derivato dal registro canonico per la **singola app**. Candidate ancora aperte, 
 | CAP ID | Capability | Priorità | Facilità | Stato per app | Fonte / prova | Prossimo controllo |
 | --- | --- | --- | --- | --- | --- | --- |
 | [CAP-0053](../../REGISTRO_CAPABILITY/CAP-0053.md) | Sun Moon calcolo locale | 93 | 95% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0053/README.md) | Calcolo locale SunCalc con timezone corretto |
-| [CAP-0156](../../REGISTRO_CAPABILITY/CAP-0156.md) | Semplificazione reversibile di tracce e polilinee GPX | 89 | 82% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0156/README.md) | Lat/lon finiti, antimeridiano e poli, endpoint/waypoint protetti, errore massimo verificato, nessuna mutazione dello storico. |
 | [CAP-0047](../../REGISTRO_CAPABILITY/CAP-0047.md) | POI offline versionati e provenienza | 88 | 60% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0047/README.md) | Licenze ODbL provider e freshness; non scaricare tile pubblici |
 | [CAP-0020](../../REGISTRO_CAPABILITY/CAP-0020.md) | Shared Ecosystem Bridge COPY LINK | 88 | 58% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0020/README.md) | Verificare roundtrip reale e contratti consumer per versione |
 | [CAP-0041](../../REGISTRO_CAPABILITY/CAP-0041.md) | Palette da foto e golden hour | 86 | 95% | PROPOSTA | [Kit tecnico](../../../13-KIT-INTEGRAZIONE/CAP-0041/README.md) | SunCalc locale e colori originali con file donor verificato |
